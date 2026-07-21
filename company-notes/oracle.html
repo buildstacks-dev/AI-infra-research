@@ -1,0 +1,936 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="dcterms.date" content="2026-07-20">
+<meta name="description" content="A source-linked Oracle case study separating RPO, customer prepayments, supplied hardware, capital spending, and infrastructure obligations.">
+
+<title>Oracle – AI Infrastructure Commitments</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-48b46f97ccee4c367a79624ecd543036.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+<link rel="stylesheet" href="../styles.css">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">AI Infrastructure Commitments</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Overview</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-companies" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Companies</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-companies">    
+        <li>
+    <a class="dropdown-item" href="../company-notes/alphabet.html">
+ <span class="dropdown-text">Alphabet</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../company-notes/microsoft.html">
+ <span class="dropdown-text">Microsoft</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../company-notes/amazon.html">
+ <span class="dropdown-text">Amazon</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../company-notes/meta.html">
+ <span class="dropdown-text">Meta</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../company-notes/oracle.html">
+ <span class="dropdown-text">Oracle</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-evidence" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Evidence</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-evidence">    
+        <li>
+    <a class="dropdown-item" href="../methodology.html">
+ <span class="dropdown-text">Methodology</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../limitations.html">
+ <span class="dropdown-text">Limitations</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../audit-report.html">
+ <span class="dropdown-text">Audit report</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../references.html">
+ <span class="dropdown-text">Sources</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../review-checklist.html">
+ <span class="dropdown-text">Review checklist</span></a>
+  </li>  
+    </ul>
+  </li>
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#latest-filed-snapshot" id="toc-latest-filed-snapshot" class="nav-link active" data-scroll-target="#latest-filed-snapshot">Latest filed snapshot</a></li>
+  <li><a href="#customer-contracts-and-hardware-funding" id="toc-customer-contracts-and-hardware-funding" class="nav-link" data-scroll-target="#customer-contracts-and-hardware-funding">Customer contracts and hardware funding</a></li>
+  <li><a href="#customers-confirmed-reported-and-unknown" id="toc-customers-confirmed-reported-and-unknown" class="nav-link" data-scroll-target="#customers-confirmed-reported-and-unknown">Customers: confirmed, reported, and unknown</a></li>
+  <li><a href="#what-can-and-cannot-be-added" id="toc-what-can-and-cannot-be-added" class="nav-link" data-scroll-target="#what-can-and-cannot-be-added">What can and cannot be added</a></li>
+  <li><a href="#cash-build-out-financing-and-asset-accounting-monitor" id="toc-cash-build-out-financing-and-asset-accounting-monitor" class="nav-link" data-scroll-target="#cash-build-out-financing-and-asset-accounting-monitor">Cash build-out, financing, and asset-accounting monitor</a></li>
+  <li><a href="#ai-specificity" id="toc-ai-specificity" class="nav-link" data-scroll-target="#ai-specificity">AI specificity</a></li>
+  <li><a href="#unresolved-questions" id="toc-unresolved-questions" class="nav-link" data-scroll-target="#unresolved-questions">Unresolved questions</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Oracle</h1>
+<p class="subtitle lead">A separate map of debt, leases, customer contracts, hardware funding, and cloud delivery</p>
+</div>
+
+<div>
+  <div class="description">
+    A source-linked Oracle case study separating RPO, customer prepayments, supplied hardware, capital spending, and infrastructure obligations.
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">July 20, 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p class="research-kicker">
+Issuer evidence note · separate case study
+</p>
+<p class="research-deck">
+Oracle combines a rapidly growing OCI contract book with a large future lease pipeline and negative build-out free cash flow. Customer contracts, customer funding, Oracle funding, leases, and recognized revenue are connected—but none is a substitute for the others.
+</p>
+<div class="research-meta" aria-label="Oracle note metadata">
+<p><span>Latest balance sheet: May 31, 2026</span> <span>Latest periodic filing: Form 10-K filed June 22, 2026</span> <span>May fiscal year-end</span> <span>Research cutoff: July 20, 2026</span></p>
+</div>
+<div class="callout callout-style-default callout-important callout-titled" title="Plain-language finding">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>Plain-language finding
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Oracle’s $638bn RPO is future contracted revenue. Its $260bn of uncommenced leases is a nominal future-payment commitment. Its $75bn customer-funding figure combines cash prepayment and customer-supplied hardware without disclosing the split. Treating those three numbers as one kind of funding or obligation would erase the central accounting facts (<a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm">2026 10-K, Notes 1 and 9</a>, <a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526265848/orcl-ex99_1.htm">SEC-furnished Q4 exhibit</a>).</p>
+</div>
+</div>
+<section id="latest-filed-snapshot" class="level2">
+<h2 class="anchored" data-anchor-id="latest-filed-snapshot">Latest filed snapshot</h2>
+<p>The latest periodic evidence is Oracle’s <a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm">Form 10-K for the year ended May 31, 2026</a> (accession <code>0001193125-26-277521</code>). The earnings exhibit filed June 10 supplies the combined customer-funding statement (<a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526265848/orcl-ex99_1.htm">Exhibit 99.1</a>).</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Category</th>
+<th>Amount and basis</th>
+<th>Recognition / cash timing</th>
+<th>AI specificity</th>
+<th>Evidence and confidence</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Conventional borrowing</td>
+<td><strong>$129.541bn carrying value</strong>; $130.105bn principal.</td>
+<td>Recognized notes and other borrowings, net of $0.564bn discount/issuance costs.</td>
+<td>Company-wide financing; proceeds not an AI-only pool.</td>
+<td><span class="status-label status-confirmed">Regulator-confirmed</span> High. <a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm">2026 10-K, Note 6</a>.</td>
+</tr>
+<tr class="even">
+<td>Existing operating leases</td>
+<td><strong>$30.190bn present value</strong>; $41.867bn undiscounted payments.</td>
+<td>Recognized lease liability and operating right-of-use asset.</td>
+<td>Portfolio is cloud/data-center related in part; no AI-only split.</td>
+<td><span class="status-label status-confirmed">Regulator-confirmed</span> High for amount; medium for allocation. <a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm">2026 10-K, Note 9</a>.</td>
+</tr>
+<tr class="odd">
+<td>Existing finance leases</td>
+<td><strong>$7.701bn present value</strong>; $11.460bn undiscounted payments.</td>
+<td>Recognized lease liability and finance-lease right-of-use asset.</td>
+<td>Cloud/data-center related in part; no AI-only split.</td>
+<td><span class="status-label status-confirmed">Regulator-confirmed</span> High for amount; medium for allocation. <a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm">2026 10-K, Note 9</a>.</td>
+</tr>
+<tr class="even">
+<td>Leases not yet commenced</td>
+<td><strong>$260bn nominal</strong>.</td>
+<td>Not yet a right-of-use asset or lease liability; expected to commence from FY2027 Q1 through FY2029, with 15–19 year terms.</td>
+<td>Substantially all data centers; not established as wholly AI.</td>
+<td><span class="status-label status-confirmed">Regulator-confirmed</span> High for amount/timing; medium for AI scope. <a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm">2026 10-K, Note 9</a>.</td>
+</tr>
+<tr class="odd">
+<td>Lessor-borrowing guarantee</td>
+<td><strong>Up to $3.3bn</strong>.</td>
+<td>Contingent guarantee for a lessor’s borrowing; that lease is inside the $260bn uncommenced population.</td>
+<td>Data-center related; no AI-only allocation.</td>
+<td><span class="status-label status-confirmed">Regulator-confirmed</span> High. <a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm">2026 10-K, Note 9</a>.</td>
+</tr>
+<tr class="even">
+<td>Purchase and other obligations</td>
+<td><strong>$13.309bn nominal</strong>, primarily data-center power.</td>
+<td>Executory fixed/minimum/variable-price or quantity commitments; not conventional borrowing.</td>
+<td>Data-center related, not wholly AI-specific.</td>
+<td><span class="status-label status-confirmed">Regulator-confirmed</span> High for total; medium for split. <a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm">2026 10-K, Note 9</a>.</td>
+</tr>
+<tr class="odd">
+<td>Later cloud-infrastructure purchases</td>
+<td><strong>$19bn nominal</strong> over five years.</td>
+<td>Signed after May 31; separate subsequent event beginning FY2027, not in the $13.309bn balance-date amount.</td>
+<td>Cloud infrastructure; not explicitly all AI.</td>
+<td><span class="status-label status-confirmed">Regulator-confirmed</span> High. <a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm">2026 10-K, Note 9, subsequent event</a>.</td>
+</tr>
+<tr class="even">
+<td>RPO</td>
+<td><strong>$638bn</strong>; about 12% expected in 12 months, 34% in months 13–36, 34% in months 37–60, and 20% thereafter.</td>
+<td>Future contracted revenue, including deferred revenue and future invoicing; not borrowing or committed spending.</td>
+<td>Growth primarily came from significant cloud contracts, but OCI-only and AI-only dollars are undisclosed.</td>
+<td><span class="status-label status-confirmed">Regulator-confirmed</span> High for total; unknown customer/OCI split. <a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm">2026 10-K, Note 1 and MD&amp;A</a>.</td>
+</tr>
+<tr class="odd">
+<td>Deferred revenue</td>
+<td><strong>$15.395bn</strong>.</td>
+<td>Recognized contract liability; a subset/overlap within the RPO context, not another $15.395bn of future revenue.</td>
+<td>Mixed cloud, software, hardware, and services.</td>
+<td><span class="status-label status-confirmed">Regulator-confirmed</span> High. <a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm">2026 10-K, balance sheet and Note 1</a>.</td>
+</tr>
+</tbody>
+</table>
+<p>Two limited derived views are possible if their labels remain intact:</p>
+<ul>
+<li><strong>$167.432bn of recognized borrowings plus lease liabilities</strong> = $129.541bn carrying debt + $30.190bn operating lease PV + $7.701bn finance lease PV. <span class="status-label status-estimated">Derived from filing</span></li>
+<li><strong>$273.309bn of May 31 nominal future commitments</strong> = $260bn uncommenced leases + $13.309bn purchases. <span class="status-label status-estimated">Derived from filing</span></li>
+</ul>
+<p>They are different measurement groups. They should not be combined into one supposed present-value debt total. Adding the later $19bn would create a mixed- date event-updated nominal view, not a May 31 balance.</p>
+</section>
+<section id="customer-contracts-and-hardware-funding" class="level2">
+<h2 class="anchored" data-anchor-id="customer-contracts-and-hardware-funding">Customer contracts and hardware funding</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Lane</th>
+<th>What is known</th>
+<th>Accounting / funding meaning</th>
+<th>Status and source</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Future contracted revenue</td>
+<td><strong>$638bn RPO</strong>. Approximate recognition timing is 12% / 34% / 34% / 20%.</td>
+<td>Transaction price for services not yet delivered. It does not say how much cash has been collected or how much infrastructure Oracle must buy.</td>
+<td><span class="status-label status-confirmed">Regulator-confirmed</span> <a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm">2026 10-K, Note 1</a>.</td>
+</tr>
+<tr class="even">
+<td>Combined customer funding headline</td>
+<td><strong>$75bn of prepaid and customer-supplied-hardware portions</strong> of large AI contracts.</td>
+<td>Combined cash and in-kind mechanisms. The split, customer allocation, valuation basis, carrying value, and period mapping are not disclosed.</td>
+<td><span class="status-label status-confirmed">Company-confirmed aggregate</span> High for combined headline; low/unknown below it. <a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526265848/orcl-ex99_1.htm">SEC-furnished Q4 exhibit</a>.</td>
+</tr>
+<tr class="odd">
+<td>Cash prepayment with significant financing component</td>
+<td><strong>$4.592bn received in FY2026</strong>.</td>
+<td>Cash before performance; recorded in deferred revenue and recognized as Oracle delivers service. It is a narrower fact and may overlap the $75bn.</td>
+<td><span class="status-label status-confirmed">Regulator-confirmed</span> High for cash/accounting; medium for allocation. <a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm">2026 10-K, cash-flow supplement and Note 1</a>.</td>
+</tr>
+<tr class="even">
+<td>Customer-supplied hardware child</td>
+<td><strong>Dollar amount not disclosed</strong>.</td>
+<td>Customer buys and supplies hardware for Oracle’s use. It is not automatically Oracle cash, owned PP&amp;E, revenue, or debt; ownership/control depend on the contract.</td>
+<td><span class="status-label status-unknown">Unknown split</span> Mechanism confirmed in <a href="https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Fiscal-Year-2026-Third-Quarter-Financial-Results/">official Q3 results</a> and the <a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526265848/orcl-ex99_1.htm">Q4 exhibit</a>.</td>
+</tr>
+<tr class="odd">
+<td>Oracle-funded GPUs/hardware</td>
+<td><strong>Dollar amount not disclosed</strong>.</td>
+<td>Could be funded with OCF, debt/equity, capex financing, leases, or other sources; owned PP&amp;E would generally be capitalized.</td>
+<td><span class="status-label status-unknown">Unknown</span> Reviewed <a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm">2026 10-K</a> and official earnings materials. Never derive it as capex less $75bn or capex less $4.592bn.</td>
+</tr>
+<tr class="even">
+<td>Recognized revenue</td>
+<td>No customer supplied 10% or more of FY2026 total revenue.</td>
+<td>Historical recognized revenue concentration; it does not answer RPO, bookings, or customer-funding concentration.</td>
+<td><span class="status-label status-confirmed">Regulator-confirmed</span> <a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm">2026 10-K, Note 1</a>.</td>
+</tr>
+</tbody>
+</table>
+<p>The correct flow is: contract enters RPO; a customer may prepay cash or supply hardware; Oracle combines that input with its own capex, financing, leases, and power purchases; service is delivered; only then is revenue recognized. The public disclosures do not support netting the $75bn against capex or treating it as $75bn of already-earned revenue.</p>
+</section>
+<section id="customers-confirmed-reported-and-unknown" class="level2">
+<h2 class="anchored" data-anchor-id="customers-confirmed-reported-and-unknown">Customers: confirmed, reported, and unknown</h2>
+<p>Oracle officially names <strong>AMD, Meta, NVIDIA, OpenAI, TikTok, and xAI</strong> among its largest OCI customers with contracted demand, but its financing-plan release does not publish their contract values (<a href="https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Equity-and-Debt-Financing-Plan-for-Calendar-Year-2026/default.aspx?_bhlid=53fd43493b7cbccbdacb1b8c467bd237434c2428">official February 2026 financing plan</a>).</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Customer / group</th>
+<th>Identity</th>
+<th style="text-align: right;">Public value</th>
+<th>What can be said</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>AMD</td>
+<td><span class="status-label status-confirmed">Company-confirmed customer</span></td>
+<td style="text-align: right;"><span class="status-label status-unknown">Unknown</span></td>
+<td>Oracle confirms a cloud relationship; no link to the $75bn aggregate is disclosed. <a href="https://www.oracle.com/news/announcement/q3fy25-earnings-release-2025-03-10/">Official FY2025 Q3 results</a>.</td>
+</tr>
+<tr class="even">
+<td>Meta</td>
+<td><span class="status-label status-confirmed">Company-confirmed customer</span></td>
+<td style="text-align: right;"><strong>About $20bn</strong> <span class="status-label status-reported">Reported talks</span></td>
+<td>Oracle confirms the customer, not the reported amount or closing terms. <a href="https://www.oracle.com/news/announcement/q2fy26-earnings-release-2025-12-10/">Official FY2026 Q2 results</a>; <a href="https://www.investing.com/news/stock-market-news/oracle-in-talks-with-meta-on-20-billion-ai-cloud-computing-deal-bloomberg-reports-4247448">Reuters item attributing the talks/value to Bloomberg</a>.</td>
+</tr>
+<tr class="odd">
+<td>NVIDIA</td>
+<td><span class="status-label status-confirmed">Company-confirmed customer</span></td>
+<td style="text-align: right;"><span class="status-label status-unknown">Unknown</span></td>
+<td>No customer-funding allocation disclosed. <a href="https://www.oracle.com/news/announcement/q2fy26-earnings-release-2025-12-10/">Official FY2026 Q2 results</a>.</td>
+</tr>
+<tr class="even">
+<td>OpenAI</td>
+<td><span class="status-label status-confirmed">Company-confirmed relationship</span></td>
+<td style="text-align: right;"><strong>About $300bn over roughly five years</strong> <span class="status-label status-reported">Reported</span></td>
+<td>Oracle confirms multi-state infrastructure work but no contract value. Reuters repeated the reported value; it remains secondary and cannot be substituted for RPO. <a href="https://www.oracle.com/news/announcement/blog/oracle-ai-infrastructure-in-2026-and-our-commitment-to-local-communities-2026-01-26/">Official infrastructure post</a>; <a href="https://www.investing.com/news/stock-market-news/openai-oracle-sign-300-billion-computing-deal-wsj-reports-4234251">Reuters item attributing value to WSJ</a>.</td>
+</tr>
+<tr class="odd">
+<td>TikTok</td>
+<td><span class="status-label status-confirmed">Company-confirmed customer</span></td>
+<td style="text-align: right;"><span class="status-label status-unknown">Unknown</span></td>
+<td>No link to prepaid or supplied hardware disclosed. <a href="https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Equity-and-Debt-Financing-Plan-for-Calendar-Year-2026/default.aspx?_bhlid=53fd43493b7cbccbdacb1b8c467bd237434c2428">Official financing plan</a>.</td>
+</tr>
+<tr class="even">
+<td>xAI</td>
+<td><span class="status-label status-confirmed">Company-confirmed customer</span></td>
+<td style="text-align: right;"><span class="status-label status-unknown">Unknown</span></td>
+<td>Oracle confirms a cloud agreement; value and funding mechanism are not public. <a href="https://www.oracle.com/news/announcement/q3fy25-earnings-release-2025-03-10/">Official FY2025 Q3 results</a>.</td>
+</tr>
+<tr class="odd">
+<td>Four FY2026 Q4 customers</td>
+<td><span class="status-label status-unknown">Identities unknown</span></td>
+<td style="text-align: right;"><strong>Each more than $8bn</strong> <span class="status-label status-reported">Management-blog-reported threshold</span></td>
+<td>No filing or investor-relations confirmation was located. Do not map the four unnamed counterparties onto the six named customers or treat the threshold as an additional minimum $32bn. <a href="https://blogs.oracle.com/ceo/from-the-q4-earnings-call">Oracle CEO post</a>.</td>
+</tr>
+</tbody>
+</table>
+<p>Neither the confirmed names nor the reported values identify who prepaid cash, who supplied hardware, or how the $75bn divides. The statement that no customer reached 10% of recognized revenue also does not resolve forward concentration.</p>
+</section>
+<section id="what-can-and-cannot-be-added" class="level2">
+<h2 class="anchored" data-anchor-id="what-can-and-cannot-be-added">What can and cannot be added</h2>
+<ul>
+<li>Use <strong>$129.541bn carrying debt</strong> or <strong>$130.105bn principal</strong>, not both.</li>
+<li>Use <strong>$37.891bn aggregate lease present value</strong> or <strong>$53.327bn undiscounted payments</strong> for existing leases, not both (<a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm">2026 10-K, Note 9</a>).</li>
+<li>Keep the <strong>$260bn uncommenced leases</strong> nominal and separate from recognized lease present value. Contract-level dates and discount rates are insufficient for a defensible company PV.</li>
+<li>The <strong>up-to-$3.3bn guarantee</strong> supports a lessor for a lease already inside the $260bn population; adding it would double count the gross project view.</li>
+<li>The <strong>$13.309bn purchase parent</strong> is primarily power, but Oracle gives no power/non-power split. Do not create an additive power child.</li>
+<li>The <strong>$19bn subsequent purchase amount</strong> is outside the May 31 balance-date amount and must keep its later date.</li>
+<li>The <strong>$15.395bn deferred-revenue balance</strong> can overlap the $638bn RPO; the <strong>$4.592bn prepayment fact</strong> can overlap both deferred revenue and the $75bn combined aggregate.</li>
+<li>The $75bn is neither all cash nor all hardware. It cannot be added to or subtracted from RPO, capex, leases, or debt.</li>
+</ul>
+</section>
+<section id="cash-build-out-financing-and-asset-accounting-monitor" class="level2">
+<h2 class="anchored" data-anchor-id="cash-build-out-financing-and-asset-accounting-monitor">Cash build-out, financing, and asset-accounting monitor</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Period</th>
+<th style="text-align: right;">Operating cash flow</th>
+<th style="text-align: right;">Cash PP&amp;E purchases</th>
+<th style="text-align: right;">Project-defined FCF</th>
+<th>Source / status</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>FY2026</td>
+<td style="text-align: right;">$31.977bn</td>
+<td style="text-align: right;">$55.663bn</td>
+<td style="text-align: right;"><strong>−$23.686bn</strong></td>
+<td>Inputs <span class="status-label status-confirmed">Regulator-confirmed</span>; FCF <span class="status-label status-estimated">Derived from filing</span>. <a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm">2026 10-K, MD&amp;A and cash-flow statement</a>.</td>
+</tr>
+<tr class="even">
+<td>FY2025</td>
+<td style="text-align: right;">$20.821bn</td>
+<td style="text-align: right;">$21.215bn</td>
+<td style="text-align: right;"><strong>−$0.394bn</strong></td>
+<td>Same labels and source. <a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm">2026 10-K comparative cash flows</a>.</td>
+</tr>
+</tbody>
+</table>
+<p>Oracle also had <strong>$5.279bn of unpaid capital expenditures</strong> at May 31, a noncash period-end disclosure rather than cash capex already paid (<a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm">2026 10-K, cash-flow supplement</a>). The FY2026 gap between OCF and cash capex is real; it does not identify which dollar was funded by customer cash, supplied hardware, debt, equity, or another instrument.</p>
+<p>Oracle’s February plan called for <strong>$45bn–$50bn of gross calendar-2026 financing</strong>, roughly half debt and half equity (<a href="https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Equity-and-Debt-Financing-Plan-for-Calendar-Year-2026/default.aspx?_bhlid=53fd43493b7cbccbdacb1b8c467bd237434c2428">official financing plan</a>). In FY2026 it issued <strong>$43bn par of senior notes</strong> and received <strong>$5bn gross from mandatory convertible preferred stock</strong>; no shares had been sold under the authorized up-to-$20bn ATM program by May 31 (<a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm">2026 10-K, Note 6 and equity note</a>). Debt proceeds, equity proceeds, repayments, and ending debt are separate measures.</p>
+<p>Oracle does not publish an AI-only depreciation, useful-life-change, or infrastructure-impairment amount in the reviewed annual evidence. Monitor total depreciation, server and data-center useful-life estimates, uncommenced-to- commenced lease movement, PP&amp;E placed in service, construction delays, asset recoverability, utilization, customer performance, and OCI gross margin in later filings. Oracle’s own risk factors say large cloud arrangements require major investment before revenue is earned and depend on customer performance (<a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm">2026 10-K, risk factors and MD&amp;A</a>).</p>
+</section>
+<section id="ai-specificity" class="level2">
+<h2 class="anchored" data-anchor-id="ai-specificity">AI specificity</h2>
+<p>The $75bn aggregate is explicitly tied to large AI contracts. The $260bn lease population and $13.309bn purchase bucket are data-center related but not quantified as entirely AI. Borrowing is general corporate financing. RPO growth is cloud-driven, yet Oracle does not publish an OCI-only or AI-only portion of the $638bn total. Those labels should remain separate.</p>
+</section>
+<section id="unresolved-questions" class="level2">
+<h2 class="anchored" data-anchor-id="unresolved-questions">Unresolved questions</h2>
+<ul>
+<li>How does the $75bn divide between cash prepayments and customer-supplied hardware, by customer and by accounting carrying value?</li>
+<li>How much Oracle-funded GPU/hardware capacity exists? It cannot be solved as a residual from capex or customer funding.</li>
+<li>How much of RPO is OCI, AI, prepaid, billed, or concentrated in individual customers?</li>
+<li>Which four customers each booked more than $8bn in Q4, and do any correspond to the reported OpenAI or Meta values?</li>
+<li>What are the annual payment profile, present value, counterparties, power readiness, and AI share of the $260bn uncommenced leases?</li>
+<li>How much of the $13.309bn purchase bucket is power, and what are its fixed-price, minimum-volume, and variable terms?</li>
+<li>What project/developer borrowing sits behind Oracle leases, and what recovery would be available if the $3.3bn guarantee were called?</li>
+<li>What are the cancellation rights, customer-credit protections, utilization terms, service margins, hardware ownership, and residual-value provisions in the largest contracts?</li>
+</ul>
+<p><a href="../index.html#oracle-one-company-several-funding-lanes">Return to the five-company comparison</a> · <a href="../methodology.html">Methodology and non-additivity controls</a></p>
+
+
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Independent research. Figures are educational, not investment advice.</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+    <a class="nav-link" href="../methodology.html">
+<p>Methodology</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="../references.html">
+<p>Source inventory</p>
+</a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
+
+
+
+
+<script src="../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

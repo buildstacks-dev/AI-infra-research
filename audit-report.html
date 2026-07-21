@@ -1,0 +1,2241 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="Generated inclusion, exclusion, overlap, and uncertainty ledger.">
+
+<title>Evidence audit report – AI Infrastructure Commitments</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-48b46f97ccee4c367a79624ecd543036.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">AI Infrastructure Commitments</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">Overview</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-companies" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Companies</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-companies">    
+        <li>
+    <a class="dropdown-item" href="./company-notes/alphabet.html">
+ <span class="dropdown-text">Alphabet</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./company-notes/microsoft.html">
+ <span class="dropdown-text">Microsoft</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./company-notes/amazon.html">
+ <span class="dropdown-text">Amazon</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./company-notes/meta.html">
+ <span class="dropdown-text">Meta</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./company-notes/oracle.html">
+ <span class="dropdown-text">Oracle</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-evidence" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Evidence</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-evidence">    
+        <li>
+    <a class="dropdown-item" href="./methodology.html">
+ <span class="dropdown-text">Methodology</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./limitations.html">
+ <span class="dropdown-text">Limitations</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./audit-report.html">
+ <span class="dropdown-text">Audit report</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./references.html">
+ <span class="dropdown-text">Sources</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./review-checklist.html">
+ <span class="dropdown-text">Review checklist</span></a>
+  </li>  
+    </ul>
+  </li>
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#every-evidence-row" id="toc-every-evidence-row" class="nav-link active" data-scroll-target="#every-evidence-row">Every evidence row</a></li>
+  <li><a href="#permitted-subtotals" id="toc-permitted-subtotals" class="nav-link" data-scroll-target="#permitted-subtotals">Permitted subtotals</a></li>
+  <li><a href="#estimates-and-unresolved-ambiguity" id="toc-estimates-and-unresolved-ambiguity" class="nav-link" data-scroll-target="#estimates-and-unresolved-ambiguity">Estimates and unresolved ambiguity</a></li>
+  <li><a href="#nikkei-comparison-rule" id="toc-nikkei-comparison-rule" class="nav-link" data-scroll-target="#nikkei-comparison-rule">Nikkei comparison rule</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Evidence audit report</h1>
+</div>
+
+<div>
+  <div class="description">
+    Generated inclusion, exclusion, overlap, and uncertainty ledger.
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Research cutoff: <strong>2026-07-20</strong></p>
+<p>This report is generated from the validated evidence file. “Included” means included in the labeled company comparison; it does not imply that unlike categories are added into one debt total. “Additive in group” permits summing only inside one measurement group and date. A minus sign is shown only where the evidence row explicitly records a negative direction; other stored amounts are non-negative magnitudes.</p>
+<section id="every-evidence-row" class="level2">
+<h2 class="anchored" data-anchor-id="every-evidence-row">Every evidence row</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>ID</th>
+<th>Company / period</th>
+<th>Category</th>
+<th style="text-align: right;">Amount</th>
+<th>Comparison</th>
+<th>Additive in group</th>
+<th>Reason</th>
+<th>Overlap / uncertainty</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>goog-capex-guidance-2026</td>
+<td>Alphabet / 2026-12-31</td>
+<td>capital_expenditures</td>
+<td style="text-align: right;">$180.0bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Management forecast, not a contractual commitment or recognized liability.</td>
+<td>Forecast spending may fulfill purchase, lease, and energy commitments; not additive to them.</td>
+<td><a href="https://abc.xyz/investor/events/event-details/2026/2025-Q4-Earnings-Call-2026-Dr_C033hS6/default.aspx">alphabet-2025q4-call</a><br>Sundar Pichai and Anat Ashkenazi prepared remarks and capex Q&amp;A</td>
+</tr>
+<tr class="even">
+<td>goog-cash-capex-2026q1</td>
+<td>Alphabet / 2026-03-31</td>
+<td>capital_expenditures</td>
+<td style="text-align: right;">$35.7bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Period investment flow, not an obligation stock.</td>
+<td>Infrastructure delivered under commitments becomes capex over time; do not add this period flow to commitment stocks.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm">alphabet-2026q1-10q</a><br>Consolidated Statements of Cash Flows, purchases of property and equipment</td>
+</tr>
+<tr class="odd">
+<td>goog-deferred-revenue-2026q1</td>
+<td>Alphabet / 2026-03-31</td>
+<td>contract_liability</td>
+<td style="text-align: right;">$9.8bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Revenue contract liability, not debt or infrastructure commitment.</td>
+<td>Part of revenue-accounting context and potentially within RPO; not separately identified as infrastructure prepayment.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm">alphabet-2026q1-10q</a><br>Note 2, Deferred Revenues; current balance-sheet line</td>
+</tr>
+<tr class="even">
+<td>goog-customer-infrastructure-prepayment-unknown-2026q1</td>
+<td>Alphabet / 2026-03-31</td>
+<td>customer_prepayment</td>
+<td style="text-align: right;">Unknown</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: No separately quantified amount.</td>
+<td>Deferred revenue cannot fill this evidence gap.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm">alphabet-2026q1-10q</a><br>Full-text review of Notes 2-10 and MD&amp;A; no separate quantified customer infrastructure prepayment</td>
+</tr>
+<tr class="odd">
+<td>goog-customer-supplied-hardware-unknown-2026q1</td>
+<td>Alphabet / 2026-03-31</td>
+<td>customer_supplied_hardware</td>
+<td style="text-align: right;">Unknown</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: No separately quantified amount.</td>
+<td>Customer-provided on-premises locations in TPU supply arrangements do not establish customer ownership of the hardware.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm">alphabet-2026q1-10q</a><br>Full-text review of Notes 2-10 and MD&amp;A; no separate quantified customer-supplied hardware</td>
+</tr>
+<tr class="even">
+<td>goog-finance-lease-pv-2026q1</td>
+<td>Alphabet / 2026-03-31</td>
+<td>existing_finance_lease_liability</td>
+<td style="text-align: right;">$2.2bn</td>
+<td>Included</td>
+<td>Included</td>
+<td>Display/inclusion: Additive recognized lease liability within the balance-sheet-financing group.</td>
+<td>Same commenced leases as goog-finance-leases-nominal-2026q1.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm">alphabet-2026q1-10q</a><br>Note 4, Leases; supplemental balance-sheet information and maturity reconciliation</td>
+</tr>
+<tr class="odd">
+<td>goog-operating-lease-pv-2026q1</td>
+<td>Alphabet / 2026-03-31</td>
+<td>existing_operating_lease_liability</td>
+<td style="text-align: right;">$16.2bn</td>
+<td>Included</td>
+<td>Included</td>
+<td>Display/inclusion: Additive recognized lease liability within the balance-sheet-financing group.</td>
+<td>Same commenced leases as goog-operating-leases-nominal-2026q1.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm">alphabet-2026q1-10q</a><br>Note 4, Leases; supplemental balance-sheet information and maturity reconciliation</td>
+</tr>
+<tr class="even">
+<td>goog-fcf-2026q1</td>
+<td>Alphabet / 2026-03-31</td>
+<td>free_cash_flow</td>
+<td style="text-align: right;">$10.1bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Derived period cash-flow metric, not an obligation.</td>
+<td>Derived from goog-ocf-2026q1 and goog-cash-capex-2026q1.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm">alphabet-2026q1-10q</a><br>Derived from Q1 cash-flow statement: $45.790bn OCF less $35.674bn cash PP&amp;E</td>
+</tr>
+<tr class="odd">
+<td>goog-energy-guarantees-2026q1</td>
+<td>Alphabet / 2026-03-31</td>
+<td>guarantee</td>
+<td style="text-align: right;">$9.0bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Contingent maximum shown separately from base additive totals.</td>
+<td>May support power projects also represented in energy purchase/lease commitments; no contract reconciliation.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm">alphabet-2026q1-10q</a><br>Note 10, Financial Guarantees; Note 5, energy infrastructure VIEs</td>
+</tr>
+<tr class="even">
+<td>goog-vie-capital-child-2026q1</td>
+<td>Alphabet / 2026-03-31</td>
+<td>joint_venture_commitment</td>
+<td style="text-align: right;">$10.0bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Child already included in the $40.7bn funding parent.</td>
+<td>Explicit component of the $40.7bn parent.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm">alphabet-2026q1-10q</a><br>Note 5, Unconsolidated VIEs, capital commitment</td>
+</tr>
+<tr class="odd">
+<td>goog-vie-contingent-child-2026q1</td>
+<td>Alphabet / 2026-03-31</td>
+<td>joint_venture_commitment</td>
+<td style="text-align: right;">$30.0bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Child already included in the $40.7bn funding parent.</td>
+<td>Explicit component of the $40.7bn parent.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm">alphabet-2026q1-10q</a><br>Note 5, Unconsolidated VIEs, milestone-contingent equity derivative</td>
+</tr>
+<tr class="even">
+<td>goog-vie-funding-2026q1</td>
+<td>Alphabet / 2026-03-31</td>
+<td>joint_venture_commitment</td>
+<td style="text-align: right;">$40.7bn</td>
+<td>Included</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Visible in the primary comparison but excluded from an Alphabet future subtotal because project-level overlap with lease, purchase, and backstop populations is unresolved.</td>
+<td>Contains $10bn capital and $30bn milestone-contingent children plus $0.7bn other funding commitments.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm">alphabet-2026q1-10q</a><br>Note 5, Unconsolidated VIEs; MD&amp;A funding-commitment discussion</td>
+</tr>
+<tr class="odd">
+<td>goog-uncommenced-leases-2026q1</td>
+<td>Alphabet / 2026-03-31</td>
+<td>lease_not_yet_commenced</td>
+<td style="text-align: right;">$75.6bn</td>
+<td>Included</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Visible in the primary comparison but excluded from an Alphabet future subtotal because overlap with broad commitments and project/VIE populations is not reconciled.</td>
+<td>May include the January power agreement and leases involving data-center VIEs; no contract-level reconciliation.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm">alphabet-2026q1-10q</a><br>Note 4, Leases, final paragraph; MD&amp;A, Capital Expenditures and Leases</td>
+</tr>
+<tr class="even">
+<td>goog-ocf-2026q1</td>
+<td>Alphabet / 2026-03-31</td>
+<td>operating_cash_flow</td>
+<td style="text-align: right;">$45.8bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Period cash-flow metric, not an obligation.</td>
+<td>Quarterly flow, not an obligation stock.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm">alphabet-2026q1-10q</a><br>Consolidated Statements of Cash Flows, three months ended March 31, 2026</td>
+</tr>
+<tr class="odd">
+<td>goog-finance-leases-nominal-2026q1</td>
+<td>Alphabet / 2026-03-31</td>
+<td>other_contractual_commitment</td>
+<td style="text-align: right;">$2.6bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Duplicate nominal view of the recognized finance lease liability.</td>
+<td>Gross payment view of the same leases as the $2.214bn present-value liability.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm">alphabet-2026q1-10q</a><br>Note 4, Leases, Future lease payments table</td>
+</tr>
+<tr class="even">
+<td>goog-operating-leases-nominal-2026q1</td>
+<td>Alphabet / 2026-03-31</td>
+<td>other_contractual_commitment</td>
+<td style="text-align: right;">$18.8bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Duplicate nominal view of the recognized operating lease liability.</td>
+<td>Gross payment view of the same leases as the $16.161bn present-value liability.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm">alphabet-2026q1-10q</a><br>Note 4, Leases, Future lease payments table</td>
+</tr>
+<tr class="odd">
+<td>goog-power-ppa-failure-path-2026</td>
+<td>Alphabet / 2026-01-31</td>
+<td>power_commitment</td>
+<td style="text-align: right;">$3.5bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Mutually exclusive child scenario and possible overlap with March commitment parents.</td>
+<td>Mutually exclusive alternative to the up-to-$9.9bn expected lease path.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm">alphabet-2025-10k</a><br>Note 4, Leases, January 2026 subsequent-event paragraph</td>
+</tr>
+<tr class="even">
+<td>goog-power-ppa-lease-path-2026</td>
+<td>Alphabet / 2026-01-31</td>
+<td>power_commitment</td>
+<td style="text-align: right;">$9.9bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Possible overlap with March commitment parents and mutually exclusive outcome path.</td>
+<td>May be included in March uncommenced leases and/or purchase-energy commitments; alternative project-failure path is approximately $3.5bn plus generating assets.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm">alphabet-2025-10k</a><br>Note 4, Leases, January 2026 subsequent-event paragraph</td>
+</tr>
+<tr class="odd">
+<td>goog-april-backstop-execution-2026</td>
+<td>Alphabet / 2026-04-30</td>
+<td>project_finance_backstop</td>
+<td style="text-align: right;">$15.3bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Child of the future backstop envelope and subsequent to the latest balance sheet.</td>
+<td>Explicitly executed against, and therefore contained in, the up-to-$33.3bn envelope.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm">alphabet-2026q1-10q</a><br>Note 3, subsequent-event sentence following credit-derivative disclosure</td>
+</tr>
+<tr class="even">
+<td>goog-credit-backstop-fv-2026q1</td>
+<td>Alphabet / 2026-03-31</td>
+<td>project_finance_backstop</td>
+<td style="text-align: right;">$0.3bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Alternate recognized measurement of the same backstop contracts.</td>
+<td>Accounting-value view of the same contracts as the $28.436bn notional.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm">alphabet-2026q1-10q</a><br>Note 3, Derivatives Not Designated as Hedging Instruments, fair-value table</td>
+</tr>
+<tr class="odd">
+<td>goog-credit-backstop-notional-2026q1</td>
+<td>Alphabet / 2026-03-31</td>
+<td>project_finance_backstop</td>
+<td style="text-align: right;">$28.4bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Contingent maximum exposure with uncertain project overlap; shown separately from base additive totals.</td>
+<td>Legally distinct from leases and customer RPO but may support the same data-center/customer TPU projects; fair-value child is $0.339bn.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm">alphabet-2026q1-10q</a><br>Note 3, Derivatives Not Designated as Hedging Instruments, notional and fair-value tables; Note 5, VIEs</td>
+</tr>
+<tr class="even">
+<td>goog-future-backstop-envelope-2026q1</td>
+<td>Alphabet / 2026-03-31</td>
+<td>project_finance_backstop</td>
+<td style="text-align: right;">$33.3bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Up-to backstop authorization with uncertain project overlap, presented as a separate scenario.</td>
+<td>April execution of approximately $15.3bn is a child; project overlap with leases, energy commitments, and current backstops is undisclosed.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm">alphabet-2026q1-10q</a><br>MD&amp;A, Other Information, future data-center and energy backstop agreement</td>
+</tr>
+<tr class="odd">
+<td>goog-long-term-commitments-2026q1</td>
+<td>Alphabet / 2026-03-31</td>
+<td>purchase_commitment</td>
+<td style="text-align: right;">$232.7bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Nonadditive narrower alternate-scope measure.</td>
+<td>Narrower alternate scope that appears substantially nested in the $332.4bn broad MD&amp;A parent; no published reconciliation.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm">alphabet-2026q1-10q</a><br>Note 10, Commitments; contracts with remaining terms greater than one year</td>
+</tr>
+<tr class="even">
+<td>goog-purchase-commitments-2026q1</td>
+<td>Alphabet / 2026-03-31</td>
+<td>purchase_commitment</td>
+<td style="text-align: right;">$332.4bn</td>
+<td>Included</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Visible in the primary comparison but excluded from an Alphabet future subtotal because overlap with uncommenced leases and project/VIE populations is not reconciled.</td>
+<td>Parent/alternate scope for the $232.7bn over-one-year commitments; possible project overlap with the January power agreement and infrastructure supported by backstops.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm">alphabet-2026q1-10q</a><br>MD&amp;A, Purchase Commitments and Other Contractual Obligations</td>
+</tr>
+<tr class="odd">
+<td>goog-cloud-rpo-2026q1</td>
+<td>Alphabet / 2026-03-31</td>
+<td>remaining_performance_obligation</td>
+<td style="text-align: right;">$462.3bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Child of total RPO and future revenue.</td>
+<td>Explicit child of the $467.6bn total RPO.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm">alphabet-2026q1-10q</a><br>Note 2, Revenue Backlog, Google Cloud portion</td>
+</tr>
+<tr class="even">
+<td>goog-rpo-2026q1</td>
+<td>Alphabet / 2026-03-31</td>
+<td>remaining_performance_obligation</td>
+<td style="text-align: right;">$467.6bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Future contracted revenue cannot enter a debt or commitment total.</td>
+<td>Contains the $462.3bn Google Cloud child and contract liabilities; not an infrastructure obligation.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm">alphabet-2026q1-10q</a><br>Note 2, Revenue Backlog</td>
+</tr>
+<tr class="odd">
+<td>goog-debt-consolidated-2026q1</td>
+<td>Alphabet / 2026-03-31</td>
+<td>reported_debt</td>
+<td style="text-align: right;">$81.1bn</td>
+<td>Included</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Displayed as the best company-labelled debt stock, but excluded from additive subtotals because the company does not specify whether the amount is face value, carrying value, or another basis.</td>
+<td>Parent company measure for the debt-table view, outstanding credit facilities, and acquired Intersect debt; no published carrying-value reconciliation.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1652044/000119312526257690/d159942d424b5.htm">alphabet-2026-series-a-prospectus</a><br>Summary, p.&nbsp;S-10, and Risk Factors, p.&nbsp;S-21; total consolidated indebtedness</td>
+</tr>
+<tr class="even">
+<td>goog-debt-table-carrying-2026q1</td>
+<td>Alphabet / 2026-03-31</td>
+<td>reported_debt</td>
+<td style="text-align: right;">$79.5bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Nonadditive alternate/partial carrying view of the company-labelled debt parent.</td>
+<td>Alternate partial view of the $81.1bn company-labelled debt stock; $1.2bn of facilities is disclosed separately and only $0.397bn appears as other long-term debt in this table.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm">alphabet-2026q1-10q</a><br>Note 6, Debt, pp.&nbsp;21-22; long-term debt table and current-portion footnote</td>
+</tr>
+<tr class="odd">
+<td>goog-intersect-debt-assumed-2026q1</td>
+<td>Alphabet / 2026-03-10</td>
+<td>reported_debt</td>
+<td style="text-align: right;">$1.2bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Acquisition detail already contained in consolidated debt.</td>
+<td>Likely component of total consolidated indebtedness and potentially related to $1.2bn facilities outstanding, but Alphabet does not expressly reconcile the linkage.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm">alphabet-2026q1-10q</a><br>Note 8, Intersect Acquisition, preliminary purchase-price-allocation table</td>
+</tr>
+<tr class="even">
+<td>goog-postq-cad-notes-2026</td>
+<td>Alphabet / 2026-05-11</td>
+<td>reported_debt</td>
+<td style="text-align: right;">$6.2bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Post-quarter issuance flow, not a later consolidated debt stock.</td>
+<td>Post-March issuance flow; closing 8-K narrative says CAD9.5bn but its listed tranches and the final prospectus sum to CAD8.5bn.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1652044/000119312526212222/d325417d424b2.htm">alphabet-2026-cad-notes</a><br>Prospectus cover and tranche list; closing confirmed by accession 0001193125-26-216986</td>
+</tr>
+<tr class="odd">
+<td>goog-postq-eur-notes-2026</td>
+<td>Alphabet / 2026-05-11</td>
+<td>reported_debt</td>
+<td style="text-align: right;">$10.6bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Post-quarter issuance flow, not a later consolidated debt stock.</td>
+<td>Post-March issuance flow; cannot be added to March debt as though no repayments, FX changes, discounts, or other movements occurred.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1652044/000119312526212210/d152073d424b2.htm">alphabet-2026-eur-notes</a><br>Prospectus cover and Use of Proceeds; closing confirmed by accession 0001193125-26-216986</td>
+</tr>
+<tr class="even">
+<td>goog-postq-jpy-notes-2026</td>
+<td>Alphabet / 2026-05-21</td>
+<td>reported_debt</td>
+<td style="text-align: right;">$3.6bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Post-quarter issuance flow, not a later consolidated debt stock.</td>
+<td>Post-March issuance flow; closing 8-K narrative says JPY576.9bn but its listed tranches and final prospectus sum to JPY576.5bn.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1652044/000119312526228923/d137872d424b5.htm">alphabet-2026-jpy-notes</a><br>Prospectus cover and tranche list; closing confirmed by accession 0001193125-26-234488</td>
+</tr>
+<tr class="odd">
+<td>amzn-cash-capex-2026q1</td>
+<td>Amazon / 2026-03-31</td>
+<td>capital_expenditures</td>
+<td style="text-align: right;">$44.2bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Period cash outflow, not an ending obligation balance.</td>
+<td>Includes company-wide P&amp;E; filing says the majority supported AWS growth, without an AI percentage.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm">amzn-2026q1-10q</a><br>Consolidated statement of cash flows, p.&nbsp;3; purchases of property and equipment</td>
+</tr>
+<tr class="even">
+<td>amzn-total-commitments-2026q1</td>
+<td>Amazon / 2026-03-31</td>
+<td>commitments_table_total</td>
+<td style="text-align: right;">$569.3bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Parent total whose components are represented separately and whose measurement bases are mixed.</td>
+<td>Parent of nominal debt, existing-lease, financing-obligation, uncommenced-lease, purchase, and other-commitment rows.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm">amzn-2026q1-10q</a><br>Note 4, pp.&nbsp;14-15; total commitments table</td>
+</tr>
+<tr class="odd">
+<td>amzn-contract-liability-2026q1</td>
+<td>Amazon / 2026-03-31</td>
+<td>contract_liability</td>
+<td style="text-align: right;">$25.3bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Recognized contract balance potentially overlapping RPO and not an incremental infrastructure-spend obligation.</td>
+<td>Can be a billed or prepaid slice of future performance obligations; includes AWS and Prime.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm">amzn-2026q1-10q</a><br>Balance sheet p.&nbsp;6 and Note 1 p.&nbsp;9; current unearned revenue plus disclosed long-term amount</td>
+</tr>
+<tr class="even">
+<td>amzn-customer-hardware-unknown-2026q1</td>
+<td>Amazon / 2026-03-31</td>
+<td>customer_supplied_hardware</td>
+<td style="text-align: right;">Unknown</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: No separately disclosed amount or accounting basis.</td>
+<td>Absence of a located disclosure is not proof that no such arrangements exist.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm">amzn-2026q1-10q</a><br>2025 Form 10-K and 2026 Q1 Form 10-Q reviewed; no separate customer-supplied-hardware amount located</td>
+</tr>
+<tr class="odd">
+<td>amzn-finance-lease-pv-2026q1</td>
+<td>Amazon / 2026-03-31</td>
+<td>existing_finance_lease_liability</td>
+<td style="text-align: right;">$13.3bn</td>
+<td>Included</td>
+<td>Included</td>
+<td>Display/inclusion: Additive within the recognized balance-sheet financing group.</td>
+<td>Same leases as the finance portion of amzn-existing-leases-nominal-2026q1.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm">amzn-2026q1-10q</a><br>Note 3, pp.&nbsp;12-14; finance lease liabilities</td>
+</tr>
+<tr class="even">
+<td>amzn-operating-lease-pv-2026q1</td>
+<td>Amazon / 2026-03-31</td>
+<td>existing_operating_lease_liability</td>
+<td style="text-align: right;">$91.6bn</td>
+<td>Included</td>
+<td>Included</td>
+<td>Display/inclusion: Additive within the recognized balance-sheet financing group.</td>
+<td>Same leases as the operating portion of amzn-existing-leases-nominal-2026q1.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm">amzn-2026q1-10q</a><br>Note 3, pp.&nbsp;12-14; operating lease liabilities</td>
+</tr>
+<tr class="odd">
+<td>amzn-financing-obligation-carrying-2026q1</td>
+<td>Amazon / 2026-03-31</td>
+<td>financing_obligation</td>
+<td style="text-align: right;">$8.5bn</td>
+<td>Included</td>
+<td>Included</td>
+<td>Display/inclusion: Additive recognized financing obligation in the balance-sheet financing group.</td>
+<td>Same obligations as amzn-financing-obligation-nominal-2026q1.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm">amzn-2026q1-10q</a><br>Note 4, pp.&nbsp;14-15; current and long-term financing obligations</td>
+</tr>
+<tr class="even">
+<td>amzn-financing-obligation-nominal-2026q1</td>
+<td>Amazon / 2026-03-31</td>
+<td>financing_obligation</td>
+<td style="text-align: right;">$10.2bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Duplicate nominal view of a recognized financing obligation and a component of an excluded parent total.</td>
+<td>Alternative gross-payment view of amzn-financing-obligation-carrying-2026q1 and a child of the table total.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm">amzn-2026q1-10q</a><br>Note 4, pp.&nbsp;14-15; financing obligations including interest</td>
+</tr>
+<tr class="odd">
+<td>amzn-fcf-deficit-2026q1</td>
+<td>Amazon / 2026-03-31</td>
+<td>free_cash_flow</td>
+<td style="text-align: right;">−$18.2bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Derived period-flow context, not an ending obligation.</td>
+<td>Derived entirely from amzn-operating-cash-flow-2026q1 and amzn-cash-capex-2026q1.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm">amzn-2026q1-10q</a><br>Derived from cash flow p.&nbsp;3: $26.032bn OCF minus $44.203bn gross cash P&amp;E purchases</td>
+</tr>
+<tr class="even">
+<td>amzn-anthropic-facility-2026q1</td>
+<td>Amazon / 2026-04-30</td>
+<td>investment_commitment</td>
+<td style="text-align: right;">$20.0bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Conditional maximum investee funding outside the core infrastructure-obligation comparison.</td>
+<td>An up-to-$5bn future-equity option reduces the $20bn facility if exercised; it is not additive.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm">amzn-2026q1-10q</a><br>Note 2, pp.&nbsp;11-12; Anthropic conditional financing facility</td>
+</tr>
+<tr class="odd">
+<td>amzn-openai-equity-commitment-2026q1</td>
+<td>Amazon / 2026-03-31</td>
+<td>investment_commitment</td>
+<td style="text-align: right;">$35.0bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Future equity investment outside the core infrastructure-obligation comparison.</td>
+<td>Separate from $15bn already invested in Q1 and from OpenAI’s AWS customer contract.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm">amzn-2026q1-10q</a><br>Note 2, pp.&nbsp;11-12; OpenAI Series C equity purchase commitment</td>
+</tr>
+<tr class="even">
+<td>amzn-uncommenced-leases-2026q1</td>
+<td>Amazon / 2026-03-31</td>
+<td>lease_not_yet_commenced</td>
+<td style="text-align: right;">$106.3bn</td>
+<td>Included</td>
+<td>Included</td>
+<td>Display/inclusion: Additive within the future nominal commitments group, while the parent table total remains excluded.</td>
+<td>Child of Amazon’s $569.280bn commitments table; separate from recognized lease liabilities.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm">amzn-2026q1-10q</a><br>Note 4, pp.&nbsp;14-15; leases not yet commenced</td>
+</tr>
+<tr class="odd">
+<td>amzn-operating-cash-flow-2026q1</td>
+<td>Amazon / 2026-03-31</td>
+<td>operating_cash_flow</td>
+<td style="text-align: right;">$26.0bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Period cash flow, not an ending obligation balance.</td>
+<td>Cash-generation context; not an ending debt or commitment balance.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm">amzn-2026q1-10q</a><br>Consolidated statement of cash flows, p.&nbsp;3; quarter ended 2026-03-31</td>
+</tr>
+<tr class="even">
+<td>amzn-existing-leases-nominal-2026q1</td>
+<td>Amazon / 2026-03-31</td>
+<td>other_contractual_commitment</td>
+<td style="text-align: right;">$126.6bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Duplicate nominal view of recognized leases and a component of an excluded parent total.</td>
+<td>Alternative nominal view of both recognized lease-liability rows and a child of Amazon’s table total.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm">amzn-2026q1-10q</a><br>Notes 3-4, pp.&nbsp;12-15; $110.135bn operating plus $16.496bn finance lease payments</td>
+</tr>
+<tr class="odd">
+<td>amzn-other-commitments-2026q1</td>
+<td>Amazon / 2026-03-31</td>
+<td>other_contractual_commitment</td>
+<td style="text-align: right;">$18.8bn</td>
+<td>Included</td>
+<td>Excluded</td>
+<td>Display/inclusion: Shown as Amazon’s separately presented mixed commitments category. Subtotal/exclusion: Contains recognized liabilities and estimated payments, so it is not a clean unrecognized nominal subtotal component.</td>
+<td>Child of Amazon’s table total; contains asset-retirement obligations, build-to-suit estimates, and digital-media liabilities.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm">amzn-2026q1-10q</a><br>Note 4, pp.&nbsp;14-15; other commitments</td>
+</tr>
+<tr class="even">
+<td>amzn-power-quantity-2026q1</td>
+<td>Amazon / 2026-03-31</td>
+<td>power_commitment</td>
+<td style="text-align: right;">Unknown</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: No disclosed aggregate USD amount and possible overlap with the purchase-obligation parent.</td>
+<td>Fixed or minimum energy purchases may also sit within amzn-purchase-obligations-2026q1.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm">amzn-2026q1-10q</a><br>Note 1, pp.&nbsp;7-8; energy contracts subject to derivative accounting</td>
+</tr>
+<tr class="odd">
+<td>amzn-purchase-obligations-2026q1</td>
+<td>Amazon / 2026-03-31</td>
+<td>purchase_commitment</td>
+<td style="text-align: right;">$103.8bn</td>
+<td>Included</td>
+<td>Included</td>
+<td>Display/inclusion: Additive mixed purchase bucket within the future nominal commitments group.</td>
+<td>Child of Amazon’s table total; power contracts may also be represented within this parent, but no allocation is disclosed.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm">amzn-2026q1-10q</a><br>Note 4, pp.&nbsp;14-15; unconditional purchase obligations</td>
+</tr>
+<tr class="even">
+<td>amzn-openai-aws-expansion-2026q1</td>
+<td>Amazon / 2026-03-31</td>
+<td>remaining_performance_obligation</td>
+<td style="text-align: right;">$100.0bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Named future-revenue contract likely nested within RPO.</td>
+<td>Likely contributes to Amazon RPO, but Amazon supplies no customer-level RPO reconciliation.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm">amzn-2026q1-10q</a><br>Note 1, p.&nbsp;9; OpenAI AWS commercial arrangement</td>
+</tr>
+<tr class="odd">
+<td>amzn-rpo-2026q1</td>
+<td>Amazon / 2026-03-31</td>
+<td>remaining_performance_obligation</td>
+<td style="text-align: right;">$364.0bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: RPO is categorically excluded from debt and spending-obligation totals.</td>
+<td>Can include billed or prepaid portions represented in unearned revenue and the named OpenAI AWS expansion.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm">amzn-2026q1-10q</a><br>Note 1, p.&nbsp;9; remaining performance obligations</td>
+</tr>
+<tr class="even">
+<td>amzn-debt-carrying-2026q1</td>
+<td>Amazon / 2026-03-31</td>
+<td>reported_debt</td>
+<td style="text-align: right;">$121.9bn</td>
+<td>Included</td>
+<td>Included</td>
+<td>Display/inclusion: Additive within the recognized balance-sheet financing group.</td>
+<td>Same borrowings as the $122.632bn face amount and $203.538bn principal-and-interest schedule.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm">amzn-2026q1-10q</a><br>Note 5, pp.&nbsp;16-18; current and noncurrent long-term debt</td>
+</tr>
+<tr class="odd">
+<td>amzn-debt-payments-nominal-2026q1</td>
+<td>Amazon / 2026-03-31</td>
+<td>reported_debt</td>
+<td style="text-align: right;">$203.5bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Duplicate nominal payment view of recognized debt and a component of an excluded parent total.</td>
+<td>Alternative future-payment view of amzn-debt-carrying-2026q1 and a child of Amazon’s $569.280bn table total.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm">amzn-2026q1-10q</a><br>Note 4, pp.&nbsp;14-15; long-term debt principal and interest in commitments table</td>
+</tr>
+<tr class="even">
+<td>amzn-working-capital-borrowings-2026q1</td>
+<td>Amazon / 2026-03-31</td>
+<td>reported_debt</td>
+<td style="text-align: right;">$0.2bn</td>
+<td>Included</td>
+<td>Included</td>
+<td>Display/inclusion: Separate recognized borrowing additive to the long-term debt carrying value.</td>
+<td>Included in accrued expenses and other. The undrawn $20bn syndicated facilities and $9.4bn unused letters of credit are not borrowings.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm">amzn-2026q1-10q</a><br>Note 5, p.&nbsp;18; other working-capital credit facilities</td>
+</tr>
+<tr class="odd">
+<td>meta-cash-capex-2026q1</td>
+<td>Meta / 2026-03-31</td>
+<td>capital_expenditures</td>
+<td style="text-align: right;">$19.0bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Period cash outflow, not an ending obligation balance.</td>
+<td>Company-wide P&amp;E purchases; excludes $0.843bn finance-lease principal included in Meta’s own capex definition.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm">meta-2026q1-10q</a><br>Consolidated statement of cash flows, p.&nbsp;10; purchases of property and equipment</td>
+</tr>
+<tr class="even">
+<td>meta-contingent-cloud-capacity-2026q1</td>
+<td>Meta / 2026-03-31</td>
+<td>cloud_capacity_commitment</td>
+<td style="text-align: right;">$14.7bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Contingent cap rather than expected payment; retained as scenario context.</td>
+<td>Filing states it is additional to the $237.670bn parent, but payments may be reduced if unused capacity is resold.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm">meta-2026q1-10q</a><br>Note 8, pp.&nbsp;18-19; additional contingent cloud-capacity commitment</td>
+</tr>
+<tr class="odd">
+<td>meta-contract-liability-2026q1</td>
+<td>Meta / 2026-03-31</td>
+<td>contract_liability</td>
+<td style="text-align: right;">$1.1bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Recognized customer contract balance, predominantly non-AI, not an infrastructure-spend obligation.</td>
+<td>Primarily advertising prepayments and credits plus undelivered Reality Labs hardware updates.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm">meta-2026q1-10q</a><br>Note 2, p.&nbsp;13; deferred revenue</td>
+</tr>
+<tr class="even">
+<td>meta-customer-hardware-unknown-2026q1</td>
+<td>Meta / 2026-03-31</td>
+<td>customer_supplied_hardware</td>
+<td style="text-align: right;">Unknown</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: No separately disclosed amount or accounting basis.</td>
+<td>Absence of a located disclosure is not proof that no such arrangements exist.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm">meta-2026q1-10q</a><br>2025 Form 10-K and 2026 Q1 Form 10-Q reviewed; no separate customer-supplied-hardware amount located</td>
+</tr>
+<tr class="odd">
+<td>meta-finance-lease-pv-2025</td>
+<td>Meta / 2025-12-31</td>
+<td>existing_finance_lease_liability</td>
+<td style="text-align: right;">$1.2bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Prior-period balance that is not date-aligned with the March primary comparison.</td>
+<td>Same leases as meta-finance-lease-nominal-2025.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm">meta-2025-10k</a><br>Note 7, pp.&nbsp;108-109; finance lease liabilities</td>
+</tr>
+<tr class="even">
+<td>meta-operating-lease-pv-2026q1</td>
+<td>Meta / 2026-03-31</td>
+<td>existing_operating_lease_liability</td>
+<td style="text-align: right;">$28.0bn</td>
+<td>Included</td>
+<td>Included</td>
+<td>Display/inclusion: Additive within the recognized balance-sheet financing group.</td>
+<td>The 2025 gross operating-lease schedule is a prior-period alternative view, not an incremental amount.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm">meta-2026q1-10q</a><br>Consolidated balance sheet p.&nbsp;6; current and noncurrent operating lease liabilities</td>
+</tr>
+<tr class="odd">
+<td>meta-derived-fcf-2026q1</td>
+<td>Meta / 2026-03-31</td>
+<td>free_cash_flow</td>
+<td style="text-align: right;">$13.2bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Derived period-flow context, not an ending obligation.</td>
+<td>Derived entirely from meta-operating-cash-flow-2026q1 and meta-cash-capex-2026q1.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm">meta-2026q1-10q</a><br>Derived from cash flow p.&nbsp;10: $32.226bn OCF minus $18.997bn cash P&amp;E purchases</td>
+</tr>
+<tr class="even">
+<td>meta-hyperion-future-funding-2026q1</td>
+<td>Meta / 2026-03-31</td>
+<td>joint_venture_commitment</td>
+<td style="text-align: right;">$3.3bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Derived child of the maximum-exposure parent with unresolved overlap to broad commitments.</td>
+<td>Child of the maximum-exposure parent; possible overlap with Meta’s broad contractual-commitment bucket is undisclosed.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm">meta-2026q1-10q</a><br>Derived from Note 5 pp.&nbsp;17-18: $45.990bn less $2.370bn investment, $12.310bn lease, and $28bn initial guarantee threshold</td>
+</tr>
+<tr class="odd">
+<td>meta-hyperion-investment-2026q1</td>
+<td>Meta / 2026-03-31</td>
+<td>joint_venture_commitment</td>
+<td style="text-align: right;">$2.4bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Recognized investment asset and child of the maximum-exposure parent.</td>
+<td>Recognized component of the $45.990bn maximum-exposure parent.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm">meta-2026q1-10q</a><br>Note 5, pp.&nbsp;17-18; carrying amount of Meta’s Hyperion investment</td>
+</tr>
+<tr class="even">
+<td>meta-hyperion-maximum-exposure-2026q1</td>
+<td>Meta / 2026-03-31</td>
+<td>joint_venture_commitment</td>
+<td style="text-align: right;">$46.0bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Mixed maximum-exposure parent whose components are separately represented and have different recognition and contingency status.</td>
+<td>Parent of the $2.370bn investment, approximately $3.310bn future funding, $12.310bn lease, and initial $28bn guarantee threshold.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm">meta-2026q1-10q</a><br>Note 5, pp.&nbsp;17-18; Hyperion unconsolidated VIE maximum exposure</td>
+</tr>
+<tr class="odd">
+<td>meta-other-vie-exposure-2026q1</td>
+<td>Meta / 2026-03-31</td>
+<td>joint_venture_commitment</td>
+<td style="text-align: right;">$5.8bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Maximum exposure equals recognized assets rather than an incremental future obligation.</td>
+<td>No extra off-balance-sheet commitment or project-debt guarantee is identified in this amount.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm">meta-2026q1-10q</a><br>Note 5, pp.&nbsp;17-18; maximum exposure to other unconsolidated VIEs</td>
+</tr>
+<tr class="even">
+<td>meta-hyperion-lease-2026q1</td>
+<td>Meta / 2026-03-31</td>
+<td>lease_not_yet_commenced</td>
+<td style="text-align: right;">$12.3bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Nested in the Hyperion maximum exposure and likely nested in the broader uncommenced-lease population.</td>
+<td>Child of the $45.990bn maximum exposure and likely included in the $182.880bn uncommenced-lease population, though not explicitly reconciled.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm">meta-2026q1-10q</a><br>Note 5, pp.&nbsp;17-18; initial four-year Hyperion lease commitment</td>
+</tr>
+<tr class="odd">
+<td>meta-uncommenced-leases-2026q1</td>
+<td>Meta / 2026-03-31</td>
+<td>lease_not_yet_commenced</td>
+<td style="text-align: right;">$182.9bn</td>
+<td>Included</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Relationship to the broad contractual-commitment total is unresolved, so no cross-category additive total is defensible.</td>
+<td>Meta does not reconcile this population to meta-contractual-commitments-2026q1; the $12.310bn Hyperion lease is likely included but not explicitly reconciled.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm">meta-2026q1-10q</a><br>Note 8, pp.&nbsp;18-19; leases not yet commenced</td>
+</tr>
+<tr class="even">
+<td>meta-operating-cash-flow-2026q1</td>
+<td>Meta / 2026-03-31</td>
+<td>operating_cash_flow</td>
+<td style="text-align: right;">$32.2bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Period cash flow, not an ending obligation balance.</td>
+<td>Cash-generation context; not an ending debt or commitment balance.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm">meta-2026q1-10q</a><br>Consolidated statement of cash flows, p.&nbsp;10; quarter ended 2026-03-31</td>
+</tr>
+<tr class="odd">
+<td>meta-finance-lease-nominal-2025</td>
+<td>Meta / 2025-12-31</td>
+<td>other_contractual_commitment</td>
+<td style="text-align: right;">$1.5bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Prior-period duplicate nominal view of recognized finance leases.</td>
+<td>Alternative nominal view of meta-finance-lease-pv-2025.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm">meta-2025-10k</a><br>Note 7, pp.&nbsp;108-109; finance lease payment schedule</td>
+</tr>
+<tr class="even">
+<td>meta-operating-lease-nominal-2025</td>
+<td>Meta / 2025-12-31</td>
+<td>other_contractual_commitment</td>
+<td style="text-align: right;">$33.5bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Prior-period duplicate nominal view of recognized operating leases.</td>
+<td>Alternative prior-period nominal view of the $25.153bn operating lease PV liability at 2025-12-31.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm">meta-2025-10k</a><br>Note 7, pp.&nbsp;108-109; operating lease payment schedule</td>
+</tr>
+<tr class="odd">
+<td>meta-power-capacity-2026</td>
+<td>Meta / 2026-01-09</td>
+<td>power_commitment</td>
+<td style="text-align: right;">Unknown</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: No disclosed aggregate USD amount and no fixed-minimum-volume basis.</td>
+<td>Meta’s filing says clean-energy payments are based on actual purchases rather than fixed minimum volumes; no reconciliation to fixed commitments.</td>
+<td><a href="https://about.fb.com/news/2026/01/meta-nuclear-energy-projects-power-american-ai-leadership/">meta-nuclear-2026</a><br>Official announcement body; aggregate named U.S. nuclear capacity through 2035</td>
+</tr>
+<tr class="even">
+<td>meta-hyperion-residual-guarantee-2026q1</td>
+<td>Meta / 2026-03-31</td>
+<td>project_finance_backstop</td>
+<td style="text-align: right;">$28.0bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Contingent declining threshold, not expected debt, and already contained in the maximum-exposure parent.</td>
+<td>Child of the $45.990bn maximum-exposure parent.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm">meta-2026q1-10q</a><br>Note 5, pp.&nbsp;17-18; Hyperion residual-value guarantee</td>
+</tr>
+<tr class="odd">
+<td>meta-april-contract-increase-2026</td>
+<td>Meta / 2026-04-30</td>
+<td>purchase_commitment</td>
+<td style="text-align: right;">$24.0bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Excluded from the March snapshot because the contracts were entered after period end.</td>
+<td>Not included in the March $237.670bn amount; counterparty-level relationship to the AWS announcement is not disclosed.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm">meta-2026q1-10q</a><br>Note 8, pp.&nbsp;18-19; contracts entered after 2026-03-31</td>
+</tr>
+<tr class="even">
+<td>meta-contractual-commitments-2026q1</td>
+<td>Meta / 2026-03-31</td>
+<td>purchase_commitment</td>
+<td style="text-align: right;">$237.7bn</td>
+<td>Included</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Cannot be safely added to uncommenced leases because the filing does not reconcile the category scopes.</td>
+<td>Relationship to meta-uncommenced-leases-2026q1 is undisclosed; named supplier contracts may be subsets.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm">meta-2026q1-10q</a><br>Note 8, pp.&nbsp;18-19; noncancelable contractual commitments</td>
+</tr>
+<tr class="odd">
+<td>meta-corning-agreement-2026</td>
+<td>Meta / 2026-01-27</td>
+<td>purchase_commitment</td>
+<td style="text-align: right;">$6.0bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Likely child of the broad purchase-commitment total with unquantified overlap.</td>
+<td>Likely represented within the broad March contractual-commitment population, but Meta gives no explicit reconciliation.</td>
+<td><a href="https://about.fb.com/news/2026/01/meta-6-billion-agreement-corning-support-us-manufacturing/">meta-corning-2026</a><br>Official announcement body; multiyear agreement value and U.S.-made fiber/cable scope</td>
+</tr>
+<tr class="even">
+<td>meta-rpo-unknown-2026q1</td>
+<td>Meta / 2026-03-31</td>
+<td>remaining_performance_obligation</td>
+<td style="text-align: right;">Unknown</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: No disclosed aggregate amount; commitments and deferred revenue are not valid RPO proxies.</td>
+<td>Meta discloses a practical-expedient policy for contracts of one year or less but no aggregate companywide backlog in the reviewed filings.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm">meta-2026q1-10q</a><br>2026 Q1 Form 10-Q reviewed; no aggregate companywide RPO amount located; annual revenue policy is in 2025 Form 10-K Note 1 p.&nbsp;94</td>
+</tr>
+<tr class="odd">
+<td>meta-debt-carrying-2026q1</td>
+<td>Meta / 2026-03-31</td>
+<td>reported_debt</td>
+<td style="text-align: right;">$58.7bn</td>
+<td>Included</td>
+<td>Included</td>
+<td>Display/inclusion: Additive within the recognized balance-sheet financing group.</td>
+<td>Same debt as the $59bn face amount and $55.940bn fair-value disclosure.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm">meta-2026q1-10q</a><br>Note 7 p.&nbsp;18 and MD&amp;A p.&nbsp;47; senior unsecured notes</td>
+</tr>
+<tr class="even">
+<td>meta-debt-face-2026q1</td>
+<td>Meta / 2026-03-31</td>
+<td>reported_debt</td>
+<td style="text-align: right;">$59.0bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Duplicate measurement basis for the same recognized debt.</td>
+<td>Alternative face-value view of meta-debt-carrying-2026q1.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm">meta-2026q1-10q</a><br>Note 7 p.&nbsp;18; aggregate principal amount</td>
+</tr>
+<tr class="odd">
+<td>msft-capex-outlook-cy2026</td>
+<td>Microsoft / 2026-12-31</td>
+<td>capital_expenditures</td>
+<td style="text-align: right;">$190.0bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Management forecast, not a signed commitment or recognized liability.</td>
+<td>Forecast may fulfill existing purchase and lease arrangements; the $25bn pricing effect is contained in $190bn.</td>
+<td><a href="https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q3">microsoft-2026q3-call</a><br>Amy Hood prepared remarks, calendar-2026 capital-expenditure outlook</td>
+</tr>
+<tr class="even">
+<td>msft-cash-capex-2026q3</td>
+<td>Microsoft / 2026-03-31</td>
+<td>capital_expenditures</td>
+<td style="text-align: right;">$30.9bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Period investment flow, not an obligation stock.</td>
+<td>Differs from company capex because of finance leases and timing of receipt versus payment.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm">microsoft-2026q3-10q</a><br>Consolidated Statements of Cash Flows, additions to property and equipment, three months ended March 31, 2026</td>
+</tr>
+<tr class="odd">
+<td>msft-company-capex-2026q3</td>
+<td>Microsoft / 2026-03-31</td>
+<td>capital_expenditures</td>
+<td style="text-align: right;">$31.9bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Alternate period capex definition overlapping cash PP&amp;E.</td>
+<td>Alternate capex definition to $30.876bn cash PP&amp;E; CFO separately cited $4.7bn finance leases.</td>
+<td><a href="https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q3">microsoft-2026q3-call</a><br>Amy Hood prepared remarks, fiscal Q3 capital expenditures</td>
+</tr>
+<tr class="even">
+<td>msft-unearned-revenue-2026q3</td>
+<td>Microsoft / 2026-03-31</td>
+<td>contract_liability</td>
+<td style="text-align: right;">$53.7bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Revenue contract liability, not infrastructure debt or commitment.</td>
+<td>Part of RPO context; not separately identified as infrastructure prepayment.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm">microsoft-2026q3-10q</a><br>Balance sheet and Note 11, Unearned Revenue</td>
+</tr>
+<tr class="odd">
+<td>msft-customer-infrastructure-prepayment-unknown-2026q3</td>
+<td>Microsoft / 2026-03-31</td>
+<td>customer_prepayment</td>
+<td style="text-align: right;">Unknown</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: No separately quantified amount.</td>
+<td>Unearned revenue cannot fill this evidence gap.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm">microsoft-2026q3-10q</a><br>Full-text review of latest Form 10-K and Form 10-Q; no separately quantified customer infrastructure prepayment</td>
+</tr>
+<tr class="even">
+<td>msft-customer-supplied-hardware-unknown-2026q3</td>
+<td>Microsoft / 2026-03-31</td>
+<td>customer_supplied_hardware</td>
+<td style="text-align: right;">Unknown</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: No separately quantified amount.</td>
+<td>Unknown, not zero; no filing evidence establishes customer ownership of Microsoft GPUs or servers.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm">microsoft-2026q3-10q</a><br>Full-text review of latest Form 10-K and Form 10-Q; no separately quantified customer-supplied hardware</td>
+</tr>
+<tr class="odd">
+<td>msft-finance-lease-pv-2026q3</td>
+<td>Microsoft / 2026-03-31</td>
+<td>existing_finance_lease_liability</td>
+<td style="text-align: right;">$62.9bn</td>
+<td>Included</td>
+<td>Included</td>
+<td>Display/inclusion: Additive recognized lease liability within balance-sheet financing.</td>
+<td>Same leases as msft-finance-leases-nominal-2026q3.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm">microsoft-2026q3-10q</a><br>Note 12, Leases, supplemental balance-sheet table and maturity reconciliation</td>
+</tr>
+<tr class="even">
+<td>msft-operating-lease-pv-2026q3</td>
+<td>Microsoft / 2026-03-31</td>
+<td>existing_operating_lease_liability</td>
+<td style="text-align: right;">$22.2bn</td>
+<td>Included</td>
+<td>Included</td>
+<td>Display/inclusion: Additive recognized lease liability within balance-sheet financing.</td>
+<td>Same leases as msft-operating-leases-nominal-2026q3.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm">microsoft-2026q3-10q</a><br>Note 12, Leases, supplemental balance-sheet table and maturity reconciliation</td>
+</tr>
+<tr class="odd">
+<td>msft-fcf-2026q3</td>
+<td>Microsoft / 2026-03-31</td>
+<td>free_cash_flow</td>
+<td style="text-align: right;">$15.8bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Derived period cash-flow metric, not an obligation.</td>
+<td>Derived from msft-ocf-2026q3 and msft-cash-capex-2026q3.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm">microsoft-2026q3-10q</a><br>Derived from fiscal Q3 cash-flow statement: $46.679bn OCF less $30.876bn cash PP&amp;E</td>
+</tr>
+<tr class="even">
+<td>msft-infrastructure-guarantee-unknown-2026q3</td>
+<td>Microsoft / 2026-03-31</td>
+<td>guarantee</td>
+<td style="text-align: right;">Unknown</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: No separately quantified amount.</td>
+<td>Negative finding is unknown, not zero; no Alphabet-like notional was disclosed.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm">microsoft-2026q3-10q</a><br>Full-text review of commitments, leases, contingencies, VIE, and liquidity sections</td>
+</tr>
+<tr class="odd">
+<td>msft-openai-funding-remaining-2026q3</td>
+<td>Microsoft / 2026-03-31</td>
+<td>joint_venture_commitment</td>
+<td style="text-align: right;">$1.2bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Equity-method investment funding, not disclosed datacenter infrastructure funding or a permitted commitment subtotal component.</td>
+<td>Do not add the $13bn total commitment or $11.8bn funded investment; those are parent and funded-asset views.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm">microsoft-2026q3-10q</a><br>Note 1, Investments; $13.0bn total commitment and $11.8bn funded</td>
+</tr>
+<tr class="even">
+<td>msft-uncommenced-leases-2026q3</td>
+<td>Microsoft / 2026-03-31</td>
+<td>lease_not_yet_commenced</td>
+<td style="text-align: right;">$196.6bn</td>
+<td>Included</td>
+<td>Included</td>
+<td>Display/inclusion: Additive current-period uncommenced lease commitment within future nominal commitments.</td>
+<td>Separate from commenced schedules; no disclosed overlap with stale June 2025 purchase/construction figures.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm">microsoft-2026q3-10q</a><br>Note 12, Leases, final paragraph</td>
+</tr>
+<tr class="odd">
+<td>msft-ocf-2026q3</td>
+<td>Microsoft / 2026-03-31</td>
+<td>operating_cash_flow</td>
+<td style="text-align: right;">$46.7bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Period cash-flow metric, not an obligation.</td>
+<td>Quarterly flow, not an obligation stock.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm">microsoft-2026q3-10q</a><br>Consolidated Statements of Cash Flows, three months ended March 31, 2026</td>
+</tr>
+<tr class="even">
+<td>msft-construction-commitments-2025</td>
+<td>Microsoft / 2025-06-30</td>
+<td>other_contractual_commitment</td>
+<td style="text-align: right;">$32.1bn</td>
+<td>Included</td>
+<td>Included</td>
+<td>Display/inclusion: Most recent separately quantified construction commitment; included only in its June 2025 future-commitment group.</td>
+<td>Explicit child of annual total; nonoverlapping with purchase commitments within that table.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm">microsoft-2025-10k</a><br>MD&amp;A, Contractual Obligations; Note 6, final PP&amp;E paragraph</td>
+</tr>
+<tr class="odd">
+<td>msft-contractual-leases-parent-2025</td>
+<td>Microsoft / 2025-06-30</td>
+<td>other_contractual_commitment</td>
+<td style="text-align: right;">$178.7bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Parent combining commenced and uncommenced lease views already represented separately.</td>
+<td>Annual parent approximately reconciles to $25.481bn operating payments, $60.506bn finance payments, and $92.7bn uncommenced leases at June 30.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm">microsoft-2025-10k</a><br>MD&amp;A, Contractual Obligations, leases row</td>
+</tr>
+<tr class="even">
+<td>msft-finance-leases-nominal-2026q3</td>
+<td>Microsoft / 2026-03-31</td>
+<td>other_contractual_commitment</td>
+<td style="text-align: right;">$84.6bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Duplicate nominal view of the recognized finance lease liability.</td>
+<td>Gross payment view of the same leases as the $62.932bn present-value liability.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm">microsoft-2026q3-10q</a><br>Note 12, Leases, finance-lease maturity table</td>
+</tr>
+<tr class="odd">
+<td>msft-operating-leases-nominal-2026q3</td>
+<td>Microsoft / 2026-03-31</td>
+<td>other_contractual_commitment</td>
+<td style="text-align: right;">$24.9bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Duplicate nominal view of the recognized operating lease liability.</td>
+<td>Gross payment view of the same leases as the $22.238bn present-value liability.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm">microsoft-2026q3-10q</a><br>Note 12, Leases, operating-lease maturity table</td>
+</tr>
+<tr class="even">
+<td>msft-total-contractual-obligations-2025</td>
+<td>Microsoft / 2025-06-30</td>
+<td>other_contractual_commitment</td>
+<td style="text-align: right;">$397.0bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Mixed parent total whose children and debt are represented separately.</td>
+<td>Parent of the annual construction, lease, and purchase rows and includes debt views represented elsewhere.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm">microsoft-2025-10k</a><br>MD&amp;A, Material Cash Requirements and Other Obligations, total contractual-obligations table</td>
+</tr>
+<tr class="odd">
+<td>msft-purchase-commitments-2025</td>
+<td>Microsoft / 2025-06-30</td>
+<td>purchase_commitment</td>
+<td style="text-align: right;">$110.0bn</td>
+<td>Included</td>
+<td>Included</td>
+<td>Display/inclusion: Most recent separately quantified purchase commitment; included only in its June 2025 future-commitment group.</td>
+<td>Explicit child of annual total; filing excludes these amounts from construction commitments.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm">microsoft-2025-10k</a><br>MD&amp;A, Contractual Obligations, purchase-commitment row and footnote (d)</td>
+</tr>
+<tr class="even">
+<td>msft-commercial-rpo-2026q2</td>
+<td>Microsoft / 2025-12-31</td>
+<td>remaining_performance_obligation</td>
+<td style="text-align: right;">$625.0bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Historical future-revenue parent retained only for customer-share lineage.</td>
+<td>Historical parent for the approximately 45% OpenAI child; not additive or directly substitutable for March $627bn.</td>
+<td><a href="https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q2">microsoft-2026q2-call</a><br>Amy Hood prepared remarks, commercial results</td>
+</tr>
+<tr class="odd">
+<td>msft-commercial-rpo-2026q3</td>
+<td>Microsoft / 2026-03-31</td>
+<td>remaining_performance_obligation</td>
+<td style="text-align: right;">$627.0bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Child of total RPO and future revenue.</td>
+<td>Commercial subset of $633bn total RPO. Q3 does not update the prior quarter’s OpenAI share.</td>
+<td><a href="https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q3">microsoft-2026q3-call</a><br>Amy Hood prepared remarks, commercial results</td>
+</tr>
+<tr class="even">
+<td>msft-openai-azure-contract-2025</td>
+<td>Microsoft / 2025-10-28</td>
+<td>remaining_performance_obligation</td>
+<td style="text-align: right;">$250.0bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Future customer revenue with likely overlap in later RPO.</td>
+<td>Q2 call says the large OpenAI commitment drove bookings; likely overlaps later RPO, but no contract-to-RPO reconciliation is published.</td>
+<td><a href="https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q1">microsoft-2026q1-call</a><br>Satya Nadella prepared remarks; incremental OpenAI Azure-services contract</td>
+</tr>
+<tr class="odd">
+<td>msft-openai-rpo-share-2026q2</td>
+<td>Microsoft / 2025-12-31</td>
+<td>remaining_performance_obligation</td>
+<td style="text-align: right;">$281.2bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Historical child of RPO and future revenue.</td>
+<td>Approximate child of December $625bn commercial RPO; likely includes the incremental $250bn Azure contract but no exact reconciliation is published.</td>
+<td><a href="https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q2">microsoft-2026q2-call</a><br>Amy Hood prepared remarks and Q&amp;A; approximately 45% of commercial RPO from OpenAI</td>
+</tr>
+<tr class="even">
+<td>msft-rpo-total-2026q3</td>
+<td>Microsoft / 2026-03-31</td>
+<td>remaining_performance_obligation</td>
+<td style="text-align: right;">$633.0bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: RPO is future revenue and cannot enter an obligation total.</td>
+<td>Contains the $627bn commercial RPO child and unearned-revenue context.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm">microsoft-2026q3-10q</a><br>Note 11, Unearned Revenue, final paragraph; total remaining performance obligations</td>
+</tr>
+<tr class="odd">
+<td>msft-debt-carrying-2026q3</td>
+<td>Microsoft / 2026-03-31</td>
+<td>reported_debt</td>
+<td style="text-align: right;">$40.3bn</td>
+<td>Included</td>
+<td>Included</td>
+<td>Display/inclusion: Additive carrying-value debt within the recognized balance-sheet-financing group.</td>
+<td>Same debt as the $46.156bn face-value alternate and $36.6bn fair-value disclosure.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm">microsoft-2026q3-10q</a><br>Note 9, Debt, carrying-value table; current and noncurrent balance-sheet lines</td>
+</tr>
+<tr class="even">
+<td>msft-debt-face-2026q3</td>
+<td>Microsoft / 2026-03-31</td>
+<td>reported_debt</td>
+<td style="text-align: right;">$46.2bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Duplicate nominal measurement of recognized debt.</td>
+<td>Gross-principal view of the same notes as the $40.262bn carrying-value debt.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm">microsoft-2026q3-10q</a><br>Note 9, Debt, face-value table</td>
+</tr>
+<tr class="odd">
+<td>orcl-capex-2026</td>
+<td>Oracle / 2026-05-31</td>
+<td>capital_expenditures</td>
+<td style="text-align: right;">$55.7bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Period cash outflow, not an ending obligation balance.</td>
+<td>Includes company-wide PP&amp;E purchases; no separately disclosed Oracle-funded GPU amount.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm">orcl-2026-10k</a><br>MD&amp;A p.&nbsp;52 and cash-flow statement p.&nbsp;68; purchases of property, plant and equipment</td>
+</tr>
+<tr class="even">
+<td>orcl-contract-liability-2026</td>
+<td>Oracle / 2026-05-31</td>
+<td>contract_liability</td>
+<td style="text-align: right;">$15.4bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Recognized customer contract balance that overlaps RPO; not borrowing or an incremental spend obligation.</td>
+<td>Conceptual subset of RPO; only $3.228bn of current deferred revenue is labeled cloud and no AI split is disclosed.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm">orcl-2026-10k</a><br>Balance sheet and Note 1, pp.&nbsp;71-74; current plus noncurrent deferred revenue</td>
+</tr>
+<tr class="odd">
+<td>orcl-customer-funding-combined-2026</td>
+<td>Oracle / 2026-05-31</td>
+<td>customer_funding_aggregate</td>
+<td style="text-align: right;">$75.0bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Mixed cash and in-kind customer funding with undisclosed split and overlaps.</td>
+<td>May overlap RPO, contract liabilities, and the $4.592bn cash-prepayment flow; cash and in-kind components are not split.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526265848/orcl-ex99_1.htm">orcl-2026q4-8k</a><br>Earnings highlights and management commentary on large AI contracts</td>
+</tr>
+<tr class="even">
+<td>orcl-cash-prepayment-flow-2026</td>
+<td>Oracle / 2026-05-31</td>
+<td>customer_prepayment</td>
+<td style="text-align: right;">$4.6bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Period cash inflow and overlapping contract-liability fact, not an additive debt or commitment balance.</td>
+<td>Can overlap deferred revenue, RPO, and the combined $75bn customer-funding aggregate.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm">orcl-2026-10k</a><br>Note 1 p.&nbsp;72 and cash-flow supplemental disclosure p.&nbsp;68</td>
+</tr>
+<tr class="odd">
+<td>orcl-customer-hardware-unknown-2026</td>
+<td>Oracle / 2026-05-31</td>
+<td>customer_supplied_hardware</td>
+<td style="text-align: right;">Unknown</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Unknown in-kind component; no separately disclosed amount.</td>
+<td>Unknown child component of the $75bn combined aggregate.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526265848/orcl-ex99_1.htm">orcl-2026q4-8k</a><br>Management commentary; mechanism further described in FY2026 Q3 results</td>
+</tr>
+<tr class="even">
+<td>orcl-finance-lease-pv-2026</td>
+<td>Oracle / 2026-05-31</td>
+<td>existing_finance_lease_liability</td>
+<td style="text-align: right;">$7.7bn</td>
+<td>Included</td>
+<td>Included</td>
+<td>Display/inclusion: Additive within the recognized balance-sheet financing group.</td>
+<td>Same leases as the finance portion of the $53.327bn nominal schedule.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm">orcl-2026-10k</a><br>Note 9, pp.&nbsp;88-89; finance lease liabilities</td>
+</tr>
+<tr class="odd">
+<td>orcl-operating-lease-pv-2026</td>
+<td>Oracle / 2026-05-31</td>
+<td>existing_operating_lease_liability</td>
+<td style="text-align: right;">$30.2bn</td>
+<td>Included</td>
+<td>Included</td>
+<td>Display/inclusion: Additive within the recognized balance-sheet financing group.</td>
+<td>Same leases as the operating portion of the $53.327bn nominal schedule.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm">orcl-2026-10k</a><br>Note 9, pp.&nbsp;88-89; operating lease liabilities</td>
+</tr>
+<tr class="even">
+<td>orcl-fcf-deficit-2026</td>
+<td>Oracle / 2026-05-31</td>
+<td>free_cash_flow</td>
+<td style="text-align: right;">−$23.7bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Derived period-flow context; not an ending obligation.</td>
+<td>Derived entirely from the separate OCF and capex rows.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm">orcl-2026-10k</a><br>Derived from MD&amp;A p.&nbsp;52: $31.977bn OCF minus $55.663bn cash capex</td>
+</tr>
+<tr class="odd">
+<td>orcl-funded-gpus-unknown-2026</td>
+<td>Oracle / 2026-05-31</td>
+<td>gpu_commitment</td>
+<td style="text-align: right;">Unknown</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: No separately disclosed amount or reliable residual calculation.</td>
+<td>Could sit within capex, payables, financing flows, leases, or customer structures depending on transaction.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm">orcl-2026-10k</a><br>Form 10-K and official FY2026 earnings materials reviewed; no separate amount</td>
+</tr>
+<tr class="even">
+<td>orcl-lessor-guarantee-2026</td>
+<td>Oracle / 2026-05-31</td>
+<td>guarantee</td>
+<td style="text-align: right;">$3.3bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Already contained in the parent lease commitment and therefore non-additive.</td>
+<td>Explicitly within the $260bn uncommenced-lease population.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm">orcl-2026-10k</a><br>Note 9, pp.&nbsp;88-89; guarantee of lessor borrowing</td>
+</tr>
+<tr class="odd">
+<td>orcl-uncommenced-leases-2026</td>
+<td>Oracle / 2026-05-31</td>
+<td>lease_not_yet_commenced</td>
+<td style="text-align: right;">$260.0bn</td>
+<td>Included</td>
+<td>Included</td>
+<td>Display/inclusion: Additive within the future nominal commitments group.</td>
+<td>Contains the lease associated with the up-to-$3.3bn lessor-borrowing guarantee.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm">orcl-2026-10k</a><br>Note 9, pp.&nbsp;88-89; leases not yet commenced</td>
+</tr>
+<tr class="even">
+<td>orcl-operating-cash-flow-2026</td>
+<td>Oracle / 2026-05-31</td>
+<td>operating_cash_flow</td>
+<td style="text-align: right;">$32.0bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Period cash flow, not an ending obligation balance.</td>
+<td>Cash-generation context; not debt or a contractual commitment.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm">orcl-2026-10k</a><br>MD&amp;A p.&nbsp;52 and cash-flow statement p.&nbsp;68</td>
+</tr>
+<tr class="odd">
+<td>orcl-existing-leases-nominal-2026</td>
+<td>Oracle / 2026-05-31</td>
+<td>other_contractual_commitment</td>
+<td style="text-align: right;">$53.3bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Duplicate nominal view of recognized lease liabilities.</td>
+<td>Alternate nominal view of both recognized lease-liability rows.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm">orcl-2026-10k</a><br>Note 9, pp.&nbsp;88-89; aggregate operating and finance lease payment schedules</td>
+</tr>
+<tr class="even">
+<td>orcl-meta-reported-contract-2025</td>
+<td>Oracle / 2025-09-19</td>
+<td>other_contractual_commitment</td>
+<td style="text-align: right;">$20.0bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Reported proposed future-revenue value, unconfirmed and potentially overlapping RPO.</td>
+<td>Could overlap Oracle RPO if a transaction closed; value and closing status are not company-confirmed.</td>
+<td><a href="https://www.investing.com/news/stock-market-news/oracle-in-talks-with-meta-on-20-billion-ai-cloud-computing-deal-bloomberg-reports-4247448">reuters-oracle-meta-2025-09</a><br>Reuters report attributing proposed value and talks status to Bloomberg</td>
+</tr>
+<tr class="odd">
+<td>orcl-openai-reported-contract-2025</td>
+<td>Oracle / 2025-09-10</td>
+<td>other_contractual_commitment</td>
+<td style="text-align: right;">$300.0bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Reported future-revenue contract value, unconfirmed and likely inside RPO.</td>
+<td>Likely overlaps Oracle RPO if reported terms are accurate; Oracle has not confirmed the value.</td>
+<td><a href="https://www.investing.com/news/stock-market-news/openai-oracle-sign-300-billion-computing-deal-wsj-reports-4234251">reuters-oracle-openai-2025-09</a><br>Reuters report attributing value and terms to The Wall Street Journal</td>
+</tr>
+<tr class="even">
+<td>orcl-purchase-power-2026</td>
+<td>Oracle / 2026-05-31</td>
+<td>purchase_commitment</td>
+<td style="text-align: right;">$13.3bn</td>
+<td>Included</td>
+<td>Included</td>
+<td>Display/inclusion: Additive within the future nominal commitments group.</td>
+<td>Power is the primary but undisclosed subcomponent; no separate power child is additive.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm">orcl-2026-10k</a><br>Note 9, pp.&nbsp;89-90; unconditional purchase and other obligations</td>
+</tr>
+<tr class="odd">
+<td>orcl-subsequent-purchase-2026</td>
+<td>Oracle / 2026-06-22</td>
+<td>purchase_commitment</td>
+<td style="text-align: right;">$19.0bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Excluded from the May 31 snapshot because it was entered after period end.</td>
+<td>Not in the May 31 $13.309bn schedule; include only in a clearly labeled event-updated, mixed-date view.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm">orcl-2026-10k</a><br>Note 9, p.&nbsp;90; subsequent-event sentence</td>
+</tr>
+<tr class="even">
+<td>orcl-four-q4-customer-threshold-blog-2026</td>
+<td>Oracle / 2026-05-31</td>
+<td>remaining_performance_obligation</td>
+<td style="text-align: right;">Unknown</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Blog-reported threshold with no exact amount; future-revenue context already inside RPO.</td>
+<td>The reported thresholds describe customer contracts already represented in RPO; no exact sum or customer mapping is disclosed.</td>
+<td><a href="https://blogs.oracle.com/ceo/from-the-q4-earnings-call">orcl-ceo-q4-blog</a><br>Paragraph stating that four customers each signed AI infrastructure contracts exceeding $8bn during Q4</td>
+</tr>
+<tr class="odd">
+<td>orcl-rpo-2026</td>
+<td>Oracle / 2026-05-31</td>
+<td>remaining_performance_obligation</td>
+<td style="text-align: right;">$638.0bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: RPO is a future-revenue measure and is categorically non-additive to debt or spend obligations.</td>
+<td>Includes deferred revenue and may include contracts discussed in customer reports; OCI-only share is unknown.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm">orcl-2026-10k</a><br>Note 1, pp.&nbsp;71-72 and MD&amp;A p.&nbsp;55</td>
+</tr>
+<tr class="even">
+<td>orcl-debt-carrying-2026</td>
+<td>Oracle / 2026-05-31</td>
+<td>reported_debt</td>
+<td style="text-align: right;">$129.5bn</td>
+<td>Included</td>
+<td>Included</td>
+<td>Display/inclusion: Additive within the recognized balance-sheet financing group.</td>
+<td>Same borrowings as the $130.105bn principal schedule.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm">orcl-2026-10k</a><br>Note 6, pp.&nbsp;82-85; current and noncurrent borrowings</td>
+</tr>
+<tr class="odd">
+<td>orcl-debt-principal-2026</td>
+<td>Oracle / 2026-05-31</td>
+<td>reported_debt</td>
+<td style="text-align: right;">$130.1bn</td>
+<td>Excluded</td>
+<td>Excluded</td>
+<td>Subtotal/exclusion: Duplicate measurement basis for the same recognized debt.</td>
+<td>Alternate gross-principal view of orcl-debt-carrying-2026.</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm">orcl-2026-10k</a><br>Note 6, pp.&nbsp;82-85; debt maturity schedule</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="permitted-subtotals" class="level2">
+<h2 class="anchored" data-anchor-id="permitted-subtotals">Permitted subtotals</h2>
+<p>These subtotals add rows only within the same validated group and reporting date. They must not be combined into one grand total.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 23%">
+<col style="width: 23%">
+<col style="width: 30%">
+<col style="width: 23%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Company / period</th>
+<th>Measurement group</th>
+<th style="text-align: right;">Amount</th>
+<th>Components</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Alphabet / 2026-03-31</td>
+<td>balance_sheet_financing</td>
+<td style="text-align: right;">$18.4bn</td>
+<td>goog-finance-lease-pv-2026q1;goog-operating-lease-pv-2026q1</td>
+</tr>
+<tr class="even">
+<td>Amazon / 2026-03-31</td>
+<td>balance_sheet_financing</td>
+<td style="text-align: right;">$235.5bn</td>
+<td>amzn-debt-carrying-2026q1;amzn-finance-lease-pv-2026q1;amzn-financing-obligation-carrying-2026q1;amzn-operating-lease-pv-2026q1;amzn-working-capital-borrowings-2026q1</td>
+</tr>
+<tr class="odd">
+<td>Amazon / 2026-03-31</td>
+<td>future_nominal_commitments</td>
+<td style="text-align: right;">$210.1bn</td>
+<td>amzn-purchase-obligations-2026q1;amzn-uncommenced-leases-2026q1</td>
+</tr>
+<tr class="even">
+<td>Meta / 2026-03-31</td>
+<td>balance_sheet_financing</td>
+<td style="text-align: right;">$86.8bn</td>
+<td>meta-debt-carrying-2026q1;meta-operating-lease-pv-2026q1</td>
+</tr>
+<tr class="odd">
+<td>Microsoft / 2025-06-30</td>
+<td>future_nominal_commitments</td>
+<td style="text-align: right;">$142.1bn</td>
+<td>msft-construction-commitments-2025;msft-purchase-commitments-2025</td>
+</tr>
+<tr class="even">
+<td>Microsoft / 2026-03-31</td>
+<td>balance_sheet_financing</td>
+<td style="text-align: right;">$125.4bn</td>
+<td>msft-debt-carrying-2026q3;msft-finance-lease-pv-2026q3;msft-operating-lease-pv-2026q3</td>
+</tr>
+<tr class="odd">
+<td>Microsoft / 2026-03-31</td>
+<td>future_nominal_commitments</td>
+<td style="text-align: right;">$196.6bn</td>
+<td>msft-uncommenced-leases-2026q3</td>
+</tr>
+<tr class="even">
+<td>Oracle / 2026-05-31</td>
+<td>balance_sheet_financing</td>
+<td style="text-align: right;">$167.4bn</td>
+<td>orcl-debt-carrying-2026;orcl-finance-lease-pv-2026;orcl-operating-lease-pv-2026</td>
+</tr>
+<tr class="odd">
+<td>Oracle / 2026-05-31</td>
+<td>future_nominal_commitments</td>
+<td style="text-align: right;">$273.3bn</td>
+<td>orcl-purchase-power-2026;orcl-uncommenced-leases-2026</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="estimates-and-unresolved-ambiguity" class="level2">
+<h2 class="anchored" data-anchor-id="estimates-and-unresolved-ambiguity">Estimates and unresolved ambiguity</h2>
+<ul>
+<li><strong>goog-capex-guidance-2026</strong> (estimated, medium confidence): Management expected a similar roughly 60% servers / 40% data centers and networking mix; just over half of ML compute was expected for Cloud.</li>
+<li><strong>goog-cash-capex-2026q1</strong> (regulator_confirmed, high confidence): Primarily technical infrastructure, but no AI-only allocation.</li>
+<li><strong>goog-deferred-revenue-2026q1</strong> (regulator_confirmed, high confidence): $7.162bn was current. Do not relabel the full balance as cash-funded AI infrastructure.</li>
+<li><strong>goog-customer-infrastructure-prepayment-unknown-2026q1</strong> (unknown, medium confidence): Unknown, not zero.</li>
+<li><strong>goog-customer-supplied-hardware-unknown-2026q1</strong> (unknown, medium confidence): Unknown, not zero.</li>
+<li><strong>goog-finance-lease-pv-2026q1</strong> (regulator_confirmed, high confidence): Associated finance-lease PP&amp;E was $4.833bn net; no AI-only allocation.</li>
+<li><strong>goog-operating-lease-pv-2026q1</strong> (regulator_confirmed, high confidence): Lease portfolio is primarily data centers, land, and offices; no AI-only allocation.</li>
+<li><strong>goog-fcf-2026q1</strong> (derived_from_filing, high confidence): Excludes noncash lease additions and is not cash available without other claims.</li>
+<li><strong>goog-energy-guarantees-2026q1</strong> (regulator_confirmed, high confidence): Stand-ready fair value was recognized but immaterial. Maximum is not current borrowing or a booked $9bn liability.</li>
+<li><strong>goog-vie-capital-child-2026q1</strong> (regulator_confirmed, high confidence): Expected to be recorded as a non-marketable security when funded.</li>
+<li><strong>goog-vie-contingent-child-2026q1</strong> (regulator_confirmed, high confidence): Accounted for as an equity derivative; March fair value was not material.</li>
+<li><strong>goog-vie-funding-2026q1</strong> (regulator_confirmed, high confidence): Investee is unnamed; do not label the full amount AI-infrastructure-specific.</li>
+<li><strong>goog-uncommenced-leases-2026q1</strong> (regulator_confirmed, high confidence): Not a lease liability at March 31. A related $0.634bn of prepayments was already paid and should not be added.</li>
+<li><strong>goog-finance-leases-nominal-2026q1</strong> (regulator_confirmed, high confidence): Reconciliation context only.</li>
+<li><strong>goog-operating-leases-nominal-2026q1</strong> (regulator_confirmed, high confidence): Reconciliation context only.</li>
+<li><strong>goog-power-ppa-failure-path-2026</strong> (regulator_confirmed, high confidence): Scenario only.</li>
+<li><strong>goog-power-ppa-lease-path-2026</strong> (regulator_confirmed, high confidence): Do not add absent reconciliation and do not add both mutually exclusive payment paths.</li>
+<li><strong>goog-april-backstop-execution-2026</strong> (regulator_confirmed, high confidence): Subsequent event; expected credit-derivative accounting.</li>
+<li><strong>goog-credit-backstop-fv-2026q1</strong> (regulator_confirmed, high confidence): Never add fair value and notional.</li>
+<li><strong>goog-credit-backstop-notional-2026q1</strong> (regulator_confirmed, high confidence): Contingent on specified defaults. Present separately as maximum-exposure scenario, not current debt.</li>
+<li><strong>goog-future-backstop-envelope-2026q1</strong> (regulator_confirmed, high confidence): Do not infer an exact $18.0bn residual because both the parent and execution are qualified.</li>
+<li><strong>goog-long-term-commitments-2026q1</strong> (regulator_confirmed, high confidence): Do not add to the broad parent.</li>
+<li><strong>goog-purchase-commitments-2026q1</strong> (regulator_confirmed, high confidence): Includes technical infrastructure, inventory, content licenses, and energy take-or-pay contracts. No supportable AI-only allocation.</li>
+<li><strong>goog-cloud-rpo-2026q1</strong> (regulator_confirmed, high confidence): Future revenue, not borrowing or required infrastructure spend.</li>
+<li><strong>goog-rpo-2026q1</strong> (regulator_confirmed, high confidence): Q1 definition newly includes original-term-one-year-or-less contracts, about $7.3bn, so year-end comparison is not like-for-like.</li>
+<li><strong>goog-debt-consolidated-2026q1</strong> (regulator_confirmed, medium confidence): Use as the company-labelled March debt stock. Preserve the undisclosed measurement basis and do not add the alternate debt-table or acquisition rows.</li>
+<li><strong>goog-debt-table-carrying-2026q1</strong> (derived_from_filing, high confidence): The table also reports $80.305bn face value. It does not explicitly reconcile all current acquired/facility debt.</li>
+<li><strong>goog-intersect-debt-assumed-2026q1</strong> (regulator_confirmed, high confidence): Intersect became a consolidated VIE because Alphabet is primary beneficiary; this debt is therefore no longer off-balance-sheet developer debt after closing.</li>
+<li><strong>goog-postq-cad-notes-2026</strong> (derived_from_filing, medium confidence): FX source: fed-h10-cad. Use detailed tranche total and preserve conflict.</li>
+<li><strong>goog-postq-eur-notes-2026</strong> (derived_from_filing, high confidence): FX source: fed-h10-eur. General corporate purposes, potentially including debt repayment; no AI allocation.</li>
+<li><strong>goog-postq-jpy-notes-2026</strong> (derived_from_filing, medium confidence): FX source: fed-h10-jpy. Use detailed tranche total and preserve conflict.</li>
+<li><strong>amzn-cash-capex-2026q1</strong> (regulator_confirmed, high confidence): Gross cash capex is used for the project-derived FCF default; it differs from Amazon’s net-of-proceeds/incentives non-GAAP basis.</li>
+<li><strong>amzn-total-commitments-2026q1</strong> (regulator_confirmed, high confidence): Useful only as a filing reconciliation; it is not a conventional debt balance or a single accounting category.</li>
+<li><strong>amzn-contract-liability-2026q1</strong> (derived_from_filing, medium confidence): Amazon records unearned revenue when payment is received or due, so this is not a clean cash-prepayment or GPU-funding measure.</li>
+<li><strong>amzn-customer-hardware-unknown-2026q1</strong> (unknown, unknown confidence): Absence of a located disclosure is not proof that no such arrangements exist.</li>
+<li><strong>amzn-finance-lease-pv-2026q1</strong> (regulator_confirmed, high confidence): Lease population includes server and networking equipment but also other assets; no AI-only allocation.</li>
+<li><strong>amzn-operating-lease-pv-2026q1</strong> (regulator_confirmed, high confidence): Portfolio includes fulfillment, data center, office, store, equipment, aircraft, and vehicle leases; no AI-only allocation.</li>
+<li><strong>amzn-financing-obligation-carrying-2026q1</strong> (regulator_confirmed, high confidence): Facilities include fulfillment-network and data-center projects; not wholly AI-specific and not disclosed developer debt.</li>
+<li><strong>amzn-financing-obligation-nominal-2026q1</strong> (regulator_confirmed, high confidence): Do not add to the carrying amount.</li>
+<li><strong>amzn-fcf-deficit-2026q1</strong> (derived_from_filing, high confidence): Direction is negative; no acquisition or debt/lease-principal adjustment is made.</li>
+<li><strong>amzn-anthropic-facility-2026q1</strong> (regulator_confirmed, high confidence): Amazon would deliver cash and receive convertible notes or stock; this is investee funding, not Amazon borrowing, RPO, or an infrastructure purchase.</li>
+<li><strong>amzn-openai-equity-commitment-2026q1</strong> (regulator_confirmed, high confidence): Investment funding, not Amazon debt or a GPU/server/power commitment.</li>
+<li><strong>amzn-uncommenced-leases-2026q1</strong> (regulator_confirmed, high confidence): No public facility-type or AI allocation; do not discount without contract-level timing and rates.</li>
+<li><strong>amzn-existing-leases-nominal-2026q1</strong> (derived_from_filing, high confidence): Reconciliation-only amount; never add to the $104.942bn combined present-value lease liabilities.</li>
+<li><strong>amzn-other-commitments-2026q1</strong> (regulator_confirmed, high confidence): Not a clean AI, data-center, or wholly off-balance-sheet measure.</li>
+<li><strong>amzn-power-quantity-2026q1</strong> (regulator_confirmed, high confidence): Quantity cannot be converted to dollars without prices, timing, and contract-level terms.</li>
+<li><strong>amzn-purchase-obligations-2026q1</strong> (regulator_confirmed, high confidence): Cannot be split publicly into GPU, server, power, media, software, or AI-only amounts. Generally cancellable ordinary-course orders are excluded from Amazon’s table.</li>
+<li><strong>amzn-openai-aws-expansion-2026q1</strong> (regulator_confirmed, high confidence): This is future contracted revenue to Amazon, not an Amazon infrastructure obligation.</li>
+<li><strong>amzn-rpo-2026q1</strong> (regulator_confirmed, high confidence): Future contracted revenue, not Amazon debt or future infrastructure spending.</li>
+<li><strong>amzn-debt-carrying-2026q1</strong> (regulator_confirmed, high confidence): Use this amount in the recognized balance-sheet financing view; the March notes were issued for general corporate purposes.</li>
+<li><strong>amzn-debt-payments-nominal-2026q1</strong> (regulator_confirmed, high confidence): Future interest makes this amount unsuitable as a carrying-value debt balance.</li>
+<li><strong>meta-cash-capex-2026q1</strong> (regulator_confirmed, high confidence): Gross cash P&amp;E purchases are used for the project-derived FCF default.</li>
+<li><strong>meta-contingent-cloud-capacity-2026q1</strong> (regulator_confirmed, high confidence): Use only as a contingent maximum scenario, not a base-case expected outflow.</li>
+<li><strong>meta-contract-liability-2026q1</strong> (regulator_confirmed, high confidence): Not evidence of customer-funded AI hardware and not a substitute for an undisclosed aggregate RPO.</li>
+<li><strong>meta-customer-hardware-unknown-2026q1</strong> (unknown, unknown confidence): Absence of a located disclosure is not proof that no such arrangements exist.</li>
+<li><strong>meta-finance-lease-pv-2025</strong> (regulator_confirmed, high confidence): Q1 2026 does not separately update finance-lease liabilities. Do not present this annual amount as a March 31 balance.</li>
+<li><strong>meta-operating-lease-pv-2026q1</strong> (regulator_confirmed, high confidence): Leases include data centers, offices, and network infrastructure; Meta does not isolate an AI-only amount.</li>
+<li><strong>meta-derived-fcf-2026q1</strong> (derived_from_filing, high confidence): Meta’s own reported FCF is $12.386bn because it additionally deducts $0.843bn finance-lease principal.</li>
+<li><strong>meta-hyperion-future-funding-2026q1</strong> (derived_from_filing, medium confidence): Rounding-sensitive residual, not an explicitly labeled line item. Meta’s approximate 20% share of the $27bn project budget is not a debt balance.</li>
+<li><strong>meta-hyperion-investment-2026q1</strong> (regulator_confirmed, high confidence): Asset already recognized; not future spend or debt.</li>
+<li><strong>meta-hyperion-maximum-exposure-2026q1</strong> (regulator_confirmed, high confidence): Not venture debt, expected loss, or one fixed payment; never add the parent and its children.</li>
+<li><strong>meta-hyperion-lease-2026q1</strong> (regulator_confirmed, high confidence): Renewal options beyond the initial commitment are not another fixed obligation.</li>
+<li><strong>meta-uncommenced-leases-2026q1</strong> (regulator_confirmed, high confidence): Retain as a standalone category total. It is not yet a recognized lease liability and is not cleanly AI-only.</li>
+<li><strong>meta-finance-lease-nominal-2025</strong> (regulator_confirmed, high confidence): Never add the gross and PV views.</li>
+<li><strong>meta-operating-lease-nominal-2025</strong> (regulator_confirmed, high confidence): Not additive to recognized lease liabilities and not the gross equivalent of the March 2026 operating lease balance.</li>
+<li><strong>meta-power-capacity-2026</strong> (company_confirmed, high confidence): Capacity cannot be converted to dollars without pricing, capacity factors, timing, and fixed-volume terms.</li>
+<li><strong>meta-hyperion-residual-guarantee-2026q1</strong> (regulator_confirmed, high confidence): Meta could owe only a facility fair-value shortfall under specified conditions, not automatically $28bn; payment was not probable and no liability was recorded.</li>
+<li><strong>meta-april-contract-increase-2026</strong> (regulator_confirmed, high confidence): Do not silently restate the March balance as $261.670bn.</li>
+<li><strong>meta-contractual-commitments-2026q1</strong> (regulator_confirmed, high confidence): Mixed infrastructure and non-AI Reality Labs bucket; Meta does not disclose a recognized versus unrecognized split.</li>
+<li><strong>meta-corning-agreement-2026</strong> (company_confirmed, high confidence): Named-supplier detail illuminates composition; it is not incremental unless reconciled by Meta.</li>
+<li><strong>meta-rpo-unknown-2026q1</strong> (unknown, unknown confidence): Meta discloses a practical-expedient policy for contracts of one year or less but no aggregate companywide backlog in the reviewed filings.</li>
+<li><strong>meta-debt-carrying-2026q1</strong> (regulator_confirmed, high confidence): Use carrying value for the March balance-sheet view; proceeds are not traced to AI-only assets.</li>
+<li><strong>meta-debt-face-2026q1</strong> (regulator_confirmed, high confidence): Do not add face, carrying, and fair-value measurements.</li>
+<li><strong>msft-capex-outlook-cy2026</strong> (company_confirmed, medium confidence): Forward-looking investment measure, not another contractual-commitment parent.</li>
+<li><strong>msft-cash-capex-2026q3</strong> (regulator_confirmed, high confidence): Do not add to the $31.9bn company capex measure.</li>
+<li><strong>msft-company-capex-2026q3</strong> (company_confirmed, high confidence): Do not add company capex, cash PP&amp;E, and finance leases.</li>
+<li><strong>msft-unearned-revenue-2026q3</strong> (regulator_confirmed, high confidence): Mainly volume licensing and other offerings paid in advance; cannot be relabelled customer-funded datacenter construction.</li>
+<li><strong>msft-customer-infrastructure-prepayment-unknown-2026q3</strong> (unknown, medium confidence): Unknown, not zero.</li>
+<li><strong>msft-customer-supplied-hardware-unknown-2026q3</strong> (unknown, medium confidence): Unknown, not zero; no filing evidence establishes customer ownership of Microsoft GPUs or servers.</li>
+<li><strong>msft-finance-lease-pv-2026q3</strong> (regulator_confirmed, high confidence): Heavily datacenter-related but no disclosed AI-only share.</li>
+<li><strong>msft-operating-lease-pv-2026q3</strong> (regulator_confirmed, high confidence): Portfolio includes datacenters, offices, R&amp;D facilities, and equipment; no AI-only allocation.</li>
+<li><strong>msft-fcf-2026q3</strong> (derived_from_filing, high confidence): Excludes noncash finance-lease additions.</li>
+<li><strong>msft-infrastructure-guarantee-unknown-2026q3</strong> (unknown, medium confidence): Negative finding is unknown, not zero; no Alphabet-like notional was disclosed.</li>
+<li><strong>msft-openai-funding-remaining-2026q3</strong> (derived_from_filing, high confidence): Investment funding, not disclosed as datacenter infrastructure funding. Microsoft is not OpenAI’s primary beneficiary.</li>
+<li><strong>msft-uncommenced-leases-2026q3</strong> (regulator_confirmed, high confidence): Not included in current lease liabilities and not discounted in the disclosure.</li>
+<li><strong>msft-construction-commitments-2025</strong> (regulator_confirmed, high confidence): Most recent detailed amount, but not updated in the March 2026 10-Q.</li>
+<li><strong>msft-contractual-leases-parent-2025</strong> (regulator_confirmed, high confidence): Never add to either annual children or current March lease rows.</li>
+<li><strong>msft-finance-leases-nominal-2026q3</strong> (regulator_confirmed, high confidence): Reconciliation only.</li>
+<li><strong>msft-operating-leases-nominal-2026q3</strong> (regulator_confirmed, high confidence): Reconciliation only.</li>
+<li><strong>msft-total-contractual-obligations-2025</strong> (regulator_confirmed, high confidence): Not reported debt and not directly comparable with current March balances.</li>
+<li><strong>msft-purchase-commitments-2025</strong> (regulator_confirmed, high confidence): No supportable allocation among GPUs, servers, power, or services; not updated in March 2026.</li>
+<li><strong>msft-commercial-rpo-2026q2</strong> (company_confirmed, high confidence): Retained to date the OpenAI percentage correctly.</li>
+<li><strong>msft-commercial-rpo-2026q3</strong> (company_confirmed, high confidence): Do not apply December’s 45% OpenAI share to this March balance.</li>
+<li><strong>msft-openai-azure-contract-2025</strong> (company_confirmed, high confidence): Customer demand/future Microsoft revenue, not an obligation for Microsoft to spend $250bn or evidence of customer-funded hardware.</li>
+<li><strong>msft-openai-rpo-share-2026q2</strong> (estimated, medium confidence): Display approximately $281bn to avoid false precision; never apply 45% to the March balance.</li>
+<li><strong>msft-rpo-total-2026q3</strong> (regulator_confirmed, high confidence): Future revenue, not Microsoft borrowing or future infrastructure spend.</li>
+<li><strong>msft-debt-carrying-2026q3</strong> (regulator_confirmed, high confidence): Senior unsecured obligations; no AI-specific proceeds allocation.</li>
+<li><strong>msft-debt-face-2026q3</strong> (regulator_confirmed, high confidence): Do not add face and carrying values.</li>
+<li><strong>orcl-capex-2026</strong> (regulator_confirmed, high confidence): Cash capex is a period flow and should not be added to ending obligations.</li>
+<li><strong>orcl-contract-liability-2026</strong> (regulator_confirmed, high confidence): Not a clean proxy for GPU financing or incremental future revenue.</li>
+<li><strong>orcl-customer-funding-combined-2026</strong> (company_confirmed, high confidence): Do not call the entire amount cash, prepayment, Oracle capex, Oracle-owned GPUs, or debt. Confidence is high only for the combined headline.</li>
+<li><strong>orcl-cash-prepayment-flow-2026</strong> (regulator_confirmed, high confidence): Narrower than all prepayments because Oracle applies a one-year practical expedient to some arrangements.</li>
+<li><strong>orcl-customer-hardware-unknown-2026</strong> (unknown, unknown confidence): Ownership, control, carrying value, customer allocation, and residual value cannot be inferred without contract terms.</li>
+<li><strong>orcl-finance-lease-pv-2026</strong> (regulator_confirmed, high confidence): Portfolio includes data centers but Oracle does not isolate an AI-only amount.</li>
+<li><strong>orcl-operating-lease-pv-2026</strong> (regulator_confirmed, high confidence): Portfolio includes data centers but Oracle does not isolate an AI-only amount.</li>
+<li><strong>orcl-fcf-deficit-2026</strong> (derived_from_filing, high confidence): Direction is negative: FY2026 operating cash flow did not cover cash capex. This does not identify which funding instrument filled the gap.</li>
+<li><strong>orcl-funded-gpus-unknown-2026</strong> (unknown, unknown confidence): Never derive as capex less $75bn or capex less $4.592bn; periods, scope, ownership, and measures do not align.</li>
+<li><strong>orcl-lessor-guarantee-2026</strong> (regulator_confirmed, high confidence): Legally distinct lessor debt unless the guarantee is called; not Oracle borrowing at period end.</li>
+<li><strong>orcl-uncommenced-leases-2026</strong> (regulator_confirmed, high confidence): Not a right-of-use asset or lease liability at May 31; no disclosed present value or AI-only split.</li>
+<li><strong>orcl-existing-leases-nominal-2026</strong> (derived_from_filing, high confidence): Reconciliation only; do not add to the $37.891bn combined present-value lease liability.</li>
+<li><strong>orcl-meta-reported-contract-2025</strong> (reported, low confidence): Oracle later confirms Meta as a large OCI customer but not this reported amount or that talks closed on those terms.</li>
+<li><strong>orcl-openai-reported-contract-2025</strong> (reported, low confidence): Oracle confirms OpenAI as a large OCI customer and infrastructure partner, not the reported $300bn amount or terms.</li>
+<li><strong>orcl-purchase-power-2026</strong> (regulator_confirmed, high confidence): Executory commitment, not conventional borrowing; Oracle does not disclose an AI-only or power-only split.</li>
+<li><strong>orcl-four-q4-customer-threshold-blog-2026</strong> (reported, low confidence): Official management blog only; no filing or investor-relations confirmation of the threshold was located. Four amounts greater than $8bn cannot be converted into an exact $32bn aggregate.</li>
+<li><strong>orcl-rpo-2026</strong> (regulator_confirmed, high confidence): Future contracted revenue, not Oracle debt or an infrastructure-spend obligation.</li>
+<li><strong>orcl-debt-carrying-2026</strong> (regulator_confirmed, high confidence): Use this carrying amount in the recognized balance-sheet view; proceeds fund general corporate purposes, not an identified AI-only pool.</li>
+<li><strong>orcl-debt-principal-2026</strong> (regulator_confirmed, high confidence): Shown only to reconcile principal to carrying value; never add both.</li>
+</ul>
+</section>
+<section id="nikkei-comparison-rule" class="level2">
+<h2 class="anchored" data-anchor-id="nikkei-comparison-rule">Nikkei comparison rule</h2>
+<p>The independent reconstruction is not forced to equal $1.65 trillion. Any row-level disagreement with Nikkei is stated in analyst notes only when Nikkei’s definition and value can be verified without reproducing paywalled material.</p>
+
+
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Independent research. Figures are educational, not investment advice.</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+    <a class="nav-link" href="./methodology.html">
+<p>Methodology</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="./references.html">
+<p>Source inventory</p>
+</a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

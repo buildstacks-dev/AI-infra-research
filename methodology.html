@@ -1,0 +1,1108 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="The source hierarchy, accounting rules, date policy, confidence labels, and non-additivity controls used in this investigation.">
+
+<title>Methodology – AI Infrastructure Commitments</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-48b46f97ccee4c367a79624ecd543036.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">AI Infrastructure Commitments</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">Overview</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-companies" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Companies</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-companies">    
+        <li>
+    <a class="dropdown-item" href="./company-notes/alphabet.html">
+ <span class="dropdown-text">Alphabet</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./company-notes/microsoft.html">
+ <span class="dropdown-text">Microsoft</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./company-notes/amazon.html">
+ <span class="dropdown-text">Amazon</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./company-notes/meta.html">
+ <span class="dropdown-text">Meta</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./company-notes/oracle.html">
+ <span class="dropdown-text">Oracle</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-evidence" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Evidence</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-evidence">    
+        <li>
+    <a class="dropdown-item" href="./methodology.html">
+ <span class="dropdown-text">Methodology</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./limitations.html">
+ <span class="dropdown-text">Limitations</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./audit-report.html">
+ <span class="dropdown-text">Audit report</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./references.html">
+ <span class="dropdown-text">Sources</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./review-checklist.html">
+ <span class="dropdown-text">Review checklist</span></a>
+  </li>  
+    </ul>
+  </li>
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#research-workflow" id="toc-research-workflow" class="nav-link active" data-scroll-target="#research-workflow">Research workflow</a></li>
+  <li><a href="#source-hierarchy" id="toc-source-hierarchy" class="nav-link" data-scroll-target="#source-hierarchy">Source hierarchy</a>
+  <ul class="collapse">
+  <li><a href="#source-acquisition-and-provenance" id="toc-source-acquisition-and-provenance" class="nav-link" data-scroll-target="#source-acquisition-and-provenance">Source acquisition and provenance</a></li>
+  </ul></li>
+  <li><a href="#dates-and-period-alignment" id="toc-dates-and-period-alignment" class="nav-link" data-scroll-target="#dates-and-period-alignment">Dates and period alignment</a></li>
+  <li><a href="#evidence-model" id="toc-evidence-model" class="nav-link" data-scroll-target="#evidence-model">Evidence model</a></li>
+  <li><a href="#accounting-taxonomy" id="toc-accounting-taxonomy" class="nav-link" data-scroll-target="#accounting-taxonomy">Accounting taxonomy</a>
+  <ul class="collapse">
+  <li><a href="#lease-recognition-and-present-value" id="toc-lease-recognition-and-present-value" class="nav-link" data-scroll-target="#lease-recognition-and-present-value">Lease recognition and present value</a></li>
+  <li><a href="#purchase-commitments" id="toc-purchase-commitments" class="nav-link" data-scroll-target="#purchase-commitments">Purchase commitments</a></li>
+  <li><a href="#rpo-prepayments-and-supplied-hardware" id="toc-rpo-prepayments-and-supplied-hardware" class="nav-link" data-scroll-target="#rpo-prepayments-and-supplied-hardware">RPO, prepayments, and supplied hardware</a></li>
+  <li><a href="#project-finance-and-legal-debt" id="toc-project-finance-and-legal-debt" class="nav-link" data-scroll-target="#project-finance-and-legal-debt">Project finance and legal debt</a></li>
+  </ul></li>
+  <li><a href="#non-additivity-controls" id="toc-non-additivity-controls" class="nav-link" data-scroll-target="#non-additivity-controls">Non-additivity controls</a></li>
+  <li><a href="#confirmation-and-confidence" id="toc-confirmation-and-confidence" class="nav-link" data-scroll-target="#confirmation-and-confidence">Confirmation and confidence</a></li>
+  <li><a href="#ai-specificity-assessment" id="toc-ai-specificity-assessment" class="nav-link" data-scroll-target="#ai-specificity-assessment">AI-specificity assessment</a></li>
+  <li><a href="#currency-and-derived-measures" id="toc-currency-and-derived-measures" class="nav-link" data-scroll-target="#currency-and-derived-measures">Currency and derived measures</a></li>
+  <li><a href="#validation-and-audit-trail" id="toc-validation-and-audit-trail" class="nav-link" data-scroll-target="#validation-and-audit-trail">Validation and audit trail</a></li>
+  <li><a href="#reproducing-the-evidence-outputs" id="toc-reproducing-the-evidence-outputs" class="nav-link" data-scroll-target="#reproducing-the-evidence-outputs">Reproducing the evidence outputs</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Methodology</h1>
+<p class="subtitle lead">How the evidence is sourced, classified, compared, and audited</p>
+</div>
+
+<div>
+  <div class="description">
+    The source hierarchy, accounting rules, date policy, confidence labels, and non-additivity controls used in this investigation.
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p class="research-kicker">
+Evidence before arithmetic
+</p>
+<p>This project tests the claim that five US technology companies have about $1.65 trillion of “hidden AI debt.” It does not assume the claim is either true or false. The narrower question is: <strong>what has each company actually borrowed, leased, promised to buy, guaranteed, or contracted to deliver—and how is each amount measured?</strong></p>
+<p>The principal reconstruction is frozen at <strong>2026-07-20, 23:59 America/Los_Angeles</strong>. The <a href="https://asia.nikkei.com/business/technology/five-us-tech-giants-hidden-debts-soar-to-1.65tn-on-opaque-ai-funding">Nikkei investigation</a> is treated as the provenance of the headline claim, not as the numerical source for this dataset. Its visible publication time was July 21 in Japan but still July 20 in the research timezone. No paywalled text is reproduced.</p>
+<div class="callout callout-style-default callout-important callout-titled" title="The project does not publish a grand ‘hidden debt’ total">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>The project does not publish a grand ‘hidden debt’ total
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Debt carrying values, present-value lease liabilities, undiscounted future commitments, contingent guarantee ceilings, period cash flows, and future customer revenue are different measures. The dataset permits addition only inside a clearly labeled, internally consistent view. It does not force the evidence to equal $1.65 trillion.</p>
+</div>
+</div>
+<section id="research-workflow" class="level2">
+<h2 class="anchored" data-anchor-id="research-workflow">Research workflow</h2>
+<p>The work proceeds in four ordered stages.</p>
+<ol type="1">
+<li><strong>Acquire and register sources.</strong> Record the canonical URL, issuer, form, accession number where applicable, publication date, fiscal reporting date, retrieval date, and exact filing locator.</li>
+<li><strong>Extract evidence.</strong> Capture only facts relevant to borrowing, leases, purchase and power commitments, guarantees, joint ventures, customer contracts, customer funding, capital expenditure, and related accounting.</li>
+<li><strong>Normalize without erasing differences.</strong> Store amount basis, recognition status, commencement status, AI specificity, confirmation status, confidence, reporting period, parent/child lineage, and possible overlap alongside every amount.</li>
+<li><strong>Validate before presenting.</strong> Reject invalid categories, missing sources, duplicate identifiers, additive parent/child pairs, mislabeled lease measures, RPO in obligation totals, and unknown values represented as zero.</li>
+</ol>
+<p>The human-readable source notes are in <code>sources/source_notes/</code>. Manually entered evidence—with a source and explanation—is split by workstream across <code>data/manual_overrides/*.yml</code>. Validated outputs are written to <code>data/processed/</code> and copied into the site as <a href="assets/data/evidence.csv">CSV</a> and <a href="assets/data/evidence.json">JSON</a>. The row-level inclusion and exclusion record is generated as <code>AUDIT_REPORT.md</code> and <a href="./audit-report.html">rendered here</a>.</p>
+</section>
+<section id="source-hierarchy" class="level2">
+<h2 class="anchored" data-anchor-id="source-hierarchy">Source hierarchy</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Priority</th>
+<th>Sources</th>
+<th>How they are used</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Tier 1</td>
+<td>SEC filings and Inline XBRL; official company earnings materials; FASB standards; SEC guidance; BIS publications; statutes</td>
+<td>Controls company facts, accounting treatment, regulatory context, and legal framing</td>
+</tr>
+<tr class="even">
+<td>Tier 2</td>
+<td>Reuters, major credit-rating agencies, <em>The Wall Street Journal</em>, <em>Financial Times</em>, and Nikkei</td>
+<td>Used for reported contract values, external estimates, and the claim being tested; never promoted to company confirmation</td>
+</tr>
+<tr class="odd">
+<td>Tier 3</td>
+<td>Other reputable financial publications</td>
+<td>Used only when necessary and visibly labeled</td>
+</tr>
+</tbody>
+</table>
+<p>Blogs, social posts, and analyst commentary may identify a lead but do not confirm a material figure. An official company blog can confirm what management said, but it still ranks below a filed financial-statement fact when the two address the same question.</p>
+<section id="source-acquisition-and-provenance" class="level3">
+<h3 class="anchored" data-anchor-id="source-acquisition-and-provenance">Source acquisition and provenance</h3>
+<p>The source register is maintained across <code>sources/*.yml</code> and merged during validation. For SEC filings it records the accession and direct EDGAR document URL, rather than a search-results page. For cached documents it also records a local path and SHA-256 checksum. Accounting PDFs and the BIS paper were cached locally; exact paragraph or printed-page locators are retained.</p>
+<p>Automated SEC requests in this research environment received HTTP 403 responses for some documents. The project therefore preserves the fetch script, canonical EDGAR URLs, accession numbers, and independently checked locators rather than pretending the cache is complete. Re-running <code>scripts/fetch_sec.py</code> from an environment with SEC access is a pre-publication review item.</p>
+</section>
+</section>
+<section id="dates-and-period-alignment" class="level2">
+<h2 class="anchored" data-anchor-id="dates-and-period-alignment">Dates and period alignment</h2>
+<p>An amount can be accurate and still be misleading if its date is hidden. Every evidence row carries both a <strong>reporting period</strong> and a <strong>filing or publication date</strong>.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Company</th>
+<th style="text-align: right;">Latest balance-sheet date used at the cutoff</th>
+<th>Important alignment note</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm">Alphabet</a></td>
+<td style="text-align: right;">2026-03-31</td>
+<td>Later financing transactions are flows after quarter-end, not a later consolidated debt balance</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm">Microsoft</a></td>
+<td style="text-align: right;">2026-03-31</td>
+<td>Construction and purchase-commitment detail remains dated <a href="https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm">2025-06-30</a> because the March 10-Q did not update it</td>
+</tr>
+<tr class="odd">
+<td><a href="https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm">Amazon</a></td>
+<td style="text-align: right;">2026-03-31</td>
+<td>The latest commitments table is a nominal payment schedule containing recognized and unrecognized categories</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm">Meta</a></td>
+<td style="text-align: right;">2026-03-31</td>
+<td>An approximately $24 billion post-quarter contract increase is a subsequent event, not part of the March balance</td>
+</tr>
+<tr class="odd">
+<td><a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm">Oracle</a></td>
+<td style="text-align: right;">2026-05-31</td>
+<td>A $19 billion post-year-end purchase commitment is shown only as a later event, not backdated into May 31</td>
+</tr>
+</tbody>
+</table>
+<p>The comparison follows these rules:</p>
+<ul>
+<li>Use the latest comparable filing available before the cutoff.</li>
+<li>Retain older annual detail when an interim filing does not update it, but show the older date.</li>
+<li>Do not mechanically roll commitments forward by subtracting cash expenditure.</li>
+<li>Keep subsequent events in a separate, explicitly dated view.</li>
+<li>Treat capital expenditure, operating cash flow, and free cash flow as <strong>period flows</strong>, not ending balances.</li>
+<li>Do not imply that five companies with different fiscal calendars were measured at one simultaneous instant.</li>
+</ul>
+</section>
+<section id="evidence-model" class="level2">
+<h2 class="anchored" data-anchor-id="evidence-model">Evidence model</h2>
+<p>Each row answers more than “how much?”</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Field</th>
+<th>Question it answers</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>category</code> and <code>subcategory</code></td>
+<td>What kind of borrowing, contract, funding arrangement, revenue measure, or cash-flow item is this?</td>
+</tr>
+<tr class="even">
+<td><code>amount_basis</code></td>
+<td>Is this carrying value, present value, nominal undiscounted cash, a period flow, a forecast, or a mixed/undisclosed basis?</td>
+</tr>
+<tr class="odd">
+<td><code>balance_sheet_status</code></td>
+<td>Is it a recognized liability, asset, contract liability, unrecognized commitment, future-revenue disclosure, or period flow?</td>
+</tr>
+<tr class="even">
+<td><code>commencement_status</code></td>
+<td>Has the lease or contractual access begun?</td>
+</tr>
+<tr class="odd">
+<td><code>ai_specificity</code></td>
+<td>Is it explicitly AI-specific, broadly cloud/data-center-related, mixed/company-wide, or unknown?</td>
+</tr>
+<tr class="even">
+<td><code>confirmation_status</code></td>
+<td>Who established it: regulator, company, publication, estimator, project arithmetic, or nobody?</td>
+</tr>
+<tr class="odd">
+<td><code>confidence</code></td>
+<td>How complete and unambiguous are the definition, date, amount, and overlap?</td>
+</tr>
+<tr class="even">
+<td><code>parent_record_id</code> and <code>possible_overlap</code></td>
+<td>Is it a child, alternate measurement, or potentially overlapping amount?</td>
+</tr>
+<tr class="odd">
+<td>inclusion flags and reason</td>
+<td>Does it appear in a labeled comparison or additive view, and why?</td>
+</tr>
+</tbody>
+</table>
+<p>Unknown values remain null. They are never entered as zero and never replaced with a residual merely to complete a chart.</p>
+</section>
+<section id="accounting-taxonomy" class="level2">
+<h2 class="anchored" data-anchor-id="accounting-taxonomy">Accounting taxonomy</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Category</th>
+<th>Plain-language meaning</th>
+<th>Accounting treatment at the reporting date</th>
+<th>Primary economic risk</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Conventional borrowing</td>
+<td>Cash raised from lenders or bondholders</td>
+<td>Debt liability, generally carried at amortized cost</td>
+<td>Refinancing, interest cost, covenant, and repayment risk</td>
+</tr>
+<tr class="even">
+<td>Existing lease liability</td>
+<td>Present obligation for access that has begun</td>
+<td>Right-of-use asset and lease liability recognized at commencement</td>
+<td>Fixed rent can outlast useful demand; asset can later be impaired</td>
+</tr>
+<tr class="odd">
+<td>Lease not yet commenced</td>
+<td>Signed future access to a facility or equipment</td>
+<td>Disclosed commitment; generally no lease asset/liability until the asset is available</td>
+<td>Construction, power, timing, utilization, and long-duration fixed-cost risk</td>
+</tr>
+<tr class="even">
+<td>Purchase or construction commitment</td>
+<td>Promise to buy equipment, capacity, construction, or services</td>
+<td>Often executory until delivery; what arrives may become an asset, inventory, or expense</td>
+<td>Price, obsolescence, cancellation, supplier, and utilization risk</td>
+</tr>
+<tr class="odd">
+<td>Power commitment</td>
+<td>Electricity or generation arrangement</td>
+<td>Depends on fixed quantities, derivative, lease, and normal-purchase terms</td>
+<td>Power availability, price, delivery, and stranded-capacity risk</td>
+</tr>
+<tr class="even">
+<td>Guarantee or backstop</td>
+<td>Support payable only under stated conditions</td>
+<td>May require fair-value or contingent-liability accounting; the maximum is not necessarily expected loss</td>
+<td>Counterparty default, project failure, recovery value, and tail risk</td>
+</tr>
+<tr class="odd">
+<td>Joint-venture commitment</td>
+<td>Equity funding, lease, guarantee, or other support for a separate vehicle</td>
+<td>Depends on consolidation, control, guarantees, and the individual contracts</td>
+<td>Economic dependence can exceed the investor’s legal debt balance</td>
+</tr>
+<tr class="even">
+<td>RPO</td>
+<td>Transaction price allocated to services not yet delivered</td>
+<td>Future-revenue disclosure, not borrowing or infrastructure spend</td>
+<td>Customer concentration, cancellation/performance, margin, and delivery risk</td>
+</tr>
+<tr class="odd">
+<td>Customer cash prepayment</td>
+<td>Cash received before some future service</td>
+<td>Contract liability until performance, subject to contract terms</td>
+<td>Refund, financing-component, concentration, and execution risk</td>
+</tr>
+<tr class="even">
+<td>Customer-supplied hardware</td>
+<td>Equipment provided in kind</td>
+<td>Ownership and recognition depend on the contract; not automatically cash or revenue</td>
+<td>Control, valuation, replacement, residual-value, and service-delivery risk</td>
+</tr>
+</tbody>
+</table>
+<section id="lease-recognition-and-present-value" class="level3">
+<h3 class="anchored" data-anchor-id="lease-recognition-and-present-value">Lease recognition and present value</h3>
+<p>Under FASB Topic 842, commencement is when the lessor makes the underlying asset available to the lessee. At that date, paragraph 842-20-25-1 requires recognition of both a right-of-use asset and a lease liability (<a href="https://storage.fasb.org/ASU%202016-02_Section%20A.pdf">ASU 2016-02, printed p.&nbsp;101 / PDF p.&nbsp;107</a>). Paragraph 842-20-30-1 measures the liability as the present value of unpaid lease payments at commencement; paragraph 842-20-30-5 explains the related right-of-use-asset measurement (printed p.&nbsp;103 / PDF p.&nbsp;109).</p>
+<p>Paragraph 842-20-50-6 separately requires an undiscounted maturity analysis reconciled to the recognized liability (printed p.&nbsp;111 / PDF p.&nbsp;117). That is why an undiscounted payment schedule must never be added to the liability it explains. Recognition of an asset and liability is also not an immediate loss: right-of-use-asset impairment is a separate analysis under paragraph 842-20-35-9 (printed p.&nbsp;105 / PDF p.&nbsp;111).</p>
+<p>The site’s lease calculator is educational. Its assumed rate is not applied to any company because public aggregate disclosures do not provide enough contract-level commencement dates, payment shapes, options, or discount rates to construct a defensible company present value.</p>
+</section>
+<section id="purchase-commitments" class="level3">
+<h3 class="anchored" data-anchor-id="purchase-commitments">Purchase commitments</h3>
+<p>The <a href="https://www.sec.gov/rules-regulations/2003/01/disclosure-managements-discussion-analysis-about-balance-sheet-arrangements-aggregate-contractual">SEC’s 2003 contractual-obligations release</a> explains that some purchase obligations are executory contracts and are therefore not recognized GAAP liabilities, even though they can be important cash requirements. The <a href="https://www.sec.gov/files/rules/final/2020/33-10890.pdf">SEC’s 2020 MD&amp;A modernization release, Release 33-10890, p.&nbsp;132</a> replaced the prescriptive contractual-obligations table with principles-based discussion of material cash requirements. Neither rule makes a disclosed purchase commitment conventional borrowing.</p>
+<p>When equipment or construction is delivered, the accounting follows what the company receives. Hardware and completed construction may be capitalized and depreciated; services or consumed power may be expensed under the applicable policy. The project does not assume every purchase commitment becomes a lease liability.</p>
+</section>
+<section id="rpo-prepayments-and-supplied-hardware" class="level3">
+<h3 class="anchored" data-anchor-id="rpo-prepayments-and-supplied-hardware">RPO, prepayments, and supplied hardware</h3>
+<p>FASB Topic 606 paragraph 606-10-50-13 defines RPO as transaction price allocated to wholly or partly unsatisfied performance obligations and requires an explanation of expected revenue-recognition timing (<a href="https://storage.fasb.org/ASU%202014-09_Section%20A.pdf">ASU 2014-09, printed p.&nbsp;46 / PDF p.&nbsp;52</a>). RPO is therefore future contracted revenue—not company debt and not a promise to spend the same amount on infrastructure.</p>
+<p>Paragraph 606-10-45-2 treats customer consideration received before performance as a contract liability (printed p.&nbsp;42 / PDF p.&nbsp;48), and paragraph 606-10-55-46 recognizes revenue when the promised goods or services transfer (printed p.&nbsp;59 / PDF p.&nbsp;65). A cash prepayment is a different, usually narrower funding fact than an aggregate RPO disclosure and is not already earned revenue. Depending on disclosure exemptions and contract scope, it may overlap RPO but is not automatically a subset of every published RPO amount. Customer-supplied hardware is different again: without contract-specific evidence, it cannot be treated as cash received, company-owned equipment, or recognized revenue.</p>
+</section>
+<section id="project-finance-and-legal-debt" class="level3">
+<h3 class="anchored" data-anchor-id="project-finance-and-legal-debt">Project finance and legal debt</h3>
+<p>The <a href="https://www.bis.org/publ/qtrpdf/r_qt2603u.htm">BIS March 2026 Quarterly Review, box p.&nbsp;4 / PDF p.&nbsp;10</a> describes structures in which a joint venture or special-purpose vehicle raises project debt while a hyperscaler supports the economics through a lease, capacity contract, minority investment, or guarantee. The project records the hyperscaler’s own obligation and the developer’s legal borrowing separately. A developer loan is not silently reassigned to the customer, and the same project is not counted once as developer debt and again as the lease that supports it.</p>
+<p><a href="https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title11-section365">11 U.S.C. §365</a> is used only for narrow context: assumption or rejection of executory contracts and unexpired leases is governed by statute and court process. The analysis does not predict bankruptcy, contract rejection, or recovery for any company.</p>
+</section>
+</section>
+<section id="non-additivity-controls" class="level2">
+<h2 class="anchored" data-anchor-id="non-additivity-controls">Non-additivity controls</h2>
+<p>The central calculation rule is: <strong>definition first, amount second</strong>.</p>
+<ol type="1">
+<li><strong>Choose one measurement view.</strong> Carrying debt is not added to face value, fair value, principal-and-interest schedules, or cash proceeds from later issuance. Present-value lease liabilities are not added to undiscounted payments for those leases.</li>
+<li><strong>Separate recognized and uncommenced leases.</strong> A nominal not-yet-commenced commitment can appear in a future-commitment view, but never masquerades as a current present-value liability.</li>
+<li><strong>Never add parent and child.</strong> A filing’s total commitments, a disclosed subcategory, a named supplier contract, and a guarantee inside a lease population cannot all be treated as incremental.</li>
+<li><strong>Preserve unresolved overlap.</strong> If a company does not reconcile broad purchases with uncommenced leases or named projects, the project does not assume the buckets are independent.</li>
+<li><strong>Exclude RPO from obligation totals.</strong> It belongs to the future-revenue group. Deferred revenue may be a subset of RPO and is not added again.</li>
+<li><strong>Do not net customer funding mechanically.</strong> Cash prepayments and customer-supplied hardware are different. Neither is automatically subtracted from capex, leases, debt, or RPO.</li>
+<li><strong>Do not infer an AI share.</strong> “Primarily data centers,” “technical infrastructure,” or “cloud capacity” is not the same as 100% AI.</li>
+<li><strong>Do not substitute secondary estimates.</strong> A reported contract value or ratings-adjusted debt measure remains a separate, visibly labeled row.</li>
+</ol>
+<p>Rows may be additive only inside one of these views:</p>
+<ul>
+<li><strong>Recognized balance-sheet financing:</strong> one carrying-value view of conventional borrowing plus present-value existing lease liabilities, with scope clearly stated.</li>
+<li><strong>Future nominal commitments:</strong> non-overlapping uncommenced leases and purchase/other commitments as of the same date, each labeled nominal and unrecognized.</li>
+<li><strong>Future revenue, customer funding, period cash flow, and contextual measures:</strong> displayed separately and not rolled into either obligation view.</li>
+</ul>
+</section>
+<section id="confirmation-and-confidence" class="level2">
+<h2 class="anchored" data-anchor-id="confirmation-and-confidence">Confirmation and confidence</h2>
+<p>Confirmation identifies <strong>who says it</strong>; confidence identifies <strong>how well the row is defined</strong>. They are independent.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Confirmation label</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Regulator-confirmed</td>
+<td>Directly stated in a filing, Inline XBRL fact, standard, regulation, or statute</td>
+</tr>
+<tr class="even">
+<td>Company-confirmed</td>
+<td>Stated in an official company release, presentation, or call material but not located as a filed fact</td>
+</tr>
+<tr class="odd">
+<td>Reported</td>
+<td>Attributed to a named Tier 2 publication without primary confirmation</td>
+</tr>
+<tr class="even">
+<td>Estimated</td>
+<td>Calculated by a ratings agency, publication, or this project using explicit assumptions</td>
+</tr>
+<tr class="odd">
+<td>Derived from filing</td>
+<td>Reproducible arithmetic from identified filing inputs</td>
+</tr>
+<tr class="even">
+<td>Unknown</td>
+<td>Public evidence does not establish the value or identity</td>
+</tr>
+</tbody>
+</table>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Confidence</th>
+<th>Test</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>High</td>
+<td>Exact primary definition, date, amount, and locator; no unresolved material overlap for the stated use</td>
+</tr>
+<tr class="even">
+<td>Medium</td>
+<td>Primary fact with scope limitation, clean derivation from strong inputs, or well-sourced reporting with a clear method</td>
+</tr>
+<tr class="odd">
+<td>Low</td>
+<td>Estimate, ambiguous scope, unresolved overlap, incomplete timing, or unconfirmed reporting</td>
+</tr>
+<tr class="even">
+<td>Unknown</td>
+<td>No supportable value; the field remains null</td>
+</tr>
+</tbody>
+</table>
+<p>For example, <a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526265848/orcl-ex99_1.htm">Oracle’s $75 billion combined prepaid/customer-supplied-hardware statement</a> is company-confirmed with high confidence <strong>as a combined headline</strong>, but the cash/in-kind split and customer allocations are unknown. A precise-looking chart must preserve both truths.</p>
+</section>
+<section id="ai-specificity-assessment" class="level2">
+<h2 class="anchored" data-anchor-id="ai-specificity-assessment">AI-specificity assessment</h2>
+<p>The project uses four labels:</p>
+<ul>
+<li><code>ai_specific</code>: the primary source explicitly ties the item to AI infrastructure or a named AI arrangement.</li>
+<li><code>cloud_or_data_center_related</code>: the source ties it to cloud, technical infrastructure, power, or data centers but supplies no AI-only share.</li>
+<li><code>mixed_or_company_wide</code>: the disclosed bucket also includes material non-AI uses, such as content, offices, fulfillment, consumer hardware, or general corporate financing.</li>
+<li><code>unknown</code>: the public source does not establish scope.</li>
+</ul>
+<p>Direction-of-change statements—such as management saying capex growth is driven by AI—do not justify assigning an AI percentage to a balance or commitment.</p>
+</section>
+<section id="currency-and-derived-measures" class="level2">
+<h2 class="anchored" data-anchor-id="currency-and-derived-measures">Currency and derived measures</h2>
+<p>The periodic filings in the main comparison report in US dollars. When a transaction is denominated in another currency, the original amount is retained and any illustrative USD conversion uses the dated Federal Reserve H.10 observation. A transaction-date conversion is not represented as a later GAAP carrying value.</p>
+<p>The project-standard free-cash-flow derivation is:</p>
+<blockquote class="blockquote">
+<p>operating cash flow minus cash purchases of property and equipment</p>
+</blockquote>
+<p>It is labeled <code>derived_from_filing</code>. If a company’s non-GAAP definition also adjusts proceeds, incentives, or finance-lease principal, that measure is shown separately and reconciled. Free cash flow is context for funding capacity, not an obligation balance.</p>
+</section>
+<section id="validation-and-audit-trail" class="level2">
+<h2 class="anchored" data-anchor-id="validation-and-audit-trail">Validation and audit trail</h2>
+<p>The schema forbids extra fields and validates enumerated categories, date and URL formats, source tiers, non-negative stored magnitudes, explicit negative display direction where needed, and required exclusion reasons. Cross-row validation then checks that:</p>
+<ul>
+<li>every evidence row points to a registered source;</li>
+<li>record and source identifiers are unique;</li>
+<li>a parent and its child are not both additive in the same view;</li>
+<li>recognized lease liabilities use carrying value or present value;</li>
+<li>uncommenced leases are not presented as recognized present value;</li>
+<li>AI-specific purchase commitments have explicit supporting evidence;</li>
+<li>mixed comparison periods carry a date-alignment note;</li>
+<li>RPO cannot enter an obligation total; and</li>
+<li>customer-supplied hardware cannot be treated automatically as a cash contract liability.</li>
+</ul>
+<p>The generated audit report lists every included and excluded row, the reason, overlap warning, estimate, unknown, and secondary report. Passing a schema check does not make unlike categories comparable; editorial review remains required.</p>
+</section>
+<section id="reproducing-the-evidence-outputs" class="level2">
+<h2 class="anchored" data-anchor-id="reproducing-the-evidence-outputs">Reproducing the evidence outputs</h2>
+<p>From the repository root, the intended sequence is:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> sync <span class="at">--all-groups</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> run python <span class="at">-m</span> scripts.validate_data</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> run python <span class="at">-m</span> scripts.normalize_data</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> run pytest</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="ex">quarto</span> render site</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Review <a href="./limitations.html">Limitations</a> before interpreting any total, consult the <a href="./references.html">source register</a> for exact locators, and complete the <a href="./review-checklist.html">human review checklist</a> before any publication action.</p>
+
+
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Independent research. Figures are educational, not investment advice.</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+    <a class="nav-link active" href="./methodology.html" aria-current="page">
+<p>Methodology</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="./references.html">
+<p>Source inventory</p>
+</a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>
