@@ -8,7 +8,7 @@
 
 <meta name="description" content="The source, accounting, data, editorial, accessibility, and operational checks required before publication.">
 
-<title>Pre-publication review checklist – AI Infrastructure Commitments</title>
+<title>Publication review checklist – AI Infrastructure Commitments</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -192,8 +192,8 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Pre-publication review checklist</h1>
-<p class="subtitle lead">Human sign-off required before GitHub, Pages, or X publication</p>
+<h1 class="title">Publication review checklist</h1>
+<p class="subtitle lead">GitHub and Pages are live; X remains gated pending human sign-off</p>
 </div>
 
 <div>
@@ -218,17 +218,17 @@ ul.task-list li input[type="checkbox"] {
 <p class="research-kicker">
 Publication gate
 </p>
-<div class="callout callout-style-default callout-important callout-titled" title="Not approved for publication">
+<div class="callout callout-style-default callout-note callout-titled" title="GitHub and Pages publication approved">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Important</span>Not approved for publication
+<span class="screen-reader-only">Note</span>GitHub and Pages publication approved
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>This checklist is a review artifact, not approval. <strong>Do not create a remote repository, push a branch, enable or trigger GitHub Pages, publish the X draft, or share a canonical URL until the user gives explicit approval.</strong> Approval for one channel does not imply approval for another.</p>
+<p>The user explicitly approved creation of the public GitHub repository, the push to <code>main</code>, and the GitHub Pages deployment on July 20, 2026. <strong>The X draft has not been approved for publication.</strong> Approval for one channel does not imply approval for another.</p>
 </div>
 </div>
 <p>Research snapshot under review: <strong>2026-07-20, 23:59 America/Los_Angeles</strong>.</p>
@@ -404,12 +404,12 @@ Approved research commit: ____________________</p>
 <h2 class="anchored" data-anchor-id="channel-specific-approval">10. Channel-specific approval</h2>
 <p>Each item requires a distinct, explicit instruction from the user.</p>
 <ul class="task-list">
-<li><label><input type="checkbox"><strong>GitHub remote creation approved.</strong> Organization, repository name, visibility, and ownership confirmed.</label></li>
-<li><label><input type="checkbox"><strong>Git push approved.</strong> Branch, commit scope, and remote target confirmed.</label></li>
-<li><label><input type="checkbox"><strong>GitHub Pages deployment approved.</strong> Workflow permissions, Pages source, and canonical URL confirmed.</label></li>
+<li><label><input type="checkbox" checked=""><strong>GitHub remote creation approved.</strong> Public repository: <code>buildstacks-dev/AI-infra-research</code>.</label></li>
+<li><label><input type="checkbox" checked=""><strong>Git push approved.</strong> <code>main</code> contains the research repository and reproducibility fix.</label></li>
+<li><label><input type="checkbox" checked=""><strong>GitHub Pages deployment approved.</strong> <code>gh-pages</code> root serves the canonical site over HTTPS.</label></li>
 <li><label><input type="checkbox"><strong>X publication approved.</strong> Final wording, numbering, links, images, account, and timing confirmed.</label></li>
 </ul>
-<p>Until the relevant box is approved, stop at a local, reviewable artifact.</p>
+<p>Only checked channels are authorized. X remains a reviewable draft.</p>
 </section>
 <section id="final-sign-off" class="level2">
 <h2 class="anchored" data-anchor-id="final-sign-off">Final sign-off</h2>
@@ -499,7 +499,7 @@ Approved research commit: ____________________</p>
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/buildstacks-dev\.github\.io\/AI-infra-research\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
