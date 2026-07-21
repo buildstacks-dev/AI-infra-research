@@ -1,0 +1,294 @@
+sources:
+  - source_id: alphabet-2025-10k
+    title: "Alphabet Inc. 2025 Form 10-K"
+    publisher: U.S. Securities and Exchange Commission
+    source_type: sec_filing
+    source_tier: 1
+    publication_date: 2026-02-05
+    reporting_date: 2025-12-31
+    url: "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm"
+    accession_number: "0001652044-26-000018"
+    retrieved_at: 2026-07-20
+    local_cache: null
+    checksum_sha256: null
+    notes: "Annual source for debt, leases, commitments, cash flow, PP&E, useful lives, and the January power agreement. Accepted February 4, 2026."
+
+  - source_id: alphabet-2026q1-10q
+    title: "Alphabet Inc. 2026 First Quarter Form 10-Q"
+    publisher: U.S. Securities and Exchange Commission
+    source_type: sec_filing
+    source_tier: 1
+    publication_date: 2026-04-30
+    reporting_date: 2026-03-31
+    url: "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm"
+    accession_number: "0001652044-26-000048"
+    retrieved_at: 2026-07-20
+    local_cache: null
+    checksum_sha256: null
+    notes: "Latest periodic filing at cutoff. Accepted April 29, 2026; primary source for March debt-table views, leases, commitments, backstops, Intersect, RPO, and cash flow."
+
+  - source_id: alphabet-2025q4-call
+    title: "Alphabet 2025 Fourth Quarter Earnings Call"
+    publisher: Alphabet Inc.
+    source_type: earnings_call
+    source_tier: 1
+    publication_date: 2026-02-04
+    reporting_date: 2025-12-31
+    url: "https://abc.xyz/investor/events/event-details/2026/2025-Q4-Earnings-Call-2026-Dr_C033hS6/default.aspx"
+    accession_number: null
+    retrieved_at: 2026-07-20
+    local_cache: null
+    checksum_sha256: null
+    notes: "Official transcript; primary source for the $175bn-$185bn 2026 capex outlook and expected infrastructure mix."
+
+  - source_id: alphabet-2026-eur-notes
+    title: "Alphabet Final Prospectus for Euro Senior Notes"
+    publisher: U.S. Securities and Exchange Commission
+    source_type: sec_filing
+    source_tier: 1
+    publication_date: 2026-05-07
+    reporting_date: null
+    url: "https://www.sec.gov/Archives/edgar/data/1652044/000119312526212210/d152073d424b2.htm"
+    accession_number: "0001193125-26-212210"
+    retrieved_at: 2026-07-20
+    local_cache: null
+    checksum_sha256: null
+    notes: "Final prospectus dated May 5, 2026 for EUR9.0bn aggregate principal; closing was confirmed May 11."
+
+  - source_id: alphabet-2026-cad-notes
+    title: "Alphabet Final Prospectus for Canadian-Dollar Senior Notes"
+    publisher: U.S. Securities and Exchange Commission
+    source_type: sec_filing
+    source_tier: 1
+    publication_date: 2026-05-07
+    reporting_date: null
+    url: "https://www.sec.gov/Archives/edgar/data/1652044/000119312526212222/d325417d424b2.htm"
+    accession_number: "0001193125-26-212222"
+    retrieved_at: 2026-07-20
+    local_cache: null
+    checksum_sha256: null
+    notes: "Final prospectus dated May 5, 2026. Detailed tranches sum to CAD8.5bn; the later closing 8-K narrative says CAD9.5bn but its own tranches also sum to CAD8.5bn."
+
+  - source_id: alphabet-2026-eur-cad-close
+    title: "Alphabet Form 8-K Confirming Euro and Canadian-Dollar Note Closings"
+    publisher: U.S. Securities and Exchange Commission
+    source_type: sec_filing
+    source_tier: 1
+    publication_date: 2026-05-11
+    reporting_date: null
+    url: "https://www.sec.gov/Archives/edgar/data/1652044/000119312526216986/d109021d8k.htm"
+    accession_number: "0001193125-26-216986"
+    retrieved_at: 2026-07-20
+    local_cache: null
+    checksum_sha256: null
+    notes: "Closing confirmation. Canadian-dollar narrative total conflicts with the detailed tranche list and final prospectus."
+
+  - source_id: alphabet-2026-jpy-notes
+    title: "Alphabet Final Prospectus for Yen Senior Notes"
+    publisher: U.S. Securities and Exchange Commission
+    source_type: sec_filing
+    source_tier: 1
+    publication_date: 2026-05-18
+    reporting_date: null
+    url: "https://www.sec.gov/Archives/edgar/data/1652044/000119312526228923/d137872d424b5.htm"
+    accession_number: "0001193125-26-228923"
+    retrieved_at: 2026-07-20
+    local_cache: null
+    checksum_sha256: null
+    notes: "Final prospectus dated May 15, 2026. Detailed tranches sum to JPY576.5bn."
+
+  - source_id: alphabet-2026-jpy-close
+    title: "Alphabet Form 8-K Confirming Yen Note Closing"
+    publisher: U.S. Securities and Exchange Commission
+    source_type: sec_filing
+    source_tier: 1
+    publication_date: 2026-05-21
+    reporting_date: null
+    url: "https://www.sec.gov/Archives/edgar/data/1652044/000119312526234488/d144566d8k.htm"
+    accession_number: "0001193125-26-234488"
+    retrieved_at: 2026-07-20
+    local_cache: null
+    checksum_sha256: null
+    notes: "Closing confirmation. Narrative says JPY576.9bn while its detailed tranches and final prospectus sum to JPY576.5bn."
+
+  - source_id: alphabet-2026-common-prospectus
+    title: "Alphabet Final Prospectus for Class A Common and Class C Capital Stock"
+    publisher: U.S. Securities and Exchange Commission
+    source_type: sec_filing
+    source_tier: 1
+    publication_date: 2026-06-04
+    reporting_date: null
+    url: "https://www.sec.gov/Archives/edgar/data/1652044/000119312526256375/d152107d424b5.htm"
+    accession_number: "0001193125-26-256375"
+    retrieved_at: 2026-07-20
+    local_cache: null
+    checksum_sha256: null
+    notes: "Prospectus dated June 2, 2026; source for the $18bn base stock offering, concurrent financings, and AI-infrastructure use-of-proceeds language."
+
+  - source_id: alphabet-2026-financing-8k
+    title: "Alphabet Form 8-K for Stock Offering, Private Placement, and ATM Program"
+    publisher: U.S. Securities and Exchange Commission
+    source_type: sec_filing
+    source_tier: 1
+    publication_date: 2026-06-04
+    reporting_date: null
+    url: "https://www.sec.gov/Archives/edgar/data/1652044/000119312526257724/d83560d8k.htm"
+    accession_number: "0001193125-26-257724"
+    retrieved_at: 2026-07-20
+    local_cache: null
+    checksum_sha256: null
+    notes: "Confirms full stock over-allotment exercise, $10bn Berkshire-affiliate private-placement agreement, and up-to-$40bn ATM authorization with no obligation to sell."
+
+  - source_id: alphabet-2026-series-a-prospectus
+    title: "Alphabet Final Prospectus for Series A Mandatory Convertible Preferred Stock"
+    publisher: U.S. Securities and Exchange Commission
+    source_type: sec_filing
+    source_tier: 1
+    publication_date: 2026-06-04
+    reporting_date: null
+    url: "https://www.sec.gov/Archives/edgar/data/1652044/000119312526257690/d159942d424b5.htm"
+    accession_number: "0001193125-26-257690"
+    retrieved_at: 2026-07-20
+    local_cache: null
+    checksum_sha256: null
+    notes: "Prospectus dated June 2, 2026; source for March 31 total consolidated indebtedness, preferred terms, and pooled use of proceeds."
+
+  - source_id: alphabet-2026-preferred-close
+    title: "Alphabet Form 8-K Confirming Series A and B Preferred Stock Closings"
+    publisher: U.S. Securities and Exchange Commission
+    source_type: sec_filing
+    source_tier: 1
+    publication_date: 2026-06-05
+    reporting_date: null
+    url: "https://www.sec.gov/Archives/edgar/data/1652044/000119312526259830/d36818d8k.htm"
+    accession_number: "0001193125-26-259830"
+    retrieved_at: 2026-07-20
+    local_cache: null
+    checksum_sha256: null
+    notes: "Confirms both preferred closings, full over-allotments, 6.25% dividend terms, and mandatory conversion mechanics."
+
+  - source_id: fed-h10-cad
+    title: "Federal Reserve H.10 Canadian-Dollar Exchange-Rate History"
+    publisher: Board of Governors of the Federal Reserve System
+    source_type: regulator_data
+    source_tier: 1
+    publication_date: null
+    reporting_date: null
+    url: "https://www.federalreserve.gov/releases/h10/hist/dat00_ca.htm"
+    accession_number: null
+    retrieved_at: 2026-07-20
+    local_cache: null
+    checksum_sha256: null
+    notes: "Official daily series; May 11, 2026 observation was CAD1.3664 per USD."
+
+  - source_id: fed-h10-eur
+    title: "Federal Reserve H.10 Euro Exchange-Rate History"
+    publisher: Board of Governors of the Federal Reserve System
+    source_type: regulator_data
+    source_tier: 1
+    publication_date: null
+    reporting_date: null
+    url: "https://www.federalreserve.gov/releases/h10/hist/dat00_eu.htm"
+    accession_number: null
+    retrieved_at: 2026-07-20
+    local_cache: null
+    checksum_sha256: null
+    notes: "Official daily series; May 11, 2026 observation was USD1.1780 per euro."
+
+  - source_id: fed-h10-jpy
+    title: "Federal Reserve H.10 Yen Exchange-Rate History"
+    publisher: Board of Governors of the Federal Reserve System
+    source_type: regulator_data
+    source_tier: 1
+    publication_date: null
+    reporting_date: null
+    url: "https://www.federalreserve.gov/releases/h10/hist/dat00_ja.htm"
+    accession_number: null
+    retrieved_at: 2026-07-20
+    local_cache: null
+    checksum_sha256: null
+    notes: "Official daily series; May 21, 2026 observation was JPY159.1600 per USD."
+
+  - source_id: microsoft-2025-10k
+    title: "Microsoft Corporation 2025 Form 10-K"
+    publisher: U.S. Securities and Exchange Commission
+    source_type: sec_filing
+    source_tier: 1
+    publication_date: 2025-07-30
+    reporting_date: 2025-06-30
+    url: "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm"
+    accession_number: "0000950170-25-100235"
+    retrieved_at: 2026-07-20
+    local_cache: null
+    checksum_sha256: null
+    notes: "Latest annual source for construction and purchase commitments, contractual-obligation parents, leases, useful lives, and FY2025 cash flow."
+
+  - source_id: microsoft-2025-annual-ir
+    title: "Microsoft 2025 Annual Report Official Investor-Relations Rendering"
+    publisher: Microsoft Corporation
+    source_type: annual_report
+    source_tier: 1
+    publication_date: 2025-07-30
+    reporting_date: 2025-06-30
+    url: "https://www.microsoft.com/investor/reports/ar25/index.html"
+    accession_number: "0000950170-25-100235"
+    retrieved_at: 2026-07-20
+    local_cache: null
+    checksum_sha256: null
+    notes: "Official company rendering of the same 2025 Form 10-K."
+
+  - source_id: microsoft-2026q1-call
+    title: "Microsoft Fiscal 2026 First Quarter Earnings Conference Call"
+    publisher: Microsoft Corporation
+    source_type: earnings_call
+    source_tier: 1
+    publication_date: 2025-10-29
+    reporting_date: 2025-09-30
+    url: "https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q1"
+    accession_number: null
+    retrieved_at: 2026-07-20
+    local_cache: null
+    checksum_sha256: null
+    notes: "Official transcript; source for the incremental $250bn OpenAI Azure-services contract and its Q1 timing."
+
+  - source_id: microsoft-2026q2-call
+    title: "Microsoft Fiscal 2026 Second Quarter Earnings Conference Call"
+    publisher: Microsoft Corporation
+    source_type: earnings_call
+    source_tier: 1
+    publication_date: 2026-01-28
+    reporting_date: 2025-12-31
+    url: "https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q2"
+    accession_number: null
+    retrieved_at: 2026-07-20
+    local_cache: null
+    checksum_sha256: null
+    notes: "Official transcript; source for $625bn commercial RPO and the approximately 45% OpenAI share at December 31."
+
+  - source_id: microsoft-2026q3-10q
+    title: "Microsoft Corporation Fiscal 2026 Third Quarter Form 10-Q"
+    publisher: U.S. Securities and Exchange Commission
+    source_type: sec_filing
+    source_tier: 1
+    publication_date: 2026-04-29
+    reporting_date: 2026-03-31
+    url: "https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm"
+    accession_number: "0001193125-26-191507"
+    retrieved_at: 2026-07-20
+    local_cache: null
+    checksum_sha256: null
+    notes: "Latest periodic filing at cutoff; primary source for debt, leases, uncommenced leases, OpenAI funding, RPO, and cash flow."
+
+  - source_id: microsoft-2026q3-call
+    title: "Microsoft Fiscal 2026 Third Quarter Earnings Conference Call"
+    publisher: Microsoft Corporation
+    source_type: earnings_call
+    source_tier: 1
+    publication_date: 2026-04-29
+    reporting_date: 2026-03-31
+    url: "https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q3"
+    accession_number: null
+    retrieved_at: 2026-07-20
+    local_cache: null
+    checksum_sha256: null
+    notes: "Official transcript; source for Q3 capex composition, company-defined capex/FCF, and the roughly $190bn calendar-2026 capex outlook."

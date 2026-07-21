@@ -1,0 +1,74 @@
+project:
+  type: website
+  output-dir: _site
+
+lang: en
+
+website:
+  title: "AI Infrastructure Commitments"
+  description: "Independent research into the accounting and economic meaning of large AI infrastructure commitments."
+  search:
+    location: navbar
+    type: overlay
+  page-navigation: true
+  back-to-top-navigation: true
+  navbar:
+    pinned: true
+    collapse: true
+    left:
+      - href: index.qmd
+        text: Overview
+      - text: Companies
+        menu:
+          - href: company-notes/alphabet.qmd
+            text: Alphabet
+          - href: company-notes/microsoft.qmd
+            text: Microsoft
+          - href: company-notes/amazon.qmd
+            text: Amazon
+          - href: company-notes/meta.qmd
+            text: Meta
+          - href: company-notes/oracle.qmd
+            text: Oracle
+      - text: Evidence
+        menu:
+          - href: methodology.qmd
+            text: Methodology
+          - href: limitations.qmd
+            text: Limitations
+          - href: audit-report.qmd
+            text: Audit report
+          - href: references.qmd
+            text: Sources
+          - href: review-checklist.qmd
+            text: Review checklist
+  page-footer:
+    border: true
+    left: "Independent research. Figures are educational, not investment advice."
+    right:
+      - href: methodology.qmd
+        text: Methodology
+      - href: references.qmd
+        text: Source inventory
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    toc-title: "On this page"
+    toc-depth: 3
+    anchor-sections: true
+    smooth-scroll: true
+    code-copy: true
+    link-external-newwindow: true
+    fig-responsive: true
+    grid:
+      sidebar-width: 250px
+      body-width: 850px
+      margin-width: 260px
+      gutter-width: 1.75rem
+
+execute:
+  echo: false
+  freeze: auto

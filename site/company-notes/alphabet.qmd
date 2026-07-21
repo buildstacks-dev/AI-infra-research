@@ -1,0 +1,104 @@
+---
+title: "Alphabet"
+subtitle: "Borrowing, capacity commitments, backstops, and future cloud revenue"
+description: "A source-linked issuer note separating Alphabet's debt, leases, purchases, guarantees, and RPO."
+date: 2026-07-20
+date-format: "MMMM D, YYYY"
+---
+
+<p class="research-kicker">Issuer evidence note</p>
+
+<p class="research-deck">
+Alphabet's disclosures show a fast infrastructure build-out, but not one pool of
+fungible “AI debt.” Borrowing, commenced leases, future leases, supply contracts,
+backstops, and customer backlog have different accounting and cash timing.
+</p>
+
+<div class="research-meta" aria-label="Alphabet note metadata">
+  <span>Latest balance sheet: March 31, 2026</span>
+  <span>Latest periodic filing: Form 10-Q filed April 30, 2026</span>
+  <span>Research cutoff: July 20, 2026</span>
+</div>
+
+::: {.callout-important title="Plain-language finding"}
+Alphabet had recognized debt and lease liabilities, while much larger nominal
+lease and purchase commitments sat outside those balances because facilities or
+goods had not yet been delivered. The commitments matter, but the filing does
+not support calling all of them debt, all AI-specific, or all additive.
+:::
+
+## Latest filed snapshot
+
+The latest periodic evidence is Alphabet's [quarter ended March 31, 2026](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm)
+(accession `0001652044-26-000048`). A June securities prospectus later described
+**$81.1bn of total consolidated indebtedness** at that same March date, but did
+not identify its measurement basis; the 10-Q debt table instead shows **$79.499bn
+of carrying value** and **$80.305bn of face value**
+([Series A prospectus, “Summary—Capitalization”](https://www.sec.gov/Archives/edgar/data/1652044/000119312526257690/d159942d424b5.htm),
+[Q1 10-Q, Note 6](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm)).
+Those are alternate views, not amounts to add.
+
+| Category | Amount and basis | Recognition / cash timing | AI specificity | Evidence and confidence |
+|---|---|---|---|---|
+| Conventional borrowing | **$79.499bn carrying value**; $80.305bn face. The later company-labeled total was $81.1bn with basis unspecified. | Recognized debt. Later note issuance is a transaction flow, not a March balance. | Company-wide financing. | <span class="status-label status-confirmed">Regulator-confirmed</span> High for the [10-Q debt table, Note 6](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm); medium for reconciling it to the [$81.1bn prospectus label](https://www.sec.gov/Archives/edgar/data/1652044/000119312526257690/d159942d424b5.htm). |
+| Existing operating leases | **$16.161bn present value**; related undiscounted payments $18.807bn. | Right-of-use asset and liability already recognized; rent paid over time. | Mixed data centers, land, and offices; no AI split. | <span class="status-label status-confirmed">Regulator-confirmed</span> High. [Q1 10-Q, Note 4, lease tables](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm). |
+| Existing finance leases | **$2.214bn present value**; related undiscounted payments $2.635bn. | Recognized lease liability; the maturity amount is the cash schedule for the same leases. | Mixed; no AI split. | <span class="status-label status-confirmed">Regulator-confirmed</span> High. [Q1 10-Q, Note 4](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm). |
+| Leases not yet commenced | **$75.6bn nominal future payments**. | “Not yet recorded”; expected to commence 2026–2031, mainly for 1–25 year terms. | Primarily data centers, not quantified as AI-only. | <span class="status-label status-confirmed">Regulator-confirmed</span> High for amount and timing; medium for AI scope. [Q1 10-Q, Note 4, final paragraph](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm). |
+| Purchases and other contractual obligations | **$332.4bn nominal**, including $138.0bn short term; a narrower over-one-year note measure was $232.7bn. | Generally executory until goods or services arrive; associated prepayments, payables, or derivatives can already be recognized. | Mixed technical infrastructure, inventory, content, and energy; no AI allocation. | <span class="status-label status-confirmed">Regulator-confirmed</span> High for reported totals; medium for scope/overlap. [Q1 10-Q, MD&A and Note 10](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm). |
+| Executed data-center credit backstops | **$28.436bn notional maximum**; **$0.339bn fair-value liability**. | Contingent exposure under specified defaults; not $28.436bn of current borrowing. | Explicitly data-center-related and connected in management's discussion to some custom-TPU arrangements. | <span class="status-label status-confirmed">Regulator-confirmed</span> High. [Q1 10-Q, Notes 3 and 5](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm). |
+| Energy guarantees and future backstop envelope | **$9.0bn maximum** of executed energy guarantees; **up to $33.3bn** of additional future backstops, of which about $15.3bn was executed in April. | Contingent ceilings and a future authorization, not recognized debt at the stated maxima. | Data-center/power related; no complete AI allocation. | <span class="status-label status-confirmed">Regulator-confirmed</span> High for disclosures; expected-loss amount unknown. [Q1 10-Q, Note 10 and subsequent-event disclosure](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm). |
+| Future funding to unconsolidated investees | **$40.7bn maximum**, including $10bn expected capital funding and $30bn milestone-contingent funding. | Future equity/investment funding; the $30bn derivative fair value was not material. | Investee unnamed; AI scope unknown. | <span class="status-label status-confirmed">Regulator-confirmed</span> High for total; medium for scope. [Q1 10-Q, Note 5, “Unconsolidated VIEs”](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm). |
+| Remaining performance obligations | **$467.6bn**, including **$462.3bn Google Cloud**; just over half expected over 24 months. | Future contracted revenue, not company debt or infrastructure spending. | Cloud-related; not all AI. | <span class="status-label status-confirmed">Regulator-confirmed</span> High. [Q1 10-Q, Note 2, “Revenue Backlog”](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm). |
+| Customer-funded or customer-supplied hardware | **Not separately quantified**. | Deferred revenue and customer on-premises arrangements do not establish a hardware-funding amount. | Unknown. | <span class="status-label status-unknown">Unknown</span> Reviewed [2025 Form 10-K](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm) and [Q1 10-Q](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm). |
+
+## What can and cannot be added
+
+- Use either the **$79.499bn carrying debt-table view** or the company's **$81.1bn label**, not both. Alphabet does not publish a precise reconciliation among the debt table, facilities, acquired Intersect debt, and the later prospectus label.
+- The **$18.807bn** and **$2.635bn** lease maturity schedules are undiscounted views of the same obligations as the **$16.161bn** and **$2.214bn** liabilities. Adding them would count the leases twice ([Q1 10-Q, Note 4](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm)).
+- The **$232.7bn** over-one-year commitment disclosure appears substantially nested in the broader **$332.4bn** amount, but Alphabet gives no reconciliation. The [January 2026 power agreement](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm)—up to $9.9bn under one outcome or about $3.5bn under another—may also overlap later lease or energy buckets.
+- The **$15.3bn April backstop execution is part of**, not additional to, the up-to-$33.3bn envelope. The $0.339bn fair-value liability is the accounting value of the $28.436bn notional exposure, not another full exposure.
+- The **$467.6bn RPO** and **$9.8bn deferred revenue** are revenue-side measures. They do not offset, fund, or add to the obligation categories without contract-level evidence ([Q1 10-Q, Note 2](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm)).
+
+## Cash build-out and asset-accounting monitor
+
+| Period | Operating cash flow | Cash PP&E purchases | Project-defined FCF | Source / status |
+|---|---:|---:|---:|---|
+| Q1 2026 | $45.790bn | $35.674bn | **$10.116bn** | OCF and capex <span class="status-label status-confirmed">Regulator-confirmed</span>; FCF <span class="status-label status-estimated">Derived from filing</span>. [Q1 cash-flow statement and MD&A](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm). |
+| FY2025 | $164.713bn | $91.447bn | **$73.266bn** | Inputs <span class="status-label status-confirmed">Regulator-confirmed</span>; FCF <span class="status-label status-estimated">Derived from filing</span>. [2025 10-K cash-flow statement](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm). |
+
+Alphabet had **$108.597bn of assets not yet in service** at March 31; depreciation
+does not start until assets are ready for intended use. Q1 property/equipment
+depreciation was **$6.482bn**
+([Q1 10-Q, Note 7 and cash-flow statement](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm)).
+The annual policy uses straight-line lives of generally **six years for servers
+and network equipment** and **7–40 years for data-center and office buildings**;
+no new useful-life change was disclosed in the reviewed filings
+([2025 10-K, Note 1](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm)).
+
+Monitor the movement from construction-in-progress to in-service assets,
+depreciation growth, useful-life changes, utilization disclosures, and any
+long-lived-asset or lease impairment. A slower facility opening delays both
+capacity and depreciation; weak utilization after opening can create a separate
+recoverability question.
+
+## AI specificity
+
+The strongest AI link is to technical infrastructure, custom TPUs, and certain
+data-center backstops. That still does not make the entire $332.4bn commitment
+bucket AI-only: it also includes inventory, content, and energy. Alphabet's
+official FY2025 call forecast **$175bn–$185bn of 2026 capex**, with a roughly
+60% servers / 40% data-center-and-networking mix, but that is a spending outlook,
+not another signed obligation
+([official Q4 earnings call](https://abc.xyz/investor/events/event-details/2026/2025-Q4-Earnings-Call-2026-Dr_C033hS6/default.aspx)).
+
+## Unresolved questions
+
+- How does the $332.4bn broad commitment measure reconcile to the $232.7bn note measure, and how much belongs to servers, TPUs, energy, inventory, or content?
+- Which lease, energy, customer-TPU, and developer projects overlap with the backstop populations?
+- What is the exact carrying-value reconciliation among the debt table, credit facilities, Intersect acquisition debt, and the $81.1bn total-indebtedness label?
+- Which customers and contract values sit behind the multiple-gigawatt TPU arrangements? Alphabet does not name them in the filing.
+- Are any customer cash prepayments or customer-supplied TPUs material? No separate amount was located.
+- What utilization, gross-margin, replacement-cycle, and impairment outcomes will follow when the $75.6bn uncommenced lease population becomes available?
+
+[Return to the five-company comparison](../index.qmd#what-the-five-companies-disclose) ·
+[Methodology and non-additivity controls](../methodology.qmd)

@@ -1,0 +1,237 @@
+```{=html}
+<section
+  id="fictional-lease-calculator"
+  class="lease-calculator"
+  aria-labelledby="lease-calculator-title"
+  aria-describedby="lease-calculator-intro lease-calculator-note"
+>
+  <header class="lease-calculator__header">
+    <span class="hypothetical-label">Fictional educational example</span>
+    <h3 id="lease-calculator-title">Nominal payments are not present value</h3>
+    <p id="lease-calculator-intro">
+      Change the assumptions to compare a lease’s total promised cash payments,
+      an illustrative present value, and the cash paid in one year.
+    </p>
+  </header>
+
+  <form class="lease-calculator__form" novalidate>
+    <fieldset class="lease-calculator__fields">
+      <legend class="visually-hidden">Hypothetical lease assumptions</legend>
+
+      <div class="lease-field">
+        <label for="lease-annual-rent">Annual rent (USD millions)</label>
+        <input
+          id="lease-annual-rent"
+          name="annual-rent"
+          type="number"
+          min="0.01"
+          max="100000"
+          step="10"
+          value="250"
+          inputmode="decimal"
+          aria-describedby="lease-annual-rent-help"
+        />
+        <small id="lease-annual-rent-help" class="lease-field__help">
+          Amount paid each year in this simplified example.
+        </small>
+      </div>
+
+      <div class="lease-field">
+        <label for="lease-years">Lease duration (years)</label>
+        <input
+          id="lease-years"
+          name="years"
+          type="number"
+          min="1"
+          max="100"
+          step="1"
+          value="20"
+          inputmode="numeric"
+          aria-describedby="lease-years-help"
+        />
+        <small id="lease-years-help" class="lease-field__help">
+          Uses equal end-of-year payments and no escalation.
+        </small>
+      </div>
+
+      <div class="lease-field">
+        <label for="lease-discount-rate">Illustrative discount rate (%)</label>
+        <input
+          id="lease-discount-rate"
+          name="discount-rate"
+          type="number"
+          min="0"
+          max="50"
+          step="0.25"
+          value="6"
+          inputmode="decimal"
+          aria-describedby="lease-discount-rate-help"
+        />
+        <small id="lease-discount-rate-help" class="lease-field__help">
+          A teaching assumption, not a rate applied to any company.
+        </small>
+      </div>
+    </fieldset>
+
+    <div class="lease-calculator__actions">
+      <button type="button" class="lease-calculator__reset">
+        Reset fictional example
+      </button>
+    </div>
+  </form>
+
+  <div
+    class="lease-calculator__results"
+    role="group"
+    aria-label="Calculated hypothetical lease amounts"
+  >
+    <div class="lease-result" style="--result-accent: #175b8c">
+      <span class="lease-result__label">Nominal total over full term</span>
+      <output id="lease-nominal-output" for="lease-annual-rent lease-years">
+        $5.00bn
+      </output>
+    </div>
+
+    <div class="lease-result" style="--result-accent: #634b8a">
+      <span class="lease-result__label">Illustrative present value</span>
+      <output
+        id="lease-pv-output"
+        for="lease-annual-rent lease-years lease-discount-rate"
+      >
+        $2.87bn
+      </output>
+    </div>
+
+    <div class="lease-result" style="--result-accent: #745700">
+      <span class="lease-result__label">Annual cash requirement</span>
+      <output id="lease-annual-output" for="lease-annual-rent">
+        $250.00m
+      </output>
+    </div>
+  </div>
+
+  <p class="lease-calculator__status" role="status" aria-live="polite"></p>
+  <p
+    id="lease-calculator-live-result"
+    class="visually-hidden"
+    role="status"
+    aria-live="polite"
+    aria-atomic="true"
+  ></p>
+  <p id="lease-calculator-note" class="lease-calculator__note">
+    Hypothetical only. The present-value result assumes equal payments at each
+    year-end and excludes escalators, incentives, options, taxes, and
+    company-specific accounting judgments. It must not be read as an estimate
+    for a real company.
+  </p>
+</section>
+
+<script>
+  (() => {
+    "use strict";
+
+    const root = document.getElementById("fictional-lease-calculator");
+    if (!root || root.dataset.enhanced === "true") return;
+    root.dataset.enhanced = "true";
+
+    const form = root.querySelector(".lease-calculator__form");
+    const annualRentInput = root.querySelector("#lease-annual-rent");
+    const yearsInput = root.querySelector("#lease-years");
+    const rateInput = root.querySelector("#lease-discount-rate");
+    const nominalOutput = root.querySelector("#lease-nominal-output");
+    const presentValueOutput = root.querySelector("#lease-pv-output");
+    const annualOutput = root.querySelector("#lease-annual-output");
+    const status = root.querySelector(".lease-calculator__status");
+    const liveResult = root.querySelector("#lease-calculator-live-result");
+    const resetButton = root.querySelector(".lease-calculator__reset");
+    const inputs = [annualRentInput, yearsInput, rateInput];
+
+    const defaults = {
+      annualRent: "250",
+      years: "20",
+      rate: "6",
+    };
+
+    const shortNumber = new Intl.NumberFormat("en-US", {
+      minimumFractionDigits: 2,
+      maximumFractionDigits: 2,
+    });
+
+    const formatUsd = (amount) => {
+      const absolute = Math.abs(amount);
+      if (absolute >= 1e12) return `$${shortNumber.format(amount / 1e12)}tn`;
+      if (absolute >= 1e9) return `$${shortNumber.format(amount / 1e9)}bn`;
+      if (absolute >= 1e6) return `$${shortNumber.format(amount / 1e6)}m`;
+      return `$${shortNumber.format(amount)}`;
+    };
+
+    const setOutputs = (nominal, presentValue, annual) => {
+      nominalOutput.textContent = nominal;
+      presentValueOutput.textContent = presentValue;
+      annualOutput.textContent = annual;
+    };
+
+    const validate = (input, value, minimum, maximum, wholeNumber = false) => {
+      const valid =
+        Number.isFinite(value) &&
+        value >= minimum &&
+        value <= maximum &&
+        (!wholeNumber || Number.isInteger(value));
+      input.setAttribute("aria-invalid", String(!valid));
+      return valid;
+    };
+
+    const calculate = () => {
+      const annualRentMillions = Number.parseFloat(annualRentInput.value);
+      const years = Number.parseFloat(yearsInput.value);
+      const ratePercent = Number.parseFloat(rateInput.value);
+
+      const annualRentValid = validate(
+        annualRentInput,
+        annualRentMillions,
+        0.01,
+        100000,
+      );
+      const yearsValid = validate(yearsInput, years, 1, 100, true);
+      const rateValid = validate(rateInput, ratePercent, 0, 50);
+
+      if (!annualRentValid || !yearsValid || !rateValid) {
+        setOutputs("—", "—", "—");
+        liveResult.textContent = "";
+        status.textContent =
+          "Enter annual rent above zero, a whole number of years from 1 to 100, and a discount rate from 0% to 50%.";
+        return;
+      }
+
+      const annualRent = annualRentMillions * 1_000_000;
+      const rate = ratePercent / 100;
+      const nominal = annualRent * years;
+      const annuityFactor =
+        rate === 0 ? years : (1 - Math.pow(1 + rate, -years)) / rate;
+      const presentValue = annualRent * annuityFactor;
+
+      const nominalLabel = formatUsd(nominal);
+      const presentValueLabel = formatUsd(presentValue);
+      const annualLabel = formatUsd(annualRent);
+      setOutputs(nominalLabel, presentValueLabel, annualLabel);
+      status.textContent = "";
+      liveResult.textContent =
+        `Updated fictional lease: ${nominalLabel} nominal total, ` +
+        `${presentValueLabel} illustrative present value, and ` +
+        `${annualLabel} annual cash.`;
+    };
+
+    inputs.forEach((input) => input.addEventListener("input", calculate));
+    form.addEventListener("submit", (event) => event.preventDefault());
+    resetButton.addEventListener("click", () => {
+      annualRentInput.value = defaults.annualRent;
+      yearsInput.value = defaults.years;
+      rateInput.value = defaults.rate;
+      calculate();
+      annualRentInput.focus();
+    });
+
+    calculate();
+  })();
+</script>
+```

@@ -1,0 +1,103 @@
+---
+title: "Microsoft"
+subtitle: "Debt, commenced and future leases, construction, purchases, and contracted cloud revenue"
+description: "A source-linked issuer note separating Microsoft's infrastructure obligations from RPO and forecasts."
+date: 2026-07-20
+date-format: "MMMM D, YYYY"
+---
+
+<p class="research-kicker">Issuer evidence note</p>
+
+<p class="research-deck">
+Microsoft's largest latest-period infrastructure disclosure is a nominal book of
+future datacenter leases. Its purchase and construction detail is older, and its
+large RPO is customer revenue—not money Microsoft owes.
+</p>
+
+<div class="research-meta" aria-label="Microsoft note metadata">
+  <span>Latest balance sheet: March 31, 2026</span>
+  <span>Latest periodic filing: Form 10-Q filed April 29, 2026</span>
+  <span>June fiscal year-end</span>
+  <span>Research cutoff: July 20, 2026</span>
+</div>
+
+::: {.callout-important title="Plain-language finding"}
+Microsoft had $40.262bn of carrying debt and $85.170bn of recognized lease
+liabilities at March 31. It separately disclosed $196.6bn of nominal payments
+for primarily datacenter leases that had not begun. The annual construction and
+purchase amounts remain dated June 30, 2025; the March filing did not update them
+([Q3 10-Q, Notes 9 and 12](https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm),
+[2025 10-K, contractual obligations](https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm)).
+:::
+
+## Latest filed snapshot
+
+The latest periodic evidence is Microsoft's [fiscal Q3 2026 Form 10-Q](https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm)
+(accession `0001193125-26-191507`). The older construction and purchase rows
+below retain their [June 30, 2025 annual-report date](https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm)
+rather than being silently rolled forward.
+
+| Category | Amount and basis | Recognition / cash timing | AI specificity | Evidence and confidence |
+|---|---|---|---|---|
+| Conventional borrowing | **$40.262bn carrying value**; $46.156bn face and $36.6bn fair value are alternate views. | Recognized senior unsecured debt. | Company-wide financing; not AI-specific. | <span class="status-label status-confirmed">Regulator-confirmed</span> High. [Q3 10-Q, Note 9](https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm). |
+| Existing operating leases | **$22.238bn present value**; $24.855bn undiscounted payments. | Recognized with operating right-of-use assets; cash paid over time. | Mixed datacenters, offices, R&D facilities, and equipment. | <span class="status-label status-confirmed">Regulator-confirmed</span> High. [Q3 10-Q, Note 12](https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm). |
+| Existing finance leases | **$62.932bn present value**; $84.602bn undiscounted payments. | Recognized lease liability and finance-lease PP&E. | Heavily datacenter-related, but no AI-only allocation. | <span class="status-label status-confirmed">Regulator-confirmed</span> High. [Q3 10-Q, Note 12](https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm). |
+| Leases not yet commenced | **$196.6bn nominal future payments**. | Not in current lease liabilities; expected to begin FY2026–FY2031, with 1–21 year terms. | Primarily datacenters; AI share undisclosed. | <span class="status-label status-confirmed">Regulator-confirmed</span> High for amount/timing; medium for AI scope. [Q3 10-Q, Note 12, final paragraph](https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm). |
+| Construction commitments | **$32.149bn nominal** at **June 30, 2025**. | Primarily datacenter buildings, improvements, and leasehold improvements; generally become assets as work occurs. | Datacenter-related; no AI allocation. | <span class="status-label status-confirmed">Regulator-confirmed</span> High at the annual date; stale at cutoff. [2025 10-K, contractual obligations and Note 6](https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm). |
+| Purchase commitments | **$109.953bn nominal** at **June 30, 2025**. | Primarily datacenters; open purchase orders and take-or-pay contracts. | Datacenter-related/mixed; no GPU, CPU, server, power, or service split. | <span class="status-label status-confirmed">Regulator-confirmed</span> High at annual date; medium current relevance. [2025 10-K, “Material Cash Requirements and Other Obligations”](https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm). |
+| Remaining OpenAI investment funding | **$1.2bn derived** from a $13.0bn commitment less $11.8bn funded. | Future equity-method investment funding, not an Azure lease or RPO. | AI-specific, but not identified as infrastructure funding. | <span class="status-label status-estimated">Derived from filing</span> High arithmetic confidence. [Q3 10-Q, Note 1](https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm). |
+| Total RPO | **$633bn**; about 30% expected in 12 months. Commercial RPO was **$627bn**, a subset. | Future revenue for products/services not yet transferred; not debt or capex. | Commercial cloud is material, but total RPO is not AI-only. | <span class="status-label status-confirmed">Regulator-confirmed</span> High. [Q3 10-Q, Note 11](https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm). |
+| Infrastructure guarantees, customer prepayments, supplied hardware | **No separately quantified amount located**. | Unearned revenue cannot be relabeled as infrastructure funding; no filing fact establishes customer-supplied GPUs. | Unknown. | <span class="status-label status-unknown">Unknown</span> Reviewed [2025 10-K](https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm) and [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm). |
+
+## What can and cannot be added
+
+- The **$24.855bn** operating and **$84.602bn** finance maturity amounts are nominal schedules for the same leases represented by the **$22.238bn** and **$62.932bn** present-value liabilities. Pick one basis ([Q3 10-Q, Note 12](https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm)).
+- At June 2025, Microsoft's **$178.701bn contractual lease parent** contained commenced and uncommenced lease payments. It approximately reconciled to operating, finance, and $92.7bn uncommenced lease children; it must not be added to them ([2025 10-K](https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm)).
+- The annual construction and purchase commitments were presented as separate categories, but they are **not March 2026 balances**. Nine months of capex cannot be subtracted mechanically because delivery, cancellations, new orders, accruals, and lease commencement are not disclosed contract by contract.
+- Microsoft's official **$250bn incremental OpenAI Azure-services contract** is customer demand and likely contributes to later RPO; it is neither a Microsoft spending commitment nor additive to the RPO parent ([official FY2026 Q1 call](https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q1)).
+- At December 31, OpenAI represented approximately **45% of $625bn commercial RPO**; Microsoft did not update that percentage for March's $627bn balance. Applying 45% to March would mix periods ([official FY2026 Q2 call](https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q2)).
+
+## Cash build-out and asset-accounting monitor
+
+| Period | Operating cash flow | Cash PP&E purchases | Project-defined FCF | Source / status |
+|---|---:|---:|---:|---|
+| Fiscal Q3 2026 | $46.679bn | $30.876bn | **$15.803bn** | Inputs <span class="status-label status-confirmed">Regulator-confirmed</span>; FCF <span class="status-label status-estimated">Derived from filing</span>. [Q3 cash-flow statement](https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm). |
+| Nine months to March 31, 2026 | $127.494bn | $80.146bn | **$47.348bn** | Same source and labels. [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm). |
+| FY2025 | $136.162bn | $64.551bn | **$71.611bn** | Inputs <span class="status-label status-confirmed">Regulator-confirmed</span>; FCF <span class="status-label status-estimated">Derived from filing</span>. [2025 10-K cash-flow statement](https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm). |
+
+Microsoft reported **$9.0bn of PP&E depreciation in fiscal Q3** and **$24.0bn
+for the first nine months**; finance-lease amortization was disclosed separately
+([Q3 10-Q, Notes 6 and 12](https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm)).
+Its annual policy lists **2–6 years for computer equipment**, **5–15 years for
+buildings and improvements**, and **3–15 years for leasehold improvements**.
+No new tangible-asset useful-life change was disclosed in the reviewed annual or
+interim filing
+([2025 10-K, Note 1](https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm)).
+
+Monitor short-lived GPU/CPU additions, long-lived datacenter openings, lease
+commencement, depreciation and finance-lease amortization, useful-life revisions,
+and any infrastructure impairment. Management said roughly two-thirds of fiscal
+Q3 capex was short-lived assets and one-third long-lived assets; that mix affects
+how quickly accounting cost catches up with cash investment
+([official FY2026 Q3 call](https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q3)).
+
+## AI specificity
+
+The filings identify datacenters, not an AI-only share. Management's call links
+capex to GPU, CPU, storage, cloud, and AI demand and gives a **roughly $190bn
+calendar-2026 capex outlook**, including about $25bn from higher component prices.
+That is a forecast, not a contractual-obligation balance, and the $25bn is inside
+the $190bn
+([official FY2026 Q3 call](https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q3)).
+
+## Unresolved questions
+
+- What remained at March 31 from the June 2025 construction and purchase commitments? Microsoft did not update those balances.
+- How much of purchase commitments is GPUs, CPUs, servers, power, third-party capacity, or other datacenter work?
+- How much of the $196.6bn uncommenced lease book is intended primarily for AI workloads, and what is its expected annual commencement schedule?
+- Does Microsoft have any material infrastructure guarantee, customer cash prepayment, or customer-supplied hardware arrangement? No separate amount was located.
+- What is OpenAI's share of March commercial RPO? The 45% figure belongs to December, not March.
+- How will utilization, pricing, component inflation, useful lives, and replacement cycles affect returns as the lease and PP&E base grows?
+
+[Return to the five-company comparison](../index.qmd#what-the-five-companies-disclose) ·
+[Methodology and non-additivity controls](../methodology.qmd)

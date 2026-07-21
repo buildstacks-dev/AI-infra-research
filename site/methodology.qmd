@@ -1,0 +1,225 @@
+---
+title: "Methodology"
+subtitle: "How the evidence is sourced, classified, compared, and audited"
+description: "The source hierarchy, accounting rules, date policy, confidence labels, and non-additivity controls used in this investigation."
+toc: true
+toc-depth: 3
+---
+
+<p class="research-kicker">Evidence before arithmetic</p>
+
+This project tests the claim that five US technology companies have about $1.65 trillion of “hidden AI debt.” It does not assume the claim is either true or false. The narrower question is: **what has each company actually borrowed, leased, promised to buy, guaranteed, or contracted to deliver—and how is each amount measured?**
+
+The principal reconstruction is frozen at **2026-07-20, 23:59 America/Los_Angeles**. The [Nikkei investigation](https://asia.nikkei.com/business/technology/five-us-tech-giants-hidden-debts-soar-to-1.65tn-on-opaque-ai-funding) is treated as the provenance of the headline claim, not as the numerical source for this dataset. Its visible publication time was July 21 in Japan but still July 20 in the research timezone. No paywalled text is reproduced.
+
+::: {.callout-important title="The project does not publish a grand ‘hidden debt’ total"}
+Debt carrying values, present-value lease liabilities, undiscounted future commitments, contingent guarantee ceilings, period cash flows, and future customer revenue are different measures. The dataset permits addition only inside a clearly labeled, internally consistent view. It does not force the evidence to equal $1.65 trillion.
+:::
+
+## Research workflow
+
+The work proceeds in four ordered stages.
+
+1. **Acquire and register sources.** Record the canonical URL, issuer, form, accession number where applicable, publication date, fiscal reporting date, retrieval date, and exact filing locator.
+2. **Extract evidence.** Capture only facts relevant to borrowing, leases, purchase and power commitments, guarantees, joint ventures, customer contracts, customer funding, capital expenditure, and related accounting.
+3. **Normalize without erasing differences.** Store amount basis, recognition status, commencement status, AI specificity, confirmation status, confidence, reporting period, parent/child lineage, and possible overlap alongside every amount.
+4. **Validate before presenting.** Reject invalid categories, missing sources, duplicate identifiers, additive parent/child pairs, mislabeled lease measures, RPO in obligation totals, and unknown values represented as zero.
+
+The human-readable source notes are in `sources/source_notes/`. Manually entered
+evidence—with a source and explanation—is split by workstream across
+`data/manual_overrides/*.yml`. Validated outputs are written to `data/processed/`
+and copied into the site as [CSV](assets/data/evidence.csv) and
+[JSON](assets/data/evidence.json). The row-level inclusion and exclusion record
+is generated as `AUDIT_REPORT.md` and [rendered here](audit-report.qmd).
+
+## Source hierarchy
+
+| Priority | Sources | How they are used |
+|---|---|---|
+| Tier 1 | SEC filings and Inline XBRL; official company earnings materials; FASB standards; SEC guidance; BIS publications; statutes | Controls company facts, accounting treatment, regulatory context, and legal framing |
+| Tier 2 | Reuters, major credit-rating agencies, *The Wall Street Journal*, *Financial Times*, and Nikkei | Used for reported contract values, external estimates, and the claim being tested; never promoted to company confirmation |
+| Tier 3 | Other reputable financial publications | Used only when necessary and visibly labeled |
+
+Blogs, social posts, and analyst commentary may identify a lead but do not confirm a material figure. An official company blog can confirm what management said, but it still ranks below a filed financial-statement fact when the two address the same question.
+
+### Source acquisition and provenance
+
+The source register is maintained across `sources/*.yml` and merged during
+validation. For SEC filings it records the accession and direct EDGAR document
+URL, rather than a search-results page. For cached documents it also records a
+local path and SHA-256 checksum. Accounting PDFs and the BIS paper were cached
+locally; exact paragraph or printed-page locators are retained.
+
+Automated SEC requests in this research environment received HTTP 403 responses for some documents. The project therefore preserves the fetch script, canonical EDGAR URLs, accession numbers, and independently checked locators rather than pretending the cache is complete. Re-running `scripts/fetch_sec.py` from an environment with SEC access is a pre-publication review item.
+
+## Dates and period alignment
+
+An amount can be accurate and still be misleading if its date is hidden. Every evidence row carries both a **reporting period** and a **filing or publication date**.
+
+| Company | Latest balance-sheet date used at the cutoff | Important alignment note |
+|---|---:|---|
+| [Alphabet](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm) | 2026-03-31 | Later financing transactions are flows after quarter-end, not a later consolidated debt balance |
+| [Microsoft](https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm) | 2026-03-31 | Construction and purchase-commitment detail remains dated [2025-06-30](https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm) because the March 10-Q did not update it |
+| [Amazon](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm) | 2026-03-31 | The latest commitments table is a nominal payment schedule containing recognized and unrecognized categories |
+| [Meta](https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm) | 2026-03-31 | An approximately $24 billion post-quarter contract increase is a subsequent event, not part of the March balance |
+| [Oracle](https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm) | 2026-05-31 | A $19 billion post-year-end purchase commitment is shown only as a later event, not backdated into May 31 |
+
+The comparison follows these rules:
+
+- Use the latest comparable filing available before the cutoff.
+- Retain older annual detail when an interim filing does not update it, but show the older date.
+- Do not mechanically roll commitments forward by subtracting cash expenditure.
+- Keep subsequent events in a separate, explicitly dated view.
+- Treat capital expenditure, operating cash flow, and free cash flow as **period flows**, not ending balances.
+- Do not imply that five companies with different fiscal calendars were measured at one simultaneous instant.
+
+## Evidence model
+
+Each row answers more than “how much?”
+
+| Field | Question it answers |
+|---|---|
+| `category` and `subcategory` | What kind of borrowing, contract, funding arrangement, revenue measure, or cash-flow item is this? |
+| `amount_basis` | Is this carrying value, present value, nominal undiscounted cash, a period flow, a forecast, or a mixed/undisclosed basis? |
+| `balance_sheet_status` | Is it a recognized liability, asset, contract liability, unrecognized commitment, future-revenue disclosure, or period flow? |
+| `commencement_status` | Has the lease or contractual access begun? |
+| `ai_specificity` | Is it explicitly AI-specific, broadly cloud/data-center-related, mixed/company-wide, or unknown? |
+| `confirmation_status` | Who established it: regulator, company, publication, estimator, project arithmetic, or nobody? |
+| `confidence` | How complete and unambiguous are the definition, date, amount, and overlap? |
+| `parent_record_id` and `possible_overlap` | Is it a child, alternate measurement, or potentially overlapping amount? |
+| inclusion flags and reason | Does it appear in a labeled comparison or additive view, and why? |
+
+Unknown values remain null. They are never entered as zero and never replaced with a residual merely to complete a chart.
+
+## Accounting taxonomy
+
+| Category | Plain-language meaning | Accounting treatment at the reporting date | Primary economic risk |
+|---|---|---|---|
+| Conventional borrowing | Cash raised from lenders or bondholders | Debt liability, generally carried at amortized cost | Refinancing, interest cost, covenant, and repayment risk |
+| Existing lease liability | Present obligation for access that has begun | Right-of-use asset and lease liability recognized at commencement | Fixed rent can outlast useful demand; asset can later be impaired |
+| Lease not yet commenced | Signed future access to a facility or equipment | Disclosed commitment; generally no lease asset/liability until the asset is available | Construction, power, timing, utilization, and long-duration fixed-cost risk |
+| Purchase or construction commitment | Promise to buy equipment, capacity, construction, or services | Often executory until delivery; what arrives may become an asset, inventory, or expense | Price, obsolescence, cancellation, supplier, and utilization risk |
+| Power commitment | Electricity or generation arrangement | Depends on fixed quantities, derivative, lease, and normal-purchase terms | Power availability, price, delivery, and stranded-capacity risk |
+| Guarantee or backstop | Support payable only under stated conditions | May require fair-value or contingent-liability accounting; the maximum is not necessarily expected loss | Counterparty default, project failure, recovery value, and tail risk |
+| Joint-venture commitment | Equity funding, lease, guarantee, or other support for a separate vehicle | Depends on consolidation, control, guarantees, and the individual contracts | Economic dependence can exceed the investor’s legal debt balance |
+| RPO | Transaction price allocated to services not yet delivered | Future-revenue disclosure, not borrowing or infrastructure spend | Customer concentration, cancellation/performance, margin, and delivery risk |
+| Customer cash prepayment | Cash received before some future service | Contract liability until performance, subject to contract terms | Refund, financing-component, concentration, and execution risk |
+| Customer-supplied hardware | Equipment provided in kind | Ownership and recognition depend on the contract; not automatically cash or revenue | Control, valuation, replacement, residual-value, and service-delivery risk |
+
+### Lease recognition and present value
+
+Under FASB Topic 842, commencement is when the lessor makes the underlying asset available to the lessee. At that date, paragraph 842-20-25-1 requires recognition of both a right-of-use asset and a lease liability ([ASU 2016-02, printed p. 101 / PDF p. 107](https://storage.fasb.org/ASU%202016-02_Section%20A.pdf)). Paragraph 842-20-30-1 measures the liability as the present value of unpaid lease payments at commencement; paragraph 842-20-30-5 explains the related right-of-use-asset measurement (printed p. 103 / PDF p. 109).
+
+Paragraph 842-20-50-6 separately requires an undiscounted maturity analysis reconciled to the recognized liability (printed p. 111 / PDF p. 117). That is why an undiscounted payment schedule must never be added to the liability it explains. Recognition of an asset and liability is also not an immediate loss: right-of-use-asset impairment is a separate analysis under paragraph 842-20-35-9 (printed p. 105 / PDF p. 111).
+
+The site’s lease calculator is educational. Its assumed rate is not applied to any company because public aggregate disclosures do not provide enough contract-level commencement dates, payment shapes, options, or discount rates to construct a defensible company present value.
+
+### Purchase commitments
+
+The [SEC’s 2003 contractual-obligations release](https://www.sec.gov/rules-regulations/2003/01/disclosure-managements-discussion-analysis-about-balance-sheet-arrangements-aggregate-contractual) explains that some purchase obligations are executory contracts and are therefore not recognized GAAP liabilities, even though they can be important cash requirements. The [SEC’s 2020 MD&A modernization release, Release 33-10890, p. 132](https://www.sec.gov/files/rules/final/2020/33-10890.pdf) replaced the prescriptive contractual-obligations table with principles-based discussion of material cash requirements. Neither rule makes a disclosed purchase commitment conventional borrowing.
+
+When equipment or construction is delivered, the accounting follows what the company receives. Hardware and completed construction may be capitalized and depreciated; services or consumed power may be expensed under the applicable policy. The project does not assume every purchase commitment becomes a lease liability.
+
+### RPO, prepayments, and supplied hardware
+
+FASB Topic 606 paragraph 606-10-50-13 defines RPO as transaction price allocated to wholly or partly unsatisfied performance obligations and requires an explanation of expected revenue-recognition timing ([ASU 2014-09, printed p. 46 / PDF p. 52](https://storage.fasb.org/ASU%202014-09_Section%20A.pdf)). RPO is therefore future contracted revenue—not company debt and not a promise to spend the same amount on infrastructure.
+
+Paragraph 606-10-45-2 treats customer consideration received before performance as a contract liability (printed p. 42 / PDF p. 48), and paragraph 606-10-55-46 recognizes revenue when the promised goods or services transfer (printed p. 59 / PDF p. 65). A cash prepayment is a different, usually narrower funding fact than an aggregate RPO disclosure and is not already earned revenue. Depending on disclosure exemptions and contract scope, it may overlap RPO but is not automatically a subset of every published RPO amount. Customer-supplied hardware is different again: without contract-specific evidence, it cannot be treated as cash received, company-owned equipment, or recognized revenue.
+
+### Project finance and legal debt
+
+The [BIS March 2026 Quarterly Review, box p. 4 / PDF p. 10](https://www.bis.org/publ/qtrpdf/r_qt2603u.htm) describes structures in which a joint venture or special-purpose vehicle raises project debt while a hyperscaler supports the economics through a lease, capacity contract, minority investment, or guarantee. The project records the hyperscaler’s own obligation and the developer’s legal borrowing separately. A developer loan is not silently reassigned to the customer, and the same project is not counted once as developer debt and again as the lease that supports it.
+
+[11 U.S.C. §365](https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title11-section365) is used only for narrow context: assumption or rejection of executory contracts and unexpired leases is governed by statute and court process. The analysis does not predict bankruptcy, contract rejection, or recovery for any company.
+
+## Non-additivity controls
+
+The central calculation rule is: **definition first, amount second**.
+
+1. **Choose one measurement view.** Carrying debt is not added to face value, fair value, principal-and-interest schedules, or cash proceeds from later issuance. Present-value lease liabilities are not added to undiscounted payments for those leases.
+2. **Separate recognized and uncommenced leases.** A nominal not-yet-commenced commitment can appear in a future-commitment view, but never masquerades as a current present-value liability.
+3. **Never add parent and child.** A filing’s total commitments, a disclosed subcategory, a named supplier contract, and a guarantee inside a lease population cannot all be treated as incremental.
+4. **Preserve unresolved overlap.** If a company does not reconcile broad purchases with uncommenced leases or named projects, the project does not assume the buckets are independent.
+5. **Exclude RPO from obligation totals.** It belongs to the future-revenue group. Deferred revenue may be a subset of RPO and is not added again.
+6. **Do not net customer funding mechanically.** Cash prepayments and customer-supplied hardware are different. Neither is automatically subtracted from capex, leases, debt, or RPO.
+7. **Do not infer an AI share.** “Primarily data centers,” “technical infrastructure,” or “cloud capacity” is not the same as 100% AI.
+8. **Do not substitute secondary estimates.** A reported contract value or ratings-adjusted debt measure remains a separate, visibly labeled row.
+
+Rows may be additive only inside one of these views:
+
+- **Recognized balance-sheet financing:** one carrying-value view of conventional borrowing plus present-value existing lease liabilities, with scope clearly stated.
+- **Future nominal commitments:** non-overlapping uncommenced leases and purchase/other commitments as of the same date, each labeled nominal and unrecognized.
+- **Future revenue, customer funding, period cash flow, and contextual measures:** displayed separately and not rolled into either obligation view.
+
+## Confirmation and confidence
+
+Confirmation identifies **who says it**; confidence identifies **how well the row is defined**. They are independent.
+
+| Confirmation label | Meaning |
+|---|---|
+| Regulator-confirmed | Directly stated in a filing, Inline XBRL fact, standard, regulation, or statute |
+| Company-confirmed | Stated in an official company release, presentation, or call material but not located as a filed fact |
+| Reported | Attributed to a named Tier 2 publication without primary confirmation |
+| Estimated | Calculated by a ratings agency, publication, or this project using explicit assumptions |
+| Derived from filing | Reproducible arithmetic from identified filing inputs |
+| Unknown | Public evidence does not establish the value or identity |
+
+| Confidence | Test |
+|---|---|
+| High | Exact primary definition, date, amount, and locator; no unresolved material overlap for the stated use |
+| Medium | Primary fact with scope limitation, clean derivation from strong inputs, or well-sourced reporting with a clear method |
+| Low | Estimate, ambiguous scope, unresolved overlap, incomplete timing, or unconfirmed reporting |
+| Unknown | No supportable value; the field remains null |
+
+For example, [Oracle’s $75 billion combined prepaid/customer-supplied-hardware statement](https://www.sec.gov/Archives/edgar/data/1341439/000119312526265848/orcl-ex99_1.htm) is company-confirmed with high confidence **as a combined headline**, but the cash/in-kind split and customer allocations are unknown. A precise-looking chart must preserve both truths.
+
+## AI-specificity assessment
+
+The project uses four labels:
+
+- `ai_specific`: the primary source explicitly ties the item to AI infrastructure or a named AI arrangement.
+- `cloud_or_data_center_related`: the source ties it to cloud, technical infrastructure, power, or data centers but supplies no AI-only share.
+- `mixed_or_company_wide`: the disclosed bucket also includes material non-AI uses, such as content, offices, fulfillment, consumer hardware, or general corporate financing.
+- `unknown`: the public source does not establish scope.
+
+Direction-of-change statements—such as management saying capex growth is driven by AI—do not justify assigning an AI percentage to a balance or commitment.
+
+## Currency and derived measures
+
+The periodic filings in the main comparison report in US dollars. When a transaction is denominated in another currency, the original amount is retained and any illustrative USD conversion uses the dated Federal Reserve H.10 observation. A transaction-date conversion is not represented as a later GAAP carrying value.
+
+The project-standard free-cash-flow derivation is:
+
+> operating cash flow minus cash purchases of property and equipment
+
+It is labeled `derived_from_filing`. If a company’s non-GAAP definition also adjusts proceeds, incentives, or finance-lease principal, that measure is shown separately and reconciled. Free cash flow is context for funding capacity, not an obligation balance.
+
+## Validation and audit trail
+
+The schema forbids extra fields and validates enumerated categories, date and URL formats, source tiers, non-negative stored magnitudes, explicit negative display direction where needed, and required exclusion reasons. Cross-row validation then checks that:
+
+- every evidence row points to a registered source;
+- record and source identifiers are unique;
+- a parent and its child are not both additive in the same view;
+- recognized lease liabilities use carrying value or present value;
+- uncommenced leases are not presented as recognized present value;
+- AI-specific purchase commitments have explicit supporting evidence;
+- mixed comparison periods carry a date-alignment note;
+- RPO cannot enter an obligation total; and
+- customer-supplied hardware cannot be treated automatically as a cash contract liability.
+
+The generated audit report lists every included and excluded row, the reason, overlap warning, estimate, unknown, and secondary report. Passing a schema check does not make unlike categories comparable; editorial review remains required.
+
+## Reproducing the evidence outputs
+
+From the repository root, the intended sequence is:
+
+```bash
+uv sync --all-groups
+uv run python -m scripts.validate_data
+uv run python -m scripts.normalize_data
+uv run pytest
+quarto render site
+```
+
+Review [Limitations](limitations.qmd) before interpreting any total, consult the [source register](references.qmd) for exact locators, and complete the [human review checklist](review-checklist.qmd) before any publication action.

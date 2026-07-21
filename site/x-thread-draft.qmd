@@ -1,0 +1,92 @@
+---
+title: "Draft X thread"
+subtitle: "Neutral summary for review—do not publish"
+description: "A proposed, source-checked thread summarizing the investigation without collapsing unlike measures."
+toc: true
+toc-depth: 2
+search: false
+---
+
+<p class="research-kicker">Draft · private review copy</p>
+
+::: {.callout-important title="Do not publish"}
+This is a proposed thread, not approved copy. It contains a placeholder URL and must not be posted, scheduled, copied into X, or paired with an image until the user explicitly approves publication. Recheck every figure against the final site build immediately before approval.
+:::
+
+## Proposed thread
+
+### 1/11
+
+> A widely shared claim says Alphabet, Microsoft, Amazon, Meta and Oracle have about $1.65tn of “hidden AI debt.” We reconstructed the public filings. The obligations are real—but they are not one standardized debt measure.
+
+**Source check (not part of post):** Claim provenance is the [Nikkei investigation](https://asia.nikkei.com/business/technology/five-us-tech-giants-hidden-debts-soar-to-1.65tn-on-opaque-ai-funding). The conclusion follows the filing-by-filing classification described in [Methodology](methodology.qmd).
+
+### 2/11
+
+> The headline mixes conventional borrowing, existing lease liabilities, future leases, purchase and power commitments, guarantees and project-finance support. Some are present values; others are undiscounted. Some may overlap.
+
+**Source check:** Category definitions and non-additivity rules are documented in [Methodology](methodology.qmd#accounting-taxonomy). Company sources and exact locators are in [Sources](references.qmd).
+
+### 3/11
+
+> “Off balance sheet” does not mean secret or fictitious. A signed lease can be disclosed before the site is available. When it commences, the lessee generally records both a right-of-use asset and a present-value lease liability.
+
+**Source check:** [FASB ASU 2016-02](https://storage.fasb.org/ASU%202016-02_Section%20A.pdf), paragraphs 842-20-25-1 and 842-20-30-1, printed pp. 101 and 103 / PDF pp. 107 and 109.
+
+### 4/11
+
+> A 20-year lease also does not require 20 years of rent in year one. Its undiscounted payment schedule is not the same as its balance-sheet liability—and the two should never be added.
+
+**Source check:** [FASB ASU 2016-02](https://storage.fasb.org/ASU%202016-02_Section%20A.pdf), paragraph 842-20-50-6, printed p. 111 / PDF p. 117.
+
+### 5/11
+
+> Project finance adds another layer. A developer or special-purpose vehicle may borrow for a data center while a hyperscaler supports the economics through a lease, capacity contract, investment or guarantee. Legal debt and economic support remain distinct.
+
+**Source check:** [BIS Quarterly Review, March 2026](https://www.bis.org/publ/qtrpdf/r_qt2603u.htm), box p. 4 / PDF p. 10.
+
+### 6/11
+
+> Remaining performance obligations (RPO) point the other way: they are contracted future revenue for services not yet delivered. RPO is not company debt, not infrastructure spending, and not proof that cash has already been collected.
+
+**Source check:** [FASB ASU 2014-09](https://storage.fasb.org/ASU%202014-09_Section%20A.pdf), paragraph 606-10-50-13, printed p. 46 / PDF p. 52.
+
+### 7/11
+
+> Oracle shows why the distinctions matter. At May 31 it reported $129.541bn of carrying debt, $37.891bn of existing lease liabilities, $260bn of uncommenced leases and $638bn of RPO. Those four figures are not one additive total.
+
+**Source check:** [Oracle FY2026 Form 10-K](https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm), Note 6 pp. 82–85, Note 9 pp. 88–90, and Note 1 pp. 71–74.
+
+### 8/11
+
+> Oracle also said prepaid and customer-supplied-hardware portions of large AI contracts totaled $75bn. It did not publish the split. Customer-supplied GPUs are not cash; the whole $75bn should not be called a prepayment or recognized revenue.
+
+**Source check:** [Oracle FY2026 Q4 earnings exhibit](https://www.sec.gov/Archives/edgar/data/1341439/000119312526265848/orcl-ex99_1.htm) and [FY2026 Q3 results](https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Fiscal-Year-2026-Third-Quarter-Financial-Results/). The narrower $4.592bn significant-financing-component cash-prepayment flow is in the [FY2026 Form 10-K](https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm), Note 1 p. 72 and cash-flow supplemental disclosure p. 68.
+
+### 9/11
+
+> What the “hidden debt” framing gets right: long-lived fixed commitments can matter economically, and project borrowing may sit away from the hyperscaler’s balance sheet. What it obscures: cash timing, assets received, measurement differences and non-AI scope.
+
+**Source check:** The first point is supported by the [BIS project-finance discussion](https://www.bis.org/publ/qtrpdf/r_qt2603u.htm); accounting and scope limitations are documented in [Methodology](methodology.qmd) and [Limitations](limitations.qmd).
+
+### 10/11
+
+> The investment question is operational: will utilization and gross profit cover power, hardware depreciation, financing and fixed capacity costs? A commitment can become valuable capacity—or a burden—depending on demand, pricing, execution and customer credit.
+
+**Source check:** This is analytical framing, not a forecast. The missing contract-level inputs and scenario limits are listed in [Limitations](limitations.qmd#customer-economics-are-largely-undisclosed).
+
+### 11/11
+
+> Conclusion: do not ignore disclosed commitments, and do not call every future payment “debt.” Explore the categories, sources, data and audit trail: [CANONICAL SITE URL] Research cutoff: July 20, 2026. Educational research, not investment advice.
+
+**Source check:** Final link must point to the reviewed canonical site, not a preview URL. Re-run the [pre-publication checklist](review-checklist.qmd) before approval.
+
+## Editorial notes for the reviewer
+
+- Replace `[CANONICAL SITE URL]` only after the final deployment target is approved and reachable.
+- X shortens links, but the final composer should still be checked for character count after URLs and accessibility text are added.
+- Do not attach the Nikkei illustration or imitate its visual style. If an image is approved, use an original chart with a plain-text summary and source date.
+- Preserve quotation marks around “hidden AI debt” or “hidden debt” because the phrase is the claim under examination.
+- Do not add hashtags, cashtags, stock-price commentary, a call to trade, or promotional language without a separate editorial review.
+- If any filing is amended or a new periodic report appears before publication, update the site first and regenerate this draft from the reviewed conclusions.
+- Publication of the site does not itself approve publication of this thread.

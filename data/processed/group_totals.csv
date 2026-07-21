@@ -1,0 +1,10 @@
+company,reporting_period,aggregate_group,amount_usd,component_record_ids
+Alphabet,2026-03-31,balance_sheet_financing,18375000000,goog-finance-lease-pv-2026q1;goog-operating-lease-pv-2026q1
+Amazon,2026-03-31,balance_sheet_financing,235540000000,amzn-debt-carrying-2026q1;amzn-finance-lease-pv-2026q1;amzn-financing-obligation-carrying-2026q1;amzn-operating-lease-pv-2026q1;amzn-working-capital-borrowings-2026q1
+Amazon,2026-03-31,future_nominal_commitments,210115000000,amzn-purchase-obligations-2026q1;amzn-uncommenced-leases-2026q1
+Meta,2026-03-31,balance_sheet_financing,86769000000,meta-debt-carrying-2026q1;meta-operating-lease-pv-2026q1
+Microsoft,2025-06-30,future_nominal_commitments,142102000000,msft-construction-commitments-2025;msft-purchase-commitments-2025
+Microsoft,2026-03-31,balance_sheet_financing,125432000000,msft-debt-carrying-2026q3;msft-finance-lease-pv-2026q3;msft-operating-lease-pv-2026q3
+Microsoft,2026-03-31,future_nominal_commitments,196600000000,msft-uncommenced-leases-2026q3
+Oracle,2026-05-31,balance_sheet_financing,167432000000,orcl-debt-carrying-2026;orcl-finance-lease-pv-2026;orcl-operating-lease-pv-2026
+Oracle,2026-05-31,future_nominal_commitments,273309000000,orcl-purchase-power-2026;orcl-uncommenced-leases-2026

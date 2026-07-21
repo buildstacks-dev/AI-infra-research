@@ -1,0 +1,428 @@
+---
+title: 'The $1.65tn “hidden AI debt” claim, rebuilt from filings'
+subtitle: "What five technology companies have actually promised, when the accounting changes, and what would make those promises dangerous"
+description: "An independent, source-linked reconstruction of AI infrastructure debt, leases, purchase commitments, guarantees, customer funding, and future revenue."
+date: 2026-07-20
+date-format: "MMMM D, YYYY"
+---
+
+<p class="research-kicker">Independent filing reconstruction</p>
+
+<p class="research-deck">
+One large number has been used to describe borrowing, leases, equipment orders,
+power arrangements, guarantees, and customer contracts. Those items are real.
+They are not the same thing.
+</p>
+
+<div class="research-meta" aria-label="Research metadata">
+  <span>Cutoff: July 20, 2026, Pacific time</span>
+  <span>Five issuers</span>
+  <span>Primary-source first</span>
+  <span>No stock-price forecast</span>
+</div>
+
+::: {.callout-important title="The result in one sentence"}
+The filings support a very large build-out with substantial fixed commitments,
+but they do **not** support treating every disclosed dollar as conventional debt
+or as cash due today—and the public evidence does not permit a clean,
+non-overlapping reconstruction of exactly $1.65tn.
+:::
+
+## 1. The viral claim
+
+[Nikkei Asia framed the issue](https://asia.nikkei.com/business/technology/five-us-tech-giants-hidden-debts-soar-to-1.65tn-on-opaque-ai-funding)
+as roughly **$1.65tn of “hidden debt”** associated with Alphabet, Microsoft,
+Amazon, Meta, and Oracle. That headline is the claim examined here. It is not
+used as the numerical source of truth, and no paywalled text or artwork is
+reproduced.
+
+The phrase is provocative because ordinary debt measures miss some economically
+important promises. But “hidden” can also mislead: the core amounts in this
+project are disclosed in SEC filings, earnings materials, and footnotes. “Debt”
+can mislead too, because a bond, an uncommenced lease, a server order, a
+guarantee, and contracted customer revenue have different legal and accounting
+effects ([source register](references.qmd), [FASB lease guidance](https://storage.fasb.org/ASU%202016-02_Section%20A.pdf), and [FASB revenue guidance](https://storage.fasb.org/ASU%202014-09_Section%20A.pdf)).
+
+## 2. The answer in one paragraph
+
+The five companies have borrowed money, leased existing facilities, signed
+leases for sites that are still being built, ordered equipment and services,
+reserved power or cloud capacity, and sometimes supported projects through
+guarantees or joint ventures ([issuer evidence notes](references.qmd)). These
+promises can create real fixed costs and financing needs, including through the
+project-finance channels described by the [BIS](https://www.bis.org/publ/qtrpdf/r_qt2603u.htm).
+Yet many are **undiscounted payments spread over years**, some
+are contingent ceilings, some produce usable assets or services, and some—most
+notably remaining performance obligations, or RPO—are future customer revenue
+rather than company spending ([FASB lease](https://storage.fasb.org/ASU%202016-02_Section%20A.pdf),
+[SEC purchase-obligation](https://www.sec.gov/rules-regulations/2003/01/disclosure-managements-discussion-analysis-about-balance-sheet-arrangements-aggregate-contractual),
+and [FASB revenue](https://storage.fasb.org/ASU%202014-09_Section%20A.pdf) guidance).
+The investment question is therefore not “is the
+headline debt number real?” It is whether the capacity becomes available on
+time and earns enough gross profit, for long enough, to cover depreciation,
+power, lease payments, financing cost, and technology replacement.
+
+::: {.callout-note title="What this project does—and does not—total"}
+The downloadable dataset preserves two additive views **within their own
+measurement groups**: recognized balance-sheet financing (carrying debt plus
+lease present values) and selected future nominal commitments. It never adds
+those groups to RPO, customer-supplied hardware, duplicated maturity schedules,
+or parent totals. Meta and Alphabet disclose material categories whose overlap
+is not fully reconciled, so even the future-nominal view is a component ledger,
+not a universal grand total.
+:::
+
+## 3. A fictional hyperscaler
+
+Imagine **Northstar Compute**, a fictional company. It forecasts strong demand
+in 2029 and signs three contracts in 2026:
+
+1. A data-center lease beginning only when the completed site is available.
+2. GPU orders delivered in three phases.
+3. A long-term electricity arrangement tied to actual or minimum usage.
+
+Suppose the lease calls for **$250m a year for 20 years**. Its nominal payments
+are $5bn, but that does not mean $5bn of cash leaves in year one. Before the site
+is available, Northstar may disclose the signed commitment without recording
+the full lease asset and liability. When access begins, lease accounting can
+recognize a right-of-use asset and a liability measured using present value.
+Cash is then paid over time. Separately, delivered GPUs may become property and
+equipment and be depreciated as they are used; power and service costs follow
+their own contract terms ([FASB lease model](https://storage.fasb.org/ASU%202016-02_Section%20A.pdf)
+and [SEC executory-contract discussion](https://www.sec.gov/rules-regulations/2003/01/disclosure-managements-discussion-analysis-about-balance-sheet-arrangements-aggregate-contractual)).
+
+The fictional company succeeds if the compute is highly utilized and revenue
+less operating costs produces an adequate return. It struggles if the site is
+late, the chips become obsolete, customers weaken, or market prices fall faster
+than power and depreciation costs.
+
+{{< include includes/lease-calculator.html >}}
+
+## 4. From contract to cash
+
+Timing is the heart of the confusion:
+
+**Demand forecast → capacity reservation → developer financing → construction
+→ footnote disclosure → facility availability → accounting recognition →
+periodic cash payments → utilization → profit or underuse.**
+
+Under the FASB lease model, a lessee recognizes a right-of-use asset and lease
+liability at the commencement date, while maturity disclosures show
+undiscounted payments and reconcile them to the recognized amount
+([ASC 842 amendments, paragraphs 842-20-25-1, 842-20-30-1, and
+842-20-50-6](https://storage.fasb.org/ASU%202016-02_Section%20A.pdf)). This is
+why a signed lease that has not commenced, its later present-value liability,
+and its undiscounted payment schedule must not be counted as three independent
+obligations.
+
+The SEC likewise explains that some purchase obligations are executory
+contracts and therefore are not recognized liabilities before performance
+([SEC contractual-obligations release](https://www.sec.gov/rules-regulations/2003/01/disclosure-managements-discussion-analysis-about-balance-sheet-arrangements-aggregate-contractual)).
+The promise still matters economically: the company may be committed to accept
+and pay for future equipment or services.
+
+{{< include includes/contract-timeline.html >}}
+
+## 5. Six categories, six questions
+
+| Category | Plain-language question | Typical accounting view | Main economic risk |
+|---|---|---|---|
+| Borrowing | How much cash came from lenders? | Recognized debt at carrying value; principal schedules are alternate views in the [issuer filings](references.qmd) | Refinancing, interest, covenants |
+| Existing leases | What assets can the company already use under leases? | [Right-of-use asset and lease liability](https://storage.fasb.org/ASU%202016-02_Section%20A.pdf); future rent disclosed nominally | Fixed payments, utilization, residual term |
+| Leases not commenced | What future sites or equipment are signed but unavailable? | Commitment disclosed before commencement; later recognition follows the [FASB lease model](https://storage.fasb.org/ASU%202016-02_Section%20A.pdf) | Construction delay, long duration, future fixed cost |
+| Purchases and power | What equipment, capacity, construction, or energy must be bought? | Often executory until delivery under the [SEC discussion](https://www.sec.gov/rules-regulations/2003/01/disclosure-managements-discussion-analysis-about-balance-sheet-arrangements-aggregate-contractual); received assets may be capitalized | Price, obsolescence, delivery, take-or-pay exposure |
+| Guarantees and project support | What happens if a project or counterparty underperforms? | Recognition or disclosure depends on structure; the [BIS](https://www.bis.org/publ/qtrpdf/r_qt2603u.htm) explains the financing channel | Loss severity can differ sharply from stated maximum |
+| Customer contracts / RPO | What services has the company promised to deliver for future revenue? | [Revenue is recognized as performance occurs](https://storage.fasb.org/ASU%202014-09_Section%20A.pdf); prepayments can create contract liabilities | Customer credit, delivery cost, concentration, margin |
+
+RPO is especially easy to misuse. FASB revenue guidance defines the disclosure
+around transaction price allocated to unsatisfied performance obligations
+([ASC 606 amendments, paragraph 606-10-50-13](https://storage.fasb.org/ASU%202014-09_Section%20A.pdf)).
+It is a sales-side measure. A cash prepayment before performance can create a
+contract liability; customer-supplied hardware is in-kind capacity and is not
+automatically cash or company-owned equipment ([Oracle filing evidence](company-notes/oracle.qmd#customer-contracts-and-hardware-funding)).
+
+{{< include includes/obligation-taxonomy.html >}}
+
+## 6. What the five companies disclose
+
+The comparison below deliberately uses two panels. The first shows recognized
+borrowings on their disclosed basis and lease liabilities at present value.
+Alphabet's company-labeled indebtedness measure does not specify a complete
+carrying-value reconciliation, so it is shown but not entered in a permitted
+subtotal. The
+second shows selected **nominal** future commitments. A marker on each bar
+identifies whether the evidence is regulator-confirmed, company-confirmed,
+derived, reported, or estimated. Unknown values remain absent—not zero.
+
+<div class="research-meta" aria-label="Evidence status legend">
+  <span class="status-label status-confirmed">Regulator-confirmed</span>
+  <span class="status-label status-confirmed">Company-confirmed</span>
+  <span class="status-label status-reported">Derived from filing</span>
+  <span class="status-label status-reported">Reported</span>
+  <span class="status-label status-estimated">Estimated</span>
+  <span class="status-label status-unknown">Unknown stays unplotted</span>
+</div>
+
+::: {.chart-scroll role="region" aria-label="Scrollable five-company obligation comparison" tabindex="0"}
+![Two-panel comparison of borrowing and existing lease liabilities versus future nominal commitments for Alphabet, Microsoft, Amazon, Meta, and Oracle. The panels use different scales and bars remain separated by accounting category.](assets/charts/company-comparison.svg){fig-alt="Two-panel comparison. Recognized balance-sheet financing is separate from future nominal commitments; category bars are not a single hidden-debt total."}
+:::
+
+[Download chart data as CSV](assets/data/company-comparison.csv) ·
+[Download the full evidence CSV](assets/data/evidence.csv) ·
+[Download JSON](assets/data/evidence.json) ·
+[Download permitted subtotals](assets/data/group_totals.csv)
+
+**Chart notes.** **As of:** Alphabet, Microsoft, Amazon, and Meta use March 31,
+2026 balances; Oracle uses May 31, 2026. Microsoft's construction and purchase
+commitments are the explicit exception: its latest quantified rows remain dated
+June 30, 2025 and are not silently rolled forward. **Sources:** primary filing
+IDs, exact URLs, and locators are in the download and each issuer note. **Definition:** the
+recognized panel generally uses carrying debt and lease present values, with
+Alphabet's debt-basis exception labeled in the data; the future panel shows
+separate nominal or explicitly labeled mixed-basis commitments. **Confidence:**
+row-level high/medium classifications and limitations appear in the download;
+no low- or unknown-confidence amount is plotted. **Confirmation:** shape markers
+identify regulator-confirmed, company-confirmed, derived, reported, or estimated
+provenance. Direct labels show which visible rows are non-additive. Bars may
+contain non-AI items. Parent totals, alternate maturity views, RPO, customer
+funding, and unresolved overlaps are excluded from additive treatment. See
+[methodology](methodology.qmd) and the generated [audit report](audit-report.qmd).
+
+### [Alphabet](company-notes/alphabet.qmd)
+
+At March 31, 2026, Alphabet described **$81.1bn of total consolidated
+indebtedness**, **$16.161bn of operating lease liabilities**, **$2.214bn of
+finance lease liabilities**, and **$75.6bn of leases not yet recorded**. It also
+reported **$332.4bn of purchase and other commitments**, a broad scope covering
+technical infrastructure, inventory, energy, and content rather than a clean
+AI-only amount. Its **$467.6bn RPO** is future revenue and stays outside the
+obligation panels
+([Alphabet Q1 2026 Form 10-Q](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm)).
+
+The filing also discloses project-support structures. Maximum or notional
+exposure is not the same as an expected loss, and Alphabet does not fully
+reconcile those projects with its lease and purchase buckets. The project keeps
+those rows visible but non-additive.
+
+### [Microsoft](company-notes/microsoft.qmd)
+
+At March 31, 2026, Microsoft reported **$40.262bn of carrying debt**,
+**$22.238bn of operating lease liabilities**, **$62.932bn of finance lease
+liabilities**, and **$196.6bn of additional, primarily data-center leases that
+had not commenced**. Its latest detailed construction and purchase commitments
+remain the older June 30, 2025 annual amounts, so the dataset carries that date
+rather than pretending they were updated in March
+([Microsoft Q3 2026 Form 10-Q](https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm),
+[Microsoft 2025 Form 10-K](https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm)).
+
+Microsoft's March **$633bn total RPO** and **$627bn commercial RPO** are future
+revenue measures. The company did not update the customer share after saying in
+the prior quarter that OpenAI represented about 45% of commercial RPO; this site
+does not apply that old percentage to the newer balance
+([Microsoft FY2026 Q3 earnings materials](https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q3)).
+
+### [Amazon](company-notes/amazon.qmd)
+
+At March 31, 2026, Amazon disclosed **$121.906bn of long-term debt carrying
+value**, **$104.942bn of operating and finance lease liabilities**, and
+**$8.540bn of recognized financing obligations**. Separately, it showed
+**$106.347bn of leases not yet commenced**, **$103.768bn of purchase
+obligations**, and **$18.813bn of other commitments**. The purchase bucket spans
+energy, media, property and equipment, and software; the filing provides no
+defensible AI allocation
+([Amazon Q1 2026 Form 10-Q, Notes 3–5](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm)).
+
+Amazon's own **$569.280bn total commitments** table combines debt principal and
+interest, gross payments on recognized leases and financing obligations, future
+leases, purchases, and other items. It is useful for payment-schedule
+reconciliation, but it is not one carrying-value debt balance. Amazon's roughly
+**$364bn RPO**, primarily AWS, is also excluded because it is future customer
+revenue.
+
+### [Meta](company-notes/meta.qmd)
+
+At March 31, 2026, Meta reported **$58.748bn of carrying debt**,
+**$28.021bn of operating lease liabilities**, **$182.880bn of leases not yet
+commenced**, and **$237.670bn of noncancelable contractual commitments** for
+cloud capacity, servers, network infrastructure, data centers, and Reality Labs
+hardware. It does **not** reconcile the $182.880bn and $237.670bn populations,
+so this site shows both but refuses to assert that they are wholly independent
+([Meta Q1 2026 Form 10-Q, Notes 5 and 8](https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm)).
+
+Meta's Hyperion venture illustrates the legal/economic distinction. Its
+**$45.990bn maximum-exposure** disclosure contains a recognized investment,
+future funding, a **$12.310bn** uncommenced lease, and an initially **$28bn**
+residual-value threshold. That threshold is a contingent shortfall mechanism,
+not $28bn of present debt; Meta says payment is not probable. The venture's
+developer debt amount is not disclosed.
+
+### [Oracle](company-notes/oracle.qmd)
+
+Oracle has the sharpest mismatch between cash build-out and the scale of signed
+customer contracts, which is why it receives a separate case study below. At
+May 31, 2026, its filing showed **$129.541bn of carrying borrowings**,
+**$37.891bn of existing lease liabilities**, **$260bn of not-yet-commenced
+leases**, and **$13.309bn of purchase and other obligations, primarily
+data-center power**
+([Oracle 2026 Form 10-K, Notes 6 and 9](https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm)).
+
+## 7. What the investigation gets right
+
+Four warnings survive the accounting cleanup.
+
+1. **Headline debt ratios are incomplete.** Long-duration leases, purchase
+   commitments, and contingent project support can constrain future choices
+   without appearing in conventional debt ([BIS analysis](https://www.bis.org/publ/qtrpdf/r_qt2603u.htm)).
+2. **Project finance can relocate legal borrowing.** A developer or joint
+   venture may owe lenders while the hyperscaler's lease, capacity contract, or
+   guarantee supports the project's economics. The
+   [BIS describes this transmission channel](https://www.bis.org/publ/qtrpdf/r_qt2603u.htm)
+   as a form of “shadow borrowing.”
+3. **Scale and duration matter.** A nominal commitment may be paid slowly, but a
+   long term reduces flexibility when technology or demand changes—an economic
+   inference from the dated commitments in the [evidence audit](audit-report.qmd).
+4. **Execution risk can precede revenue.** Land, construction, power, and chips
+   often require cash or contractual support before the related cloud revenue
+   is recognized ([Oracle cash-build-out example](company-notes/oracle.qmd#cash-build-out-financing-and-asset-accounting-monitor)).
+
+## 8. What “hidden debt” obscures
+
+- **Disclosed is not secret.** The central numbers are found in filings and
+  footnotes, though extracting and reconciling them is difficult
+  ([source register](references.qmd)).
+- **A nominal schedule is not a current liability.** Future payments include
+  time value and sometimes future interest ([ASC 842 maturity reconciliation](https://storage.fasb.org/ASU%202016-02_Section%20A.pdf)).
+- **A commitment normally has an exchange.** The buyer receives facility
+  access, equipment, energy, construction, or services; delivered long-lived
+  assets may be capitalized and depreciated ([SEC executory-contract discussion](https://www.sec.gov/rules-regulations/2003/01/disclosure-managements-discussion-analysis-about-balance-sheet-arrangements-aggregate-contractual)).
+- **Recognition is not loss.** When a lease commences, an asset and liability
+  can appear together. Economic loss depends on whether the asset produces
+  adequate cash flow ([ASC 842 recognition](https://storage.fasb.org/ASU%202016-02_Section%20A.pdf)).
+- **AI specificity is often unknown.** Company buckets can include offices,
+  fulfillment, media, inventory, consumer hardware, and ordinary cloud
+  infrastructure ([company-specific limitations](limitations.qmd#ai-specificity-limits)).
+- **Maximum exposure is not expected cash outflow.** A guarantee cap or
+  residual-value threshold can be economically important without being a base
+  case ([Meta filing example](company-notes/meta.qmd#what-can-and-cannot-be-added)).
+- **Future revenue is not future spending.** RPO must not be added to leases or
+  purchases ([ASC 606 disclosure definition](https://storage.fasb.org/ASU%202014-09_Section%20A.pdf)).
+
+## 9. Oracle: one company, several funding lanes
+
+Oracle's May filing and June earnings materials support the following map:
+
+| Oracle measure | Amount | What it is | Why it is not additive to every other row |
+|---|---:|---|---|
+| Borrowings | $129.541bn carrying | Conventional notes and other borrowings | $130.105bn principal is an alternate view of the same debt |
+| Existing leases | $37.891bn PV | Operating and finance lease liabilities | $53.327bn gross payments are the same leases before imputed interest |
+| Uncommenced leases | $260bn nominal | Signed leases, substantially all data centers, beginning FY2027–FY2029 | Not yet a lease liability; includes a lease tied to a $3.3bn lessor guarantee |
+| Purchase/other obligations | $13.309bn nominal | Primarily data-center power | Executory commitment; power-only and AI-only shares are not disclosed |
+| RPO | $638bn | Contracted future revenue | Not debt, capex, or infrastructure spending |
+| Deferred revenue | $15.395bn carrying | Contract liability for performance still owed | Can be inside RPO; not a clean measure of GPU funding |
+| FY2026 significant-financing prepayments | $4.592bn cash-flow amount | Cash received during the year under a narrower accounting disclosure | Can overlap deferred revenue, RPO, and the combined funding headline |
+| Prepaid + customer-supplied hardware portions | $75bn combined | Mixed cash and in-kind parts of large AI contracts | Component split, customer allocation, and carrying value are unknown |
+
+Sources: [Oracle 2026 Form 10-K](https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm)
+and the [furnished Q4 earnings exhibit](https://www.sec.gov/Archives/edgar/data/1341439/000119312526265848/orcl-ex99_1.htm).
+
+{{< include includes/oracle-map.html >}}
+
+### Cash build-out
+
+Oracle generated **$31.977bn of operating cash flow** and spent **$55.663bn in
+cash capital expenditures** in FY2026. On the project's consistent definition,
+operating cash flow less cash capex was therefore **negative $23.686bn**. That
+fact establishes a funding gap during the period; it does not prove which single
+instrument financed it or turn all future leases into present debt
+([Oracle 2026 Form 10-K, cash-flow statement and MD&A](https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm)).
+
+::: {.chart-scroll role="region" aria-label="Scrollable cash-flow context chart" tabindex="0"}
+![Grouped bars comparing the latest disclosed operating cash flow and cash capital expenditures for each company. Periods differ and are printed in each issuer label.](assets/charts/cash-flow-context.svg){fig-alt="Latest disclosed operating cash flow versus cash capital expenditures by issuer. Four issuers show three months while Oracle shows twelve months, so the chart is contextual rather than a direct ranking."}
+:::
+
+[Download cash-flow chart data](assets/data/cash-flow-context.csv)
+
+**Cash-flow chart notes.** **As of and period:** Alphabet, Microsoft, Amazon,
+and Meta show their latest three-month period ended March 31, 2026; Oracle shows
+its twelve-month fiscal year ended May 31, 2026. The window is printed in every
+issuer label, so bar lengths across the two durations are not rankings.
+**Sources:** filing IDs, direct URLs, and statement locators are in the download.
+**Definition:** operating cash flow and cash purchases of property and equipment
+are period flows, not ending obligations. **Confidence:** every plotted input is
+high confidence. **Confirmation:** every input is regulator-confirmed; the chart
+uses direct measure/value labels as well as color.
+
+### Customers: confirmed, reported, and unknown
+
+Oracle identifies AMD, Meta, NVIDIA, OpenAI, TikTok, and xAI among large OCI
+customers with contracted demand, but does not publish their values in the
+[2026 financing announcement](https://www.oracle.com/news/announcement/oracle-announces-equity-and-debt-financing-plan-2026-02-01/).
+The company does not map those names to the $75bn customer-funding aggregate.
+
+Reports of an approximately **$300bn OpenAI agreement** and a potential
+**$20bn Meta transaction** remain press-reported values, not amounts confirmed
+by Oracle
+([Reuters on OpenAI via Investing.com](https://www.investing.com/news/stock-market-news/openai-oracle-sign-300-billion-computing-deal-wsj-reports-4234251),
+[Reuters on Meta via Investing.com](https://www.investing.com/news/stock-market-news/oracle-in-talks-with-meta-on-20-billion-ai-cloud-computing-deal-bloomberg-reports-4247448)).
+Oracle-funded GPU spending, the cash-versus-hardware split inside $75bn, and the
+customer allocation remain **unknown**. None is filled by subtraction.
+
+## 10. The actual investment question
+
+Fixed commitments become dangerous when the cash profit from the infrastructure
+falls persistently below its fixed and replacement costs. A useful monitoring
+identity is conceptual, not an accounting subtotal:
+
+> **Compute revenue − power − operating cost − depreciation/replacement −
+> lease and financing cost = economic room for error.**
+
+{{< include includes/scenario-pathways.html >}}
+
+The outcome depends on utilization, revenue per unit of compute, cost per unit,
+power price and availability, hardware life, replacement cadence, contract
+duration, customer credit, gross margin, financing cost, technical efficiency,
+and competitive pricing. Public filings reveal some of those inputs and leave
+many contract-level inputs unknown.
+
+The three pathways in the diagram above are therefore deliberately
+qualitative. A bull case has scarce, well-utilized capacity and improving unit
+costs. A base case has growing volume but falling prices and moderate returns. A
+bear case has underuse, weak customers, stranded architecture, construction
+delay, or pricing that falls faster than costs. None is a stock-price forecast.
+
+## 11. How to monitor the thesis
+
+| Public metric | What to ask each quarter | Warning that the headline misses |
+|---|---|---|
+| AI/cloud revenue growth | Is revenue scaling with installed capacity? | Growth without margin can still destroy value |
+| Cash capex and operating cash flow | Is internal cash covering build-out? | Capex is a flow, not a debt balance |
+| Consistently defined FCF | Which capex and lease-principal items are deducted? | Company definitions differ |
+| RPO and near-term recognition | How much future revenue converts in 12–36 months? | RPO is not infrastructure spending |
+| Uncommenced leases | What amount, term, and start window changed? | Nominal payments are not present value |
+| Debt and lease liabilities | What is recognized now? | Do not add maturity schedules again |
+| Purchases, power, and capacity | Are commitments fixed, minimum, variable, or cancellable? | Broad buckets may include non-AI items |
+| Guarantees and VIEs | Is a stated amount a cap, expected loss, asset carrying value, or parent total? | Developer debt can be legally separate |
+| Customer concentration | Who supports bookings and cash receipts? | Current revenue concentration does not reveal RPO concentration |
+| Prepayments / supplied hardware | Is funding cash or in kind, and who owns the assets? | The two mechanisms are not interchangeable |
+| Useful lives / depreciation | Did estimated chip life change? | Longer lives raise near-term earnings without raising cash |
+| Impairments and construction delays | Are assets underused, late, or technologically stranded? | Recognition can lag contract signing |
+| Cloud gross margin / utilization | Is fixed capacity earning enough? | Most issuers disclose incomplete unit economics |
+| Contract renewals / cancellations | Are customers extending, renegotiating, or failing? | Long-term legal terms are often private |
+
+## 12. Bottom line
+
+The economic exposure is larger than conventional debt alone, and project
+structures can make that exposure harder to see in a headline balance-sheet
+ratio. But a single “hidden debt” number is not an accounting fact. It is an
+analytical aggregation whose usefulness depends on category definitions,
+measurement basis, dates, and overlap controls.
+
+The safest conclusion is conditional: the commitments can be highly productive
+if utilization and margins stay strong; they can become painful if demand,
+pricing, delivery, customer credit, or technology life disappoints. The public
+record does not justify pretending those outcomes—or every component dollar—are
+already known.
+
+Continue with the [methodology](methodology.qmd),
+[limitations](limitations.qmd), [source inventory](references.qmd), and
+[publication review checklist](review-checklist.qmd).

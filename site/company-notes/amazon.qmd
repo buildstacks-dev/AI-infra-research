@@ -1,0 +1,121 @@
+---
+title: "Amazon"
+subtitle: "Debt, leases, build-to-suit financing, purchases, and AWS backlog"
+description: "A source-linked issuer note separating Amazon's recognized financing, future commitments, and customer RPO."
+date: 2026-07-20
+date-format: "MMMM D, YYYY"
+---
+
+<p class="research-kicker">Issuer evidence note</p>
+
+<p class="research-deck">
+Amazon publishes a broad contractual-payment table, but that table mixes future
+interest, existing leases, future leases, purchases, and other commitments. It
+is a useful reconciliation—not a single balance-sheet debt measure.
+</p>
+
+<div class="research-meta" aria-label="Amazon note metadata">
+  <span>Latest balance sheet: March 31, 2026</span>
+  <span>Latest periodic filing: Form 10-Q filed April 30, 2026</span>
+  <span>Research cutoff: July 20, 2026</span>
+</div>
+
+::: {.callout-important title="Plain-language finding"}
+Amazon had recognized borrowing, lease liabilities, and build-to-suit financing
+obligations. It also had uncommenced leases and broad purchase promises that were
+not yet the same kind of liability. The filing's $569.280bn payment-table total
+contains many of those children and cannot be labeled “hidden debt”
+([Q1 10-Q, Notes 3–5](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm)).
+:::
+
+## Latest filed snapshot
+
+The latest periodic evidence is Amazon's [quarter ended March 31, 2026](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm)
+(accession `0001018724-26-000014`). Amounts below preserve Amazon's distinctions
+between carrying value, present value, nominal payments, conditional funding,
+and future customer revenue.
+
+| Category | Amount and basis | Recognition / cash timing | AI specificity | Evidence and confidence |
+|---|---|---|---|---|
+| Conventional borrowing | **$121.906bn carrying value** of long-term debt, plus **$0.152bn** of separate working-capital borrowing. | Recognized liabilities. Long-term-debt face value was $122.632bn. | Company-wide; March notes were for general corporate purposes. | <span class="status-label status-confirmed">Regulator-confirmed</span> High. [Q1 10-Q, Note 5](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm). |
+| Existing operating leases | **$91.617bn present value**; $110.135bn undiscounted payments. | Recognized right-of-use asset/liability; cash over time. | Mixed fulfillment, data center, office, store, equipment, aircraft, and vehicle leases. | <span class="status-label status-confirmed">Regulator-confirmed</span> High. [Q1 10-Q, Note 3](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm). |
+| Existing finance leases | **$13.325bn present value**; $16.496bn undiscounted payments. | Recognized lease liability and leased assets. | Mixed; includes servers/network equipment and multiple facility classes. | <span class="status-label status-confirmed">Regulator-confirmed</span> High. [Q1 10-Q, Note 3](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm). |
+| Build-to-suit financing obligations | **$8.540bn carrying/ex-interest**; $10.183bn nominal including interest. | Recognized when Amazon controls specified fulfillment or data-center construction and continues to control the asset afterward. | Fulfillment and data-center related; not AI-only. | <span class="status-label status-confirmed">Regulator-confirmed</span> High. [Q1 10-Q, Note 4](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm). |
+| Leases not yet commenced | **$106.347bn nominal future payments**. | Not yet a lease liability; expected payments run from 2026 through “thereafter.” | Facility type and AI allocation are not disclosed for this row. | <span class="status-label status-confirmed">Regulator-confirmed</span> High for amount; medium for allocation. [Q1 10-Q, Note 4](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm). |
+| Unconditional purchase obligations | **$103.768bn nominal**. | Explicitly not reflected on the balance sheet; covers future energy, media, property/equipment, and software purchases. | Mixed company-wide; no GPU, server, power, or AI split. | <span class="status-label status-confirmed">Regulator-confirmed</span> High for total; medium for infrastructure interpretation. [Q1 10-Q, Note 4](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm). |
+| Other commitments | **$18.813bn nominal**. | Mixed liabilities and estimates for asset retirement, build-to-suit rent/tenant improvements, and media content. | Mixed; not a clean data-center measure. | <span class="status-label status-confirmed">Regulator-confirmed</span> High for total; low for allocation. [Q1 10-Q, Note 4](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm). |
+| RPO for contracts longer than one year | **About $364bn**, primarily AWS; weighted-average remaining life 5.5 years. | Customer services Amazon expects to deliver; not Amazon debt or infrastructure spend. | Cloud-related, not all AI. | <span class="status-label status-confirmed">Regulator-confirmed</span> High. [Q1 10-Q, Note 1](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm). |
+| Unearned revenue | **$25.287bn derived**: $20.887bn current plus $4.4bn long term. | Liability for amounts received **or due** before performance; primarily AWS and Prime. Not a clean cash-prepayment measure. | Mixed; no AI allocation. | <span class="status-label status-estimated">Derived from filing</span> Medium. [Q1 balance sheet and Note 1](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm). |
+| Customer-supplied hardware | **Not disclosed**. | No filing fact establishes customer-owned/supplied GPUs for Amazon infrastructure. | Unknown. | <span class="status-label status-unknown">Unknown</span> Reviewed [2025 10-K](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm) and [Q1 10-Q](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm). |
+
+## What can and cannot be added
+
+Amazon's **$569.280bn total commitments** table contains these children:
+**$203.538bn** of debt principal and future interest, **$126.631bn** of
+undiscounted payments on existing leases, **$10.183bn** of financing obligations
+including interest, **$106.347bn** of uncommenced leases, **$103.768bn** of
+purchase obligations, and **$18.813bn** of other commitments
+([Q1 10-Q, Note 4](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm)).
+It is a payment-schedule parent with mixed recognition and measurement bases.
+
+- Use **$121.906bn carrying debt**, not the $203.538bn principal-and-interest schedule, in a balance-sheet view.
+- Use either **$104.942bn present value** of existing lease liabilities or **$126.631bn undiscounted payments**, not both.
+- Use either **$8.540bn** of recognized financing obligations excluding interest or **$10.183bn** of nominal payments including interest, not both.
+- The filing discloses about **200m MWh** under certain energy contracts but no aggregate dollar value; fixed/minimum energy purchases may already sit inside the purchase parent. Do not convert MWh to dollars without contract prices ([Q1 10-Q, Note 1](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm)).
+- OpenAI's existing $38bn AWS commitment was expanded by **$100bn over eight years**. It is customer demand likely inside the $364bn RPO context, not Amazon debt and not additive to RPO ([Q1 10-Q, Note 1](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm)).
+- Amazon's **$35bn OpenAI equity purchase commitment** and conditional **up-to-$20bn Anthropic financing facility** are investment/funding exposures. They are not Amazon borrowing, not AWS RPO, and not infrastructure-purchase children ([Q1 10-Q, Note 2](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm)).
+
+## Cash build-out and asset-accounting monitor
+
+| Period | Operating cash flow | Gross cash PP&E purchases | Project-defined FCF | Source / status |
+|---|---:|---:|---:|---|
+| Q1 2026 | $26.032bn | $44.203bn | **−$18.171bn** | Inputs <span class="status-label status-confirmed">Regulator-confirmed</span>; FCF <span class="status-label status-estimated">Derived from filing</span>. [Q1 cash-flow statement](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm). |
+| Trailing 12 months to March 31, 2026 | $148.531bn | $151.003bn | **−$2.472bn** | Inputs <span class="status-label status-confirmed">Regulator-confirmed</span>; FCF <span class="status-label status-estimated">Derived from filing</span>. [Q1 10-Q, MD&A](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm). |
+| FY2025 | $139.514bn | $131.819bn | **$7.695bn** | Inputs <span class="status-label status-confirmed">Regulator-confirmed</span>; FCF <span class="status-label status-estimated">Derived from filing</span>. [2025 10-K cash-flow statement](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm). |
+
+Amazon's company-reported FCF uses PP&E purchases net of proceeds and incentives,
+so it differs from the project definition. Amazon reported **$1.232bn of trailing-
+12-month FCF** on that net basis
+([official Q1 release](https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-First-Quarter-Results/)).
+
+Property/equipment depreciation and amortization was **$41.860bn in 2025**,
+including **$21.450bn allocated to AWS**; Q1 2026 P&E depreciation/amortization
+was **$12.834bn**, including **$7.277bn for AWS**
+([2025 10-K, Notes 3 and 10](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm),
+[Q1 10-Q, Note 8](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm)).
+Amazon shortened a subset of server useful lives from six to five years in 2025
+because of faster technology development, particularly AI/ML; it increased 2025
+depreciation/amortization by **$1.4bn**. The same annual filing reports about
+**$1.3bn of 2025 asset impairments**, primarily physical stores—not an AI-only
+impairment amount
+([2025 10-K, Note 1](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm)).
+
+Monitor AWS PP&E additions, server-life revisions, depreciation, lease/build-to-
+suit commencement, construction payables, impairment, utilization, and power
+availability. A shorter server life accelerates expense but does not itself
+change the historical cash purchase.
+
+## AI specificity
+
+Amazon says the majority of recent cash capex supported AWS growth and that the
+trailing-year increase in PP&E purchases primarily reflected AI investment. That
+supports the direction of change, not an AI percentage for debt, leases, or the
+mixed purchase bucket
+([Q1 10-Q, MD&A](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm),
+[official Q1 release](https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-First-Quarter-Results/)).
+The company's approximately **$200bn 2026 capex outlook** also includes chips,
+robotics, and low-earth-orbit satellites; it is a plan, not another obligation
+([official FY2025 release](https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Fourth-Quarter-Results/default.aspx)).
+
+## Unresolved questions
+
+- How do the $106.347bn uncommenced leases divide among data centers, fulfillment, offices, stores, equipment, and other assets?
+- How does the $103.768bn purchase bucket divide among power, media, PP&E, software, GPUs, and servers?
+- What dollar exposure accompanies the 200m-MWh energy quantity, and how much already sits in the purchase parent?
+- Is any developer debt economically supported beyond Amazon's recognized build-to-suit obligations? No project-debt guarantee amount was located.
+- Which customers explain the $364bn RPO, and how much of the OpenAI arrangement is already represented there?
+- Does any material customer-supplied-hardware arrangement exist? No amount was located.
+- How will server replacement, AWS utilization, power cost, and pricing affect returns on the expanding asset and fixed-payment base?
+
+[Return to the five-company comparison](../index.qmd#what-the-five-companies-disclose) ·
+[Methodology and non-additivity controls](../methodology.qmd)

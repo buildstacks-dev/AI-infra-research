@@ -1,0 +1,182 @@
+---
+title: "Limitations and unresolved questions"
+subtitle: "What the public record can—and cannot—support"
+description: "Known data gaps, comparability limits, company-specific uncertainties, and questions that remain open at the research cutoff."
+toc: true
+toc-depth: 3
+---
+
+<p class="research-kicker">Uncertainty is part of the result</p>
+
+The filings establish that the five companies have large, economically meaningful commitments. They do **not** establish one standardized measure called “hidden AI debt.” The most important limitations are missing contract detail, inconsistent reporting scopes, different measurement bases, possible overlap, and limited AI-specific allocation.
+
+Research cutoff: **2026-07-20, 23:59 America/Los_Angeles**. Facts disclosed later are outside the principal reconstruction unless presented as a separately dated correction.
+
+::: {.callout-warning title="Do not read unknown as zero"}
+An unknown value means public evidence did not establish it. It is not evidence that the exposure does not exist, and it is not permission to estimate a residual from unrelated totals.
+:::
+
+## Limits of the $1.65 trillion comparison
+
+The [Nikkei article](https://asia.nikkei.com/business/technology/five-us-tech-giants-hidden-debts-soar-to-1.65tn-on-opaque-ai-funding) establishes the provenance and framing of the claim. This project did not scrape or reproduce its paywalled text. The full row-level methodology behind the published headline could therefore not be mapped one-for-one to the filing-derived dataset.
+
+More fundamentally, the public filings use incompatible measures:
+
+- carrying values for conventional debt;
+- present values for recognized lease liabilities;
+- undiscounted nominal payments for uncommenced leases and many purchase commitments;
+- maximum, not expected, exposure for some guarantees;
+- period flows for capex and free cash flow;
+- future transaction price for RPO; and
+- mixed or undisclosed valuation bases for some customer-funding arrangements.
+
+A total formed by adding all of these may describe “financial scale,” but it cannot be labeled conventional debt, present value, immediate cash need, or AI-only exposure. The independent reconstruction therefore does not certify or refute $1.65 trillion as a single accounting measure.
+
+## Reporting-date and scope limits
+
+Alphabet, Microsoft, Amazon, and Meta are measured primarily at **2026-03-31**; Oracle is measured at **2026-05-31**. Microsoft’s latest quantified construction and purchase commitments remain dated **2025-06-30** because its March 2026 filing did not update them. Later financing transactions and subsequent commitments are event disclosures, not replacement balance sheets.
+
+The companies also define commitment buckets differently. For example:
+
+- Amazon publishes a broad contractual payment table that includes debt interest, recognized lease payments, uncommenced leases, purchases, and other commitments in one schedule ([2026 Q1 Form 10-Q, Note 4, pp. 14–15](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm)).
+- Meta discloses noncancelable commitments and uncommenced leases separately but does not reconcile their overlap ([2026 Q1 Form 10-Q, Note 8, pp. 18–19](https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm)).
+- Alphabet reports a broad MD&A commitments figure and a narrower long-duration Note 10 figure without a published reconciliation ([2026 Q1 Form 10-Q, MD&A and Note 10](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm)).
+
+These are disclosure differences, not evidence that one company is necessarily taking more or less economic risk.
+
+## Present-value limits
+
+The aggregate uncommenced-lease disclosures usually omit facility-level commencement dates, payment escalators, renewal options, incentives, and discount rates. The project therefore does not calculate a company present value from those nominal amounts. Applying one assumed rate to all companies would create apparent comparability by ignoring contract differences.
+
+The educational calculator demonstrates the direction of discounting only. It is not a valuation model for a real company. Topic 842 requires measurement at commencement using the lease’s relevant terms; see [ASU 2016-02, paragraphs 842-20-25-1 and 842-20-30-1, printed pp. 101 and 103](https://storage.fasb.org/ASU%202016-02_Section%20A.pdf).
+
+## AI-specificity limits
+
+The companies often describe spending as “technical infrastructure,” “primarily data centers,” “cloud capacity,” or a mixed set of equipment, energy, content, offices, fulfillment facilities, and consumer hardware. Those phrases do not disclose an AI percentage.
+
+- Alphabet’s broad purchase/other obligations include technical infrastructure, inventory, content licenses, and energy.
+- Microsoft’s annual purchase commitments are primarily data centers but are not split among GPUs, CPUs, servers, power, or services.
+- Amazon’s unconditional purchase obligations include energy, digital media, property/equipment, and software.
+- Meta’s noncancelable commitments include cloud capacity, servers, network infrastructure, data centers, and Reality Labs hardware.
+- Oracle’s uncommenced leases are substantially all data centers, and its purchase obligations are primarily data-center power, but neither amount is disclosed as wholly AI-specific.
+
+The project labels these amounts cloud/data-center-related or mixed rather than estimating an AI share.
+
+## Overlap and parent-child limits
+
+Some overlaps are explicit and can be prevented. Oracle’s up-to-$3.3 billion lessor-borrowing guarantee is inside its $260 billion uncommenced-lease population, and Meta’s Hyperion maximum exposure contains its investment, future funding, initial lease, and residual-value guarantee. Other overlaps are unresolved.
+
+The following combinations must not be treated as clean additive totals:
+
+- a recognized lease liability plus its undiscounted maturity schedule;
+- a commitments-table total plus its component rows;
+- RPO plus named customer contracts likely represented within it;
+- deferred revenue plus RPO;
+- a parent purchase bucket plus named supplier contracts with no reconciliation;
+- a joint venture’s maximum exposure plus its component lease or guarantee;
+- a guarantee maximum plus a fair-value liability for the same contract; or
+- an annual balance plus an interim or subsequent-event update without lineage.
+
+Where the filing does not quantify overlap, the site labels it unknown rather than assuming zero or 100%.
+
+## Developer finance remains partly outside view
+
+The [BIS March 2026 analysis, box p. 4 / PDF p. 10](https://www.bis.org/publ/qtrpdf/r_qt2603u.htm) explains how developer or special-purpose-vehicle debt can be economically supported by a long-term lease, capacity contract, minority investment, or guarantee. Public company filings rarely disclose a project-by-project bridge from developer borrowing to the hyperscaler’s own obligations.
+
+Accordingly, the project cannot calculate a complete developer-debt total economically associated with all five companies. It also cannot assume that every lessor loan belongs legally or economically to the hyperscaler. Only disclosed leases, investments, guarantees, financing obligations, and consolidation conclusions are recorded.
+
+## Company-specific unresolved questions
+
+### Alphabet
+
+- The [2026 Q1 Form 10-Q](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm) does not allocate the $332.4 billion broad purchase/other-commitment figure among technical infrastructure, inventory, energy, and content.
+- It does not reconcile that MD&A amount to the $232.7 billion longer-duration fixed/minimum measure in Note 10.
+- The January power agreement, uncommenced leases, energy commitments, data-center backstops, and customer TPU arrangements may be economically related, but contract-level overlap is not public.
+- Customers and contract values behind multiple-gigawatt TPU supply arrangements are not disclosed.
+- No separate customer-prepayment or customer-supplied-hardware amount was located; deferred revenue cannot fill that gap.
+
+### Microsoft
+
+- The [2025 Form 10-K](https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm) reports $32.149 billion of construction commitments and $109.953 billion of purchase commitments, but the [March 2026 Form 10-Q](https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm) does not update them.
+- Microsoft does not allocate purchase commitments among GPUs, CPUs, servers, power, capacity, and services.
+- Capex, cash PP&E, finance-lease additions, and management’s broader capex measure use different timing and recognition conventions and do not fully reconcile from public detail.
+- OpenAI-related commitments are included in commercial RPO, but Microsoft gives no customer-level amount.
+- No separately quantified infrastructure guarantee, customer infrastructure prepayment, or customer-supplied hardware figure was located.
+
+### Amazon
+
+- The [2026 Q1 Form 10-Q](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm) does not allocate $106.347 billion of uncommenced leases among data centers, fulfillment, offices, stores, equipment, and other assets.
+- The $103.768 billion purchase bucket cannot be split publicly among energy, media, property/equipment, software, GPUs, or servers.
+- Energy contracts are quantified at about 200 million MWh with duration information, but no aggregate nominal dollar amount is disclosed.
+- No exact developer/project debt amount supported by Amazon leases is disclosed.
+- Amazon does not reconcile approximately $364 billion of RPO by customer; the named OpenAI AWS commitment cannot be assumed to explain the whole increase.
+- No customer-supplied-hardware amount was located.
+
+### Meta
+
+- The [2026 Q1 Form 10-Q](https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm) does not reconcile $237.670 billion of noncancelable commitments with $182.880 billion of uncommenced leases, named suppliers, or the Hyperion lease.
+- The exact counterparties and composition of the approximately $24 billion post-quarter increase are not disclosed.
+- Hyperion developer debt is not disclosed. Its approximately $27 billion project budget and $45.990 billion Meta maximum exposure are not debt balances.
+- The approximately $3.310 billion implied remaining Hyperion funding amount is project arithmetic from rounded inputs, not a separately labeled filing fact.
+- Dollar commitments for AMD, NVIDIA, AWS Graviton, and power arrangements are not disclosed.
+- Meta does not publish an aggregate companywide RPO figure in the reviewed filings and does not disclose customer-supplied hardware.
+
+### Oracle
+
+- The [2026 Form 10-K](https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm) does not disclose an OCI-only or AI-only share of $638 billion RPO or a customer-level RPO concentration table.
+- Oracle’s [$75 billion combined prepaid/customer-supplied-hardware statement](https://www.sec.gov/Archives/edgar/data/1341439/000119312526265848/orcl-ex99_1.htm) does not disclose the cash-versus-in-kind split, customer allocations, valuation basis, ownership, or balance-sheet carrying value.
+- The $4.592 billion FY2026 cash-prepayment figure covers arrangements with a significant financing component; it is not disclosed as total prepayments across all contract structures.
+- Oracle does not separately disclose Oracle-funded GPUs. It cannot be reconstructed as capex minus $75 billion or capex minus $4.592 billion.
+- An [official management blog](https://blogs.oracle.com/ceo/from-the-q4-earnings-call) says four Q4 customers each contracted for more than $8 billion, but no filing or investor-relations confirmation of that threshold was located and the customers are unnamed. The six large OCI customers named in Oracle's [2026 financing plan](https://www.oracle.com/news/announcement/oracle-announces-equity-and-debt-financing-plan-2026-02-01/) must not be assumed to be those four.
+- The $260 billion uncommenced-lease population has no published present value, facility list, annual schedule, or AI-only split.
+- The $13.309 billion purchase/other-obligation bucket is primarily power, but Oracle does not disclose the power amount.
+- The approximately $300 billion OpenAI value and approximately $20 billion Meta value remain secondary reports; Oracle confirms the customer relationships but not those contract values or terms.
+
+## Customer economics are largely undisclosed
+
+The central economic question is whether infrastructure gross profit covers fixed and variable costs over the contracts’ lives. Public filings do not provide enough contract-level data to model that confidently. Important missing inputs include:
+
+- utilization by facility and hardware generation;
+- revenue and gross profit per unit of compute;
+- power, networking, maintenance, and staffing cost per unit;
+- customer-specific credit support and cancellation rights;
+- take-or-pay terms and remedies;
+- hardware ownership, useful life, replacement cycle, and residual value;
+- construction and grid-connection schedules;
+- contract-level pricing resets and renewals; and
+- margin allocation between infrastructure and higher-level services.
+
+Bull, base, and bear pathways on the main page are therefore qualitative scenarios, not forecasts or stock-price targets.
+
+## Accounting estimates can change
+
+Useful lives, impairment triggers, discount rates, and consolidation judgments involve estimates. A longer useful life reduces near-term depreciation but does not change the original cash paid. A shorter useful life accelerates expense but does not by itself create a new cash outflow. An impairment records a reduction in carrying value after a separate recoverability analysis; recognizing a lease asset and liability is not itself impairment.
+
+Company-specific useful-life changes are disclosed where found, but the filings do not provide an AI-only asset roll-forward or enough information to independently forecast impairment.
+
+## Source and reproducibility constraints
+
+Some SEC downloads were blocked with HTTP 403 in the execution environment. The repository retains direct EDGAR URLs, accession numbers, exact note/page locators, a rate-limited fetcher, and checksums for locally cached authoritative PDFs. A reviewer should rerun source acquisition and compare checksums before publication.
+
+Source pages can move, company investor-relations sites can be redesigned, and filings can be amended. The canonical accession remains the preferred identity for SEC material. The processed CSV/JSON is a research snapshot, not a live database.
+
+## Legal and investment limits
+
+This is accounting and financial-structure research, not legal, tax, credit-rating, or investment advice. [11 U.S.C. §365](https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title11-section365) is cited only to explain that treatment of executory contracts and unexpired leases depends on statute and court process. The site does not predict default, bankruptcy, rejection, damages, recovery, or enforceability for any particular contract.
+
+The analysis does not forecast security prices. Large commitments can create strategic capacity or poor returns; the public numbers alone do not determine which outcome will occur.
+
+## Questions to monitor after the cutoff
+
+1. Do later 10-Q or 10-K filings update uncommenced leases, purchases, guarantees, and their maturity schedules?
+2. Do companies reconcile broad commitment buckets to named suppliers, leases, power contracts, or joint ventures?
+3. Are customer concentration, cancellation rights, prepayments, or customer-supplied hardware quantified more precisely?
+4. Do actual capex, operating cash flow, lease commencements, and financing follow management’s plans?
+5. Do useful lives change again, or do companies record infrastructure impairments?
+6. Are data-center completion, energization, and utilization disclosed on schedule?
+7. Does RPO convert into recognized revenue at the expected pace and margin?
+8. Do project vehicles refinance without additional hyperscaler support?
+9. Are reported contract values later confirmed, amended, canceled, or superseded?
+10. Can the Nikkei methodology be reconciled transparently to a fixed set of categories and dates without mixing measurement bases?
+
+See [Methodology](methodology.qmd) for the classification rules and [Sources](references.qmd) for direct links and exact locators.

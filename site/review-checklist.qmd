@@ -1,0 +1,180 @@
+---
+title: "Pre-publication review checklist"
+subtitle: "Human sign-off required before GitHub, Pages, or X publication"
+description: "The source, accounting, data, editorial, accessibility, and operational checks required before publication."
+toc: true
+toc-depth: 3
+---
+
+<p class="research-kicker">Publication gate</p>
+
+::: {.callout-important title="Not approved for publication"}
+This checklist is a review artifact, not approval. **Do not create a remote repository, push a branch, enable or trigger GitHub Pages, publish the X draft, or share a canonical URL until the user gives explicit approval.** Approval for one channel does not imply approval for another.
+:::
+
+Research snapshot under review: **2026-07-20, 23:59 America/Los_Angeles**.
+
+Reviewer: ____________________  
+Review date: ____________________  
+Approved research commit: ____________________
+
+## 1. Scope and cutoff
+
+- [ ] Confirm that the article asks what each company borrowed, leased, committed to buy, guaranteed, or contracted to deliver—without treating the Nikkei framing as the answer.
+- [ ] Confirm that all principal facts were public by the research cutoff.
+- [ ] Check the Nikkei timestamp and the America/Los_Angeles cutoff treatment; do not reproduce paywalled text.
+- [ ] Confirm that later events are separately dated and are not silently folded into an earlier balance sheet.
+- [ ] Confirm that the five companies’ different reporting dates are visible near every comparison.
+- [ ] Decide whether a new filing or amendment after the cutoff warrants a separately labeled update rather than a silent revision.
+
+## 2. Primary-source audit
+
+- [ ] Open every material SEC link from the [source register](references.qmd), confirm issuer/form/accession, and compare the cited note, table, page, or paragraph with the evidence row.
+- [ ] Re-run `scripts/fetch_sec.py` in an environment with SEC access; document any continued HTTP 403 result and do not claim a complete local cache if one was not obtained.
+- [ ] Compare local checksums for the FASB and BIS PDFs with the matching file in `sources/*.yml`.
+- [ ] Verify lease recognition, measurement, maturity, and impairment locators against [FASB Topic 842](https://storage.fasb.org/ASU%202016-02_Section%20A.pdf).
+- [ ] Verify RPO and customer-prepayment locators against [FASB Topic 606](https://storage.fasb.org/ASU%202014-09_Section%20A.pdf).
+- [ ] Verify the purchase-obligation explanation against the [SEC’s 2003 release](https://www.sec.gov/rules-regulations/2003/01/disclosure-managements-discussion-analysis-about-balance-sheet-arrangements-aggregate-contractual) and the disclosure framework against [Release 33-10890](https://www.sec.gov/files/rules/final/2020/33-10890.pdf).
+- [ ] Confirm that the [BIS paper](https://www.bis.org/publ/qtrpdf/r_qt2603u.htm) is used for project-finance context, not for company-specific amounts.
+- [ ] Confirm that Tier 2 reports remain labeled `reported` or `estimated` and do not overwrite primary facts.
+- [ ] Check every publication date, reporting date, retrieval date, accession, and direct URL across `sources/*.yml`.
+
+## 3. Data and arithmetic
+
+- [ ] Run `uv run python -m scripts.validate_data` successfully.
+- [ ] Run `uv run python -m scripts.normalize_data` and inspect the regenerated `AUDIT_REPORT.md`.
+- [ ] Run the complete test suite with `uv run pytest`.
+- [ ] Recalculate every derived amount from cited inputs, including free cash flow, current/noncurrent sums, and parent/component reconciliations.
+- [ ] Confirm that dollar amounts retain their disclosed unit and basis; check all million-to-billion conversions.
+- [ ] For any foreign-currency transaction, retain the original currency and verify the dated Federal Reserve H.10 conversion.
+- [ ] Compare [evidence.csv](assets/data/evidence.csv) and [evidence.json](assets/data/evidence.json); they should represent the same validated rows.
+- [ ] Confirm that every chart value exists in the processed data and that the chart’s displayed as-of date matches the row.
+- [ ] Confirm that every unknown remains null—not zero, a blank bar implying zero, or a back-solved residual.
+
+## 4. Accounting and non-additivity
+
+- [ ] No conventional debt carrying value is added to face value, fair value, a principal-and-interest schedule, or issuance proceeds for the same borrowing.
+- [ ] No recognized lease present value is added to its undiscounted maturity schedule.
+- [ ] No uncommenced nominal lease amount is labeled a current present-value liability.
+- [ ] No parent commitment total is added to its child categories or named supplier contracts.
+- [ ] No guarantee ceiling is presented as expected loss or current borrowing without support.
+- [ ] RPO is absent from every debt and infrastructure-spending total.
+- [ ] Deferred revenue is not added to RPO or represented as wholly collected cash.
+- [ ] Customer-supplied hardware is not treated as a cash prepayment, recognized revenue, or company-owned equipment without contract evidence.
+- [ ] Purchase commitments are described as exchanges for assets or services, not automatically as borrowing.
+- [ ] A developer’s debt remains separate from the hyperscaler’s lease, investment, or guarantee unless primary evidence supports consolidation or legal assumption.
+- [ ] Any combined recognized-financing view uses one measurement basis and any future-commitment view is explicitly nominal.
+- [ ] Every unresolved overlap is visible in the chart note, table note, or adjacent prose.
+
+## 5. Company review
+
+### Alphabet
+
+- [ ] Review the [2026 Q1 Form 10-Q](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm) and confirm that $332.4 billion broad commitments and $232.7 billion longer-duration commitments are not added.
+- [ ] Confirm that the January power agreement, $75.6 billion uncommenced leases, backstops, and energy/purchase buckets carry overlap cautions.
+- [ ] Confirm that later note and equity offerings are presented as transaction flows, not a fabricated June debt balance.
+- [ ] Confirm that TPU customers, customer prepayments, and customer-supplied hardware remain unknown where undisclosed.
+
+### Microsoft
+
+- [ ] Confirm that $32.149 billion of construction and $109.953 billion of purchase commitments retain the **2025-06-30** date.
+- [ ] Confirm that the annual $178.701 billion contractual-lease parent is not added to its commenced and uncommenced children.
+- [ ] Confirm that capex, cash PP&E, and finance-lease additions are not represented as one reconciled measure when the public materials do not provide a complete bridge.
+- [ ] Confirm that OpenAI-related RPO has no invented customer allocation.
+
+### Amazon
+
+- [ ] Confirm that the $569.280 billion commitments-table total is labeled a mixed payment-schedule total, not “hidden debt.”
+- [ ] Confirm that $104.942 billion lease present value is not added to $126.631 billion of corresponding undiscounted payments.
+- [ ] Confirm that the $103.768 billion purchase bucket is not allocated among energy, media, equipment, software, GPUs, or servers without evidence.
+- [ ] Confirm that about 200 million MWh is not converted into dollars without price and volume terms.
+- [ ] Confirm that customer RPO, Amazon investment/funding commitments, and Amazon infrastructure obligations remain separate.
+
+### Meta
+
+- [ ] Confirm that $237.670 billion of contractual commitments, $182.880 billion of uncommenced leases, and $45.990 billion Hyperion maximum exposure are not presented as a clean sum.
+- [ ] Confirm that the Hyperion maximum-exposure parent is not added to the initial lease, future funding, carrying investment, or residual-value guarantee.
+- [ ] Confirm that the $28 billion residual-value threshold is described as a contingent ceiling, not expected debt.
+- [ ] Confirm that the approximately $24 billion subsequent contract increase remains separately dated.
+- [ ] Confirm that supplier announcements with undisclosed dollars do not create estimated bars.
+
+### Oracle
+
+- [ ] Confirm $129.541 billion carrying debt is not added to $130.105 billion principal.
+- [ ] Confirm $37.891 billion aggregate existing lease present value is not added to its $53.327 billion nominal payment schedule.
+- [ ] Confirm the up-to-$3.3 billion lessor guarantee is identified as contained within the $260 billion uncommenced-lease population.
+- [ ] Confirm the $19 billion subsequent purchase commitment is not backdated into the $13.309 billion May 31 schedule.
+- [ ] Confirm $638 billion RPO is described as future contracted revenue—not debt, customer-funded revenue, or infrastructure spend.
+- [ ] Confirm the $75 billion statement is labeled a **combined** prepaid/customer-supplied-hardware amount with no published split, customer allocation, or valuation bridge.
+- [ ] Confirm the $4.592 billion FY2026 cash prepayment is described as the narrower significant-financing-component flow, not total customer funding.
+- [ ] Confirm Oracle-funded GPUs remain unknown and are not calculated as a residual.
+- [ ] Confirm the four customers with more than $8 billion of Q4 contracts remain unnamed.
+- [ ] Confirm reported OpenAI and Meta contract values remain Tier 2 reports, not company-confirmed amounts.
+
+## 6. Editorial neutrality
+
+- [ ] The opening states the $1.65 trillion claim without endorsing it.
+- [ ] The one-paragraph answer explains that the obligations are real but heterogeneous, disclosed, generally paid over time, and often exchanged for assets or services.
+- [ ] “Hidden debt” appears primarily in quotation marks and is treated as a framing under examination.
+- [ ] Remove or source any sensational phrasing; do not use “debt bomb,” “fraud,” “collapse,” “Ponzi,” or “secret liability.”
+- [ ] The “what Nikkei got right” and “what the framing obscures” sections are symmetrical, evidence-based, and non-dismissive.
+- [ ] Bull, base, and bear pathways are qualitative operating scenarios, not stock-price forecasts.
+- [ ] No sentence implies that balance-sheet recognition is an immediate economic loss.
+- [ ] No sentence implies that an unrecognized commitment is unimportant merely because it is off balance sheet.
+- [ ] Every material factual sentence links to the exact primary source where available.
+- [ ] Derived, reported, estimated, and unknown facts remain visibly different in prose and graphics.
+
+## 7. Visual, mobile, and accessibility review
+
+- [ ] Render the site locally with `quarto render site` and inspect every page at desktop and narrow mobile widths.
+- [ ] Verify headings form a logical hierarchy and the table of contents matches it.
+- [ ] Verify diagrams and charts have descriptive titles, alt text or equivalent text summaries, and readable source/definition notes.
+- [ ] Confirm no chart relies on color alone; labels, symbols, patterns, or border treatments also distinguish status.
+- [ ] Confirm unknowns are labeled rather than encoded as zero-height bars.
+- [ ] Test keyboard focus, calculator labels, input errors, reset behavior, and live output announcement.
+- [ ] Check contrast for text, links, status labels, chart marks, and focus indicators.
+- [ ] Confirm tables scroll or reflow without hiding columns on a narrow screen.
+- [ ] Confirm the fictional calculator is clearly hypothetical and is never applied to company data.
+- [ ] Download every chart’s CSV/JSON and reconcile it to the displayed marks.
+
+## 8. Build and link checks
+
+- [ ] Run `quarto render site` without warnings that hide missing pages, resources, or citations.
+- [ ] Run the project’s internal-link and missing-citation checks.
+- [ ] Open every navigation and footer link from the built `_site` output.
+- [ ] Check direct SEC, FASB, BIS, company IR, ratings, Reuters, and Nikkei links; document any paywall or access restriction.
+- [ ] Verify there are no search-results-page citations when a canonical document URL exists.
+- [ ] Confirm the research cutoff is visible on the overview, methodology, limitations, and data notes.
+- [ ] Confirm `_site/`, local caches, credentials, and temporary files are not unintentionally committed.
+
+## 9. Legal, compliance, and audience review
+
+- [ ] Confirm the site is clearly educational research and not investment, legal, tax, or credit-rating advice.
+- [ ] Confirm source quotations are short, necessary, attributed, and within reuse limits.
+- [ ] Confirm no paywalled Nikkei text or copied illustration appears.
+- [ ] Confirm all diagrams and explanatory visuals are original.
+- [ ] Review the narrow bankruptcy-law paragraph; it must not predict default, rejection, enforceability, damages, or recovery.
+- [ ] Review company and customer naming for inference errors, especially Oracle’s unnamed Q4 customers.
+
+## 10. Channel-specific approval
+
+Each item requires a distinct, explicit instruction from the user.
+
+- [ ] **GitHub remote creation approved.** Organization, repository name, visibility, and ownership confirmed.
+- [ ] **Git push approved.** Branch, commit scope, and remote target confirmed.
+- [ ] **GitHub Pages deployment approved.** Workflow permissions, Pages source, and canonical URL confirmed.
+- [ ] **X publication approved.** Final wording, numbering, links, images, account, and timing confirmed.
+
+Until the relevant box is approved, stop at a local, reviewable artifact.
+
+## Final sign-off
+
+- [ ] I reviewed the [Methodology](methodology.qmd), [Limitations](limitations.qmd), [Sources](references.qmd), generated [audit report](audit-report.qmd), processed data, visualizations, and [X draft](x-thread-draft.qmd).
+- [ ] I understand that the site does not provide one comparable $1.65 trillion debt total.
+- [ ] I approve the exact channels checked in section 10 and no others.
+
+Approval notes:
+
+____________________________________________________________________
+
+____________________________________________________________________

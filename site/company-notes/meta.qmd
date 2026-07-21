@@ -1,0 +1,116 @@
+---
+title: "Meta"
+subtitle: "Debt, infrastructure contracts, future leases, and the Hyperion structure"
+description: "A source-linked issuer note separating Meta's recognized liabilities, contractual commitments, and contingent project support."
+date: 2026-07-20
+date-format: "MMMM D, YYYY"
+---
+
+<p class="research-kicker">Issuer evidence note</p>
+
+<p class="research-deck">
+Meta's March filing contains two very large future-capacity disclosures whose
+overlap is not reconciled. Its Hyperion joint venture adds a lease, equity
+funding, and a contingent residual-value mechanism—but not a simple $27bn debt.
+</p>
+
+<div class="research-meta" aria-label="Meta note metadata">
+  <span>Latest balance sheet: March 31, 2026</span>
+  <span>Latest periodic filing: Form 10-Q filed April 30, 2026</span>
+  <span>Research cutoff: July 20, 2026</span>
+</div>
+
+::: {.callout-important title="Plain-language finding"}
+Meta disclosed $182.880bn of future lease payments and $237.670bn of
+noncancelable contractual commitments, but it did not reconcile the two. A gross
+sum would therefore be an overlap-uncertain component view, not a clean debt or
+spending total. Hyperion's maximum exposure is also a parent containing several
+different components
+([Q1 10-Q, Notes 5 and 8](https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm)).
+:::
+
+## Latest filed snapshot
+
+The latest periodic evidence is Meta's [quarter ended March 31, 2026](https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm)
+(accession `0001628280-26-028526`). One finance-lease balance below remains dated
+December 31 because the interim filing did not separately update it.
+
+| Category | Amount and basis | Recognition / cash timing | AI specificity | Evidence and confidence |
+|---|---|---|---|---|
+| Conventional borrowing | **$58.748bn carrying value**; $59.000bn face and $55.940bn fair value are alternate views. | Recognized senior unsecured notes. | Company-wide; proceeds not traced to AI assets. | <span class="status-label status-confirmed">Regulator-confirmed</span> High. [Q1 10-Q, Note 7](https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm). |
+| Existing operating leases | **$28.021bn present value** at March 31. | Recognized operating lease liability. | Mixed data centers, offices, and network infrastructure; no AI split. | <span class="status-label status-confirmed">Regulator-confirmed</span> High. [Q1 10-Q balance sheet](https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm); scope in [2025 10-K, Note 7](https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm). |
+| Existing finance leases | **$1.184bn present value** at **December 31, 2025**; $1.504bn undiscounted. | Recognized at the annual date; no separately updated March liability. | Mixed network infrastructure; no AI split. | <span class="status-label status-confirmed">Regulator-confirmed</span> High for annual amount; stale for March. [2025 10-K, Note 7](https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm). |
+| Leases not yet commenced | **$182.880bn nominal**. | Not yet recognized; expected to begin from the remainder of 2026 through 2036, with terms up to 30 years. | Data centers, colocation, and network infrastructure; not AI-only. | <span class="status-label status-confirmed">Regulator-confirmed</span> High for amount; medium for AI scope. [Q1 10-Q, Note 8](https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm). |
+| Noncancelable contractual commitments | **$237.670bn nominal**; $42.250bn due in the rest of 2026 and $47.650bn in 2027. | Generally unrecognized until delivery; covers cloud capacity, servers, network infrastructure, data centers, and Reality Labs products. | Infrastructure-heavy but mixed; no AI split. | <span class="status-label status-confirmed">Regulator-confirmed</span> High for total; medium for allocation/overlap. [Q1 10-Q, Note 8](https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm). |
+| Additional contingent cloud capacity | **Up to $14.720bn over five years**. | In addition to noncancelable commitments, but reducible if unused capacity is resold. It is a cap, not expected outflow. | Cloud/data-center related; not explicitly AI-only. | <span class="status-label status-confirmed">Regulator-confirmed</span> High for terms; medium for expected cash. [Q1 10-Q, Note 8](https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm). |
+| April infrastructure-contract increase | **About $24bn** signed after March 31. | Subsequent event; not in the March balance and not attributed to a named supplier. | Infrastructure-related; no AI-only allocation. | <span class="status-label status-confirmed">Regulator-confirmed</span> High. [Q1 10-Q, Note 8, subsequent-event sentence](https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm). |
+| Hyperion maximum exposure parent | **$45.990bn**. | Mixed carrying investment, future funding, initial lease payments, and a contingent residual-value threshold. It is neither debt nor expected loss. | AI/data-center-specific. | <span class="status-label status-confirmed">Regulator-confirmed</span> High for total; medium for economic-loss meaning. [Q1 10-Q, Note 5](https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm). |
+| Aggregate RPO | **No company-wide total located**. | Meta's short-duration-contract disclosure policy is not an Amazon-style backlog total. | Unknown / not applicable. | <span class="status-label status-unknown">Unknown</span> [2025 10-K, Note 1, revenue recognition](https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm). |
+| Deferred revenue | **$1.120bn**. | Current liability, primarily advertising prepayments/credits and undelivered Reality Labs updates; not customer-funded AI infrastructure. | Predominantly non-AI. | <span class="status-label status-confirmed">Regulator-confirmed</span> High. [Q1 10-Q, Note 2](https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm). |
+| Customer-supplied hardware | **Not disclosed**. | No filing fact establishes customer-owned/supplied GPUs for Meta. | Unknown. | <span class="status-label status-unknown">Unknown</span> Reviewed [2025 10-K](https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm) and [Q1 10-Q](https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm). |
+
+## Hyperion: parent and children
+
+| Component | Amount | Accounting / economic meaning | Treatment |
+|---|---:|---|---|
+| Total development cost | **About $27bn** | Project budget funded 80% by Blue Owl-managed funds and 20% by Meta; not a disclosed project-debt balance. | <span class="status-label status-confirmed">Regulator-confirmed</span> Structure in [Q1 10-Q, Note 5](https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm) and partner identity in [Q3 2025 10-Q, Note 13](https://www.sec.gov/Archives/edgar/data/1326801/000162828025047240/meta-20250930.htm). |
+| Meta carrying investment | **$2.370bn** | Recognized equity-method investment in an unconsolidated VIE. | Child of the maximum-exposure parent. [Q1 10-Q, Note 5](https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm). |
+| Implied remaining Meta funding | **About $3.310bn derived** | Residual: $45.990bn less $2.370bn investment, $12.310bn lease, and $28bn threshold; rounding-sensitive. | <span class="status-label status-estimated">Derived from filing</span> Medium. Do not present as an exact contractual line item. |
+| Initial lease commitment | **$12.310bn nominal** | Four-year initial lease expected to start in 2029; renewal options may extend to 20 years. | Child of the parent and likely inside the $182.880bn uncommenced leases, though Meta does not reconcile it. [Q1 10-Q, Note 5](https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm). |
+| Residual-value guarantee threshold | **Initially $28bn**, declining | Meta could owe only a shortfall under specified nonrenewal/termination conditions; Meta says payment is not probable. | Contingent child, not fixed debt or expected cash. [Q1 10-Q, Note 5](https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm). |
+| **Maximum exposure parent** | **$45.990bn** | Contains the four Meta components above. | Never add the parent and children. It is not the venture's debt. |
+
+## What can and cannot be added
+
+- Debt carrying value, face value, and fair value are alternate measurements. Use one.
+- The March operating-lease liability and its annual gross payment comparator are different dates and bases. The annual **$33.508bn gross schedule** was the undiscounted view of the then-existing **$25.153bn present-value liability**, not another obligation ([2025 10-K, Note 7](https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm)).
+- Meta does not state whether the **$182.880bn uncommenced-lease population** overlaps the **$237.670bn contractual commitments**. Their gross sum must be labeled overlap-uncertain.
+- The approximately **$24bn April increase** is a later event, not part of the March amount. The [AWS Graviton announcement](https://about.fb.com/news/2026/04/meta-partners-with-aws-on-graviton-chips-to-power-agentic-ai/) may be related, but Meta does not attribute the $24bn to AWS.
+- Named supplier contracts explain composition, not incremental totals. Meta's [up-to-$6bn Corning agreement](https://about.fb.com/news/2026/01/meta-6-billion-agreement-corning-support-us-manufacturing/) likely sits somewhere within the broad commitments; the filing gives no reconciliation.
+- The Hyperion initial lease likely overlaps both its maximum-exposure parent and the wider uncommenced-lease population. The $28bn threshold is contingent and declining, not cash due.
+
+## Cash build-out and asset-accounting monitor
+
+| Period | Operating cash flow | Cash PP&E purchases | Project-defined FCF | Meta-reported FCF | Source / status |
+|---|---:|---:|---:|---:|---|
+| Q1 2026 | $32.226bn | $18.997bn | **$13.229bn** | $12.386bn after finance-lease principal | Filing inputs <span class="status-label status-confirmed">Regulator-confirmed</span>; project FCF <span class="status-label status-estimated">Derived from filing</span>. [Q1 10-Q cash flows](https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm); [official Q1 release](https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-First-Quarter-2026-Results/). |
+| FY2025 | $115.800bn | $69.691bn | **$46.109bn** | $43.585bn after finance-lease principal | Same labels. [2025 10-K cash flows](https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm); [official FY2025 release](https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results/). |
+
+Property/equipment depreciation was **$18.000bn in 2025**, including $13.360bn
+for servers/network assets; Q1 2026 property depreciation was **$5.680bn**,
+including $4.380bn for servers/network assets
+([2025 10-K, Note 6](https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm),
+[Q1 10-Q, Note 6](https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm)).
+Meta increased the estimated life of most servers/network assets to **5.5 years**
+from January 2025; the change reduced 2025 depreciation by **$2.920bn**. Meta
+also reported **$0.237bn of 2025 PP&E impairment**, without identifying it as AI
+infrastructure
+([2025 10-K, Notes 1 and 6](https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm)).
+
+Monitor server-life changes, depreciation, construction in progress, lease
+commencement, impairments, Hyperion delivery and valuation, cloud-capacity resale,
+utilization, and power availability. A longer useful life raises current profit
+relative to the old estimate but does not reduce historical cash capex.
+
+## AI specificity
+
+Hyperion and the named AMD/NVIDIA infrastructure arrangements are explicitly AI-
+related, but their aggregate purchase dollars are not disclosed. The broad
+$237.670bn bucket also includes core infrastructure and Reality Labs consumer
+hardware, so it cannot be treated as 100% AI. Meta's **$125bn–$145bn 2026 capex
+outlook** includes finance-lease principal and supports both superintelligence
+and the core business; it is a forecast, not another obligation
+([official Q1 release](https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-First-Quarter-2026-Results/)).
+
+## Unresolved questions
+
+- How much of the $237.670bn contractual bucket overlaps the $182.880bn uncommenced leases, Hyperion lease, and named suppliers?
+- What suppliers and contract types explain the roughly $24bn April increase?
+- What is the developer/project debt behind Hyperion? Neither the $27bn budget nor Meta's $45.990bn maximum exposure answers that question.
+- How much of the contractual book is superintelligence/AI infrastructure versus core advertising systems, network backbone, or Reality Labs?
+- What are the dollar commitments for AMD, NVIDIA, AWS Graviton, and nuclear/power arrangements?
+- Does customer-supplied hardware exist in a material amount? No filing amount was located.
+- How sensitive are returns to utilization, cloud-capacity resale, server useful life, energy delivery, and residual facility value?
+
+[Return to the five-company comparison](../index.qmd#what-the-five-companies-disclose) ·
+[Methodology and non-additivity controls](../methodology.qmd)

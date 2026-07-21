@@ -1,0 +1,150 @@
+---
+title: "Sources"
+subtitle: "Primary filings, accounting standards, company materials, and clearly labeled secondary reports"
+description: "Direct source links, dates, accession numbers, and exact locators for the investigation."
+toc: true
+toc-depth: 3
+---
+
+<p class="research-kicker">Direct evidence register</p>
+
+Sources were last verified for the principal reconstruction on **2026-07-20**. Filing dates and fiscal reporting dates are both shown because they answer different questions. SEC links go directly to the filed document or exhibit. Page references follow the rendered filing or the printed page in the cited PDF unless stated otherwise.
+
+Download the validated site dataset as [CSV](assets/data/evidence.csv) or
+[JSON](assets/data/evidence.json). The machine-readable inventory is split by
+workstream across `sources/*.yml` and merged during validation; detailed
+extraction notes are in `sources/source_notes/`.
+
+::: {.callout-note title="How to read source labels"}
+**Regulator-confirmed** means a filing, standard, regulation, or statute directly supports the fact. **Company-confirmed** means an official release, presentation, or call supports it. **Reported** and **estimated** remain secondary even when the underlying publication is reputable. See [Methodology](methodology.qmd#confirmation-and-confidence).
+:::
+
+## Accounting, regulatory, project-finance, and legal sources
+
+- **Financial Accounting Standards Board.** [Accounting Standards Update 2016-02: *Leases (Topic 842), Section A*](https://storage.fasb.org/ASU%202016-02_Section%20A.pdf), published 2016-02-25. Principal locators: commencement and recognition, paragraph 842-20-25-1, printed p. 101 / PDF p. 107; liability and right-of-use-asset measurement, paragraphs 842-20-30-1 and 30-5, printed p. 103 / PDF p. 109; impairment, paragraph 842-20-35-9, printed p. 105 / PDF p. 111; maturity disclosure, paragraph 842-20-50-6, printed p. 111 / PDF p. 117. Tier 1, regulator-confirmed.
+
+- **Financial Accounting Standards Board.** [Accounting Standards Update 2014-09: *Revenue from Contracts with Customers (Topic 606), Section A*](https://storage.fasb.org/ASU%202014-09_Section%20A.pdf), published 2014-05-28. Principal locators: contract liabilities, paragraph 606-10-45-2, printed p. 42 / PDF p. 48; remaining performance obligations, paragraph 606-10-50-13, printed p. 46 / PDF p. 52; revenue after prepayment, paragraph 606-10-55-46, printed p. 59 / PDF p. 65. Tier 1, regulator-confirmed.
+
+- **U.S. Securities and Exchange Commission.** [*Disclosure in Management’s Discussion and Analysis About Off-Balance Sheet Arrangements and Aggregate Contractual Obligations*](https://www.sec.gov/rules-regulations/2003/01/disclosure-managements-discussion-analysis-about-balance-sheet-arrangements-aggregate-contractual), Release 33-8182, published 2003-01-28. Locator: definition of purchase obligations and discussion of executory contracts not recognized as GAAP liabilities. Tier 1, regulator-confirmed.
+
+- **U.S. Securities and Exchange Commission.** [*Management’s Discussion and Analysis, Selected Financial Data, and Supplementary Financial Information*](https://www.sec.gov/files/rules/final/2020/33-10890.pdf), Release 33-10890, published 2020-11-19. Locator: principles-based material cash-requirement disclosure and elimination of the prescriptive contractual-obligations table, p. 132. Tier 1, regulator-confirmed.
+
+- **Bank for International Settlements.** [*Financing the AI infrastructure boom: on- and off-balance sheet borrowing*](https://www.bis.org/publ/qtrpdf/r_qt2603u.htm), BIS Quarterly Review, published 2026-03-16. Locator: special-purpose vehicles, leases, capacity contracts, guarantees, and “shadow borrowing,” box p. 4 / PDF p. 10. Tier 1 analytical context; not used to confirm company amounts.
+
+- **U.S. House of Representatives, Office of the Law Revision Counsel.** [11 U.S.C. §365, “Executory contracts and unexpired leases”](https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title11-section365). Narrow legal context only; no company-specific outcome is inferred. Tier 1.
+
+## Claim provenance
+
+- **Nikkei Asia.** Kohei Yamada, [“Five US tech giants’ hidden debts soar to $1.65tn on opaque AI funding”](https://asia.nikkei.com/business/technology/five-us-tech-giants-hidden-debts-soar-to-1.65tn-on-opaque-ai-funding), timestamped 2026-07-21 02:29 JST, which was still July 20 in America/Los_Angeles. Tier 2. Used only for claim provenance and framing; paywalled text is not reproduced and article figures are not substituted for filing evidence.
+
+## Alphabet
+
+### SEC filings
+
+- **Alphabet Inc.** [Form 10-Q for the quarter ended 2026-03-31](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm), filed 2026-04-30, accepted 2026-04-29, accession `0001652044-26-000048`. Principal locators: Note 2, revenue backlog and deferred revenue; Note 3, credit derivatives; Note 4, lease liabilities, maturity schedules, and uncommenced leases; Note 5, VIE and future funding commitments; Note 6, debt; Note 7, PP&E; Note 8, Intersect acquisition; Note 10 and MD&A, commitments, guarantees, capex, and subsequent backstops. Tier 1, regulator-confirmed.
+
+- **Alphabet Inc.** [Form 10-K for the year ended 2025-12-31](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm), filed 2026-02-05, accepted 2026-02-04, accession `0001652044-26-000018`. Principal locators: Note 1, PP&E, depreciation, useful lives, and impairment policy; Note 4, leases and January 2026 power-agreement subsequent event; cash-flow statement and MD&A. Tier 1, regulator-confirmed.
+
+- **Alphabet Inc.** [Series A mandatory convertible preferred-stock prospectus](https://www.sec.gov/Archives/edgar/data/1652044/000119312526257690/d159942d424b5.htm), filed 2026-06-04, accession `0001193125-26-257690`. Locators: “Summary—Capitalization” for the company-labeled 2026-03-31 indebtedness comparator and “Use of Proceeds.” Tier 1, regulator-confirmed.
+
+- **Alphabet Inc.** [Final prospectus for the Class A common and Class C capital-stock offering](https://www.sec.gov/Archives/edgar/data/1652044/000119312526256375/d152107d424b5.htm), filed 2026-06-04, accession `0001193125-26-256375`. Locators: $18 billion base offering, concurrent financings, and use-of-proceeds language concerning AI infrastructure. Transaction-flow context only, not a later balance sheet. Tier 1, regulator-confirmed.
+
+- **Alphabet Inc.** [Form 8-K describing common stock, private placement, preferred offerings, and ATM program](https://www.sec.gov/Archives/edgar/data/1652044/000119312526257724/d83560d8k.htm), filed 2026-06-04, accession `0001193125-26-257724`; and [preferred-offering closing Form 8-K](https://www.sec.gov/Archives/edgar/data/1652044/000119312526259830/d36818d8k.htm), filed 2026-06-05, accession `0001193125-26-259830`. Transaction flows after quarter-end, not a later debt balance. Tier 1, regulator-confirmed.
+
+- **Alphabet Inc. foreign-currency note offerings.** [Euro prospectus](https://www.sec.gov/Archives/edgar/data/1652044/000119312526212210/d152073d424b2.htm) and [Canadian-dollar prospectus](https://www.sec.gov/Archives/edgar/data/1652044/000119312526212222/d325417d424b2.htm), both filed 2026-05-07; [closing Form 8-K](https://www.sec.gov/Archives/edgar/data/1652044/000119312526216986/d109021d8k.htm), filed 2026-05-11; [yen prospectus](https://www.sec.gov/Archives/edgar/data/1652044/000119312526228923/d137872d424b5.htm), filed 2026-05-18; and [yen closing Form 8-K](https://www.sec.gov/Archives/edgar/data/1652044/000119312526234488/d144566d8k.htm), filed 2026-05-21. Tier 1 transaction evidence.
+
+### Company and official market-data sources
+
+- **Alphabet Investor Relations.** [FY2025 Q4 earnings call](https://abc.xyz/investor/events/event-details/2026/2025-Q4-Earnings-Call-2026-Dr_C033hS6/default.aspx), 2026-02-04. Locator: management discussion of technical-infrastructure capex and expected 2026 depreciation. Tier 1, company-confirmed.
+
+- **Federal Reserve H.10.** Historical observations for the [euro](https://www.federalreserve.gov/releases/h10/hist/dat00_eu.htm), [Canadian dollar](https://www.federalreserve.gov/releases/h10/hist/dat00_ca.htm), and [Japanese yen](https://www.federalreserve.gov/releases/h10/hist/dat00_ja.htm). Used only for explicitly dated, derived transaction-flow conversions; not used as GAAP carrying values.
+
+## Microsoft
+
+### SEC filings
+
+- **Microsoft Corporation.** [Form 10-Q for the quarter ended 2026-03-31](https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm), filed 2026-04-29, accession `0001193125-26-191507`. Principal locators: Note 1, investments, server-component receivables, and supplier-restricted investments; Note 6, PP&E; Note 9, debt; Note 11, RPO; Note 12, recognized lease liabilities, maturity schedules, and uncommenced leases; cash-flow statement and MD&A. Tier 1, regulator-confirmed.
+
+- **Microsoft Corporation.** [Form 10-K for the year ended 2025-06-30](https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm), filed 2025-07-30, accession `0000950170-25-100235`. Principal locators: MD&A, “Material Cash Requirements and Other Obligations”; contractual-obligations table; Note 1, PP&E and impairment policy; Note 6, construction commitments and PP&E; lease, debt, RPO, and cash-flow disclosures. Tier 1, regulator-confirmed.
+
+### Company materials
+
+- **Microsoft Investor Relations.** [FY2025 annual report rendering](https://www.microsoft.com/investor/reports/ar25/index.html), published 2025-07-30. Official rendering of the annual filing.
+
+- **Microsoft Investor Relations.** [FY2026 Q3 earnings call](https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q3), 2026-04-29. Locator: management’s capex composition, finance-lease context, commercial RPO, and free-cash-flow discussion. Tier 1, company-confirmed.
+
+- **Microsoft Investor Relations.** [FY2026 Q1 earnings call](https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q1), 2025-10-29. Locator: the incremental $250 billion OpenAI Azure-services contract and its Q1 timing. Tier 1, company-confirmed; future-revenue context, not Microsoft spending.
+
+- **Microsoft Investor Relations.** [FY2026 Q2 earnings call](https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q2), 2026-01-28. Locators: $625 billion commercial RPO and the approximate 45% OpenAI share at December 31. Tier 1, company-confirmed inputs; the $281.25 billion product is an estimate from rounded inputs and retains the Q2 date.
+
+## Amazon
+
+### SEC filings
+
+- **Amazon.com, Inc.** [Form 10-Q for the quarter ended 2026-03-31](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm), filed 2026-04-30, accepted 2026-04-29, accession `0001018724-26-000014`. Principal locators: balance sheet p. 6; cash-flow statement and supplemental data pp. 3 and 7; Note 1 pp. 7–9, energy contracts, unearned revenue, and RPO; Note 2 pp. 10–12, Anthropic/OpenAI investments and VIE analysis; Note 3 pp. 12–14, leases; Note 4 pp. 14–16, commitments and financing obligations; Note 5 pp. 16–18, debt; Note 8 pp. 21–24, segment PP&E and depreciation; MD&A pp. 25–34. Tier 1, regulator-confirmed.
+
+- **Amazon.com, Inc.** [Form 10-K for the year ended 2025-12-31](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm), filed 2026-02-06, accepted 2026-02-05, accession `0001018724-26-000004`. Principal locators: MD&A pp. 21–31; Note 1 pp. 41–50, useful lives and impairment; Note 3 p. 54; Note 4 pp. 55–56; Note 6 pp. 57–59; Note 7 pp. 59–60, commitments table; Note 10 pp. 67–71. Tier 1, regulator-confirmed.
+
+### Company materials and furnished exhibits
+
+- **Amazon Investor Relations.** [Fourth-quarter and full-year 2025 results](https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Fourth-Quarter-Results/default.aspx), published 2026-02-05; also [furnished on Form 8-K](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000002/amzn-20260205.htm), accession `0001018724-26-000002`. Locators: cash-flow tables and management’s 2026 capex outlook. Tier 1, company-confirmed / regulator-hosted exhibit.
+
+- **Amazon Investor Relations.** [First-quarter 2026 results](https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-First-Quarter-Results/), published 2026-04-29; [SEC-filed exhibit](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000012/amzn-20260331xex991.htm), accession `0001018724-26-000012`. Locators: financial highlights and supplemental cash-flow reconciliation. Tier 1, company-confirmed / regulator-hosted exhibit.
+
+## Meta
+
+### SEC filings
+
+- **Meta Platforms, Inc.** [Form 10-Q for the quarter ended 2026-03-31](https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm), filed 2026-04-30, accepted 2026-04-29, accession `0001628280-26-028526`. Principal locators: balance sheet p. 6; cash-flow statement p. 10; Note 2 p. 13, deferred revenue; Note 4 pp. 15–16, restricted escrow; Note 5 pp. 17–18, Hyperion/VIE exposure; Note 6 p. 18, PP&E; Note 7 p. 18, debt; Note 8 pp. 18–19, uncommenced leases, contractual commitments, contingent capacity, and subsequent commitments; MD&A pp. 31–48. Tier 1, regulator-confirmed.
+
+- **Meta Platforms, Inc.** [Form 10-K for the year ended 2025-12-31](https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm), filed 2026-01-29, accepted 2026-01-28, accession `0001628280-26-003942`. Principal locators: MD&A pp. 75–80; Note 1 pp. 93–99, revenue policy, useful lives, and estimate change; Note 5 pp. 106–107; Note 6 p. 107, PP&E and depreciation; Note 7 pp. 108–109, leases and impairment; Note 10 p. 111, debt; Note 11 p. 112, commitments and power agreements. Tier 1, regulator-confirmed.
+
+- **Meta Platforms, Inc.** [Form 10-Q for the quarter ended 2025-09-30](https://www.sec.gov/Archives/edgar/data/1326801/000162828025047240/meta-20250930.htm), filed 2025-10-30, accession `0001628280-25-047240`. Locator: Note 13 pp. 30–31, identifying the Blue Owl-managed Hyperion partner and initial structure. Used only for named-party context; latest amounts come from the March 2026 filing. Tier 1, regulator-confirmed.
+
+- **Advanced Micro Devices, Inc.** [Form 8-K describing the Meta agreement](https://www.sec.gov/Archives/edgar/data/2488/000000248826000045/amd-20260223.htm), filed 2026-02-24. Locator: binding initial 1-GW commitment and warrant terms; no aggregate purchase dollars disclosed. Tier 1, regulator-confirmed for the supplier-side terms.
+
+### Company materials
+
+- **Meta Investor Relations.** [Full-year 2025 results](https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results/), published 2026-01-28, and [first-quarter 2026 results](https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-First-Quarter-2026-Results/), published 2026-04-29; the latter is also [furnished on Form 8-K](https://www.sec.gov/Archives/edgar/data/1326801/000162828026028364/meta-20260429.htm), accession `0001628280-26-028364`. Locators: capital expenditure, free cash flow, and outlook. Tier 1, company-confirmed.
+
+- **Meta.** [“Meta and Blue Owl Capital to Develop the Hyperion Data Center”](https://about.fb.com/news/2025/10/meta-blue-owl-capital-develop-hyperion-data-center/), published 2025-10-21 and updated 2025-11-14. Locator: 80%/20% funding and approximately $27 billion estimated project cost. A project budget is not Meta debt. Tier 1, company-confirmed.
+
+- **Meta.** [Nuclear-energy projects](https://about.fb.com/news/2026/01/meta-nuclear-energy-projects-power-american-ai-leadership/), published 2026-01-09; [Corning agreement](https://about.fb.com/news/2026/01/meta-6-billion-agreement-corning-support-us-manufacturing/), published 2026-01-27; [NVIDIA infrastructure partnership](https://about.fb.com/news/2026/02/meta-nvidia-announce-long-term-infrastructure-partnership/), published 2026-02-17; [AMD infrastructure agreement](https://about.fb.com/news/2026/02/meta-amd-partner-longterm-ai-infrastructure-agreement/), published 2026-02-24; and [AWS Graviton partnership](https://about.fb.com/news/2026/04/meta-partners-with-aws-on-graviton-chips-to-power-agentic-ai/), published 2026-04-24. These establish named arrangements or quantities; absent a reconciled dollar amount, they are not added to the parent commitment total. Tier 1, company-confirmed.
+
+- **Meta.** [“Teachers and Local Businesses Win as Meta Expands Louisiana Data Center”](https://about.fb.com/news/2026/07/teachers-local-businesses-win-as-meta-expands-louisiana-data-center/), published 2026-07-13. Locator: more than $50 billion of announced campus investment and 5 GW of capacity. This is a plan/project figure, not a clean contractual-obligation balance. Tier 1, company-confirmed.
+
+## Oracle
+
+### SEC filings and furnished exhibits
+
+- **Oracle Corporation.** [Form 10-K for the year ended 2026-05-31](https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm), filed 2026-06-22, accession `0001193125-26-277521`. Principal locators: MD&A pp. 52–55; cash-flow statement and supplemental disclosure p. 68; Note 1 pp. 71–74, RPO, deferred revenue, customer prepayments, and concentration; Note 6 pp. 82–85, debt; Note 9 pp. 88–90, existing leases, uncommenced leases, lessor guarantee, purchase/power obligations, and subsequent commitment; risk factors. Tier 1, regulator-confirmed.
+
+- **Oracle Corporation.** [FY2026 Q4 earnings exhibit](https://www.sec.gov/Archives/edgar/data/1341439/000119312526265848/orcl-ex99_1.htm), furnished 2026-06-10, accession `0001193125-26-265848`; matching [official release](https://www.oracle.com/news/announcement/q4fy26-earnings-release-2026-06-10/). Locators: $638 billion RPO, combined $75 billion prepaid/customer-supplied-hardware statement, FY2026 financing, and FY2027 funding expectations. Tier 1, company-confirmed and regulator-hosted.
+
+### Company materials
+
+- **Oracle co-CEO Clay Magouyrk.** [“From the Q4 Earnings Call”](https://blogs.oracle.com/ceo/from-the-q4-earnings-call), published 2026-06-12. Locator used here: four unnamed customers each said to have contracted for more than $8 billion in Q4. Tier 3, official management blog; retained only because no filing or investor-relations confirmation of that threshold was located, and labeled management-blog-reported.
+
+- **Oracle.** [“Oracle announces Equity and Debt Financing Plan for Calendar Year 2026”](https://www.oracle.com/news/announcement/oracle-announces-equity-and-debt-financing-plan-2026-02-01/), published 2026-02-01. Locators: planned $45–$50 billion gross financing, debt/equity mix, and list of large OCI customers. A plan is not ending debt. Tier 1, company-confirmed.
+
+- **Oracle Investor Relations.** [FY2026 Q3 results](https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Fiscal-Year-2026-Third-Quarter-Financial-Results/), published 2026-03-10. Locators: RPO, the customer-prepayment and customer-supplied-GPU mechanisms, financing raised, ATM status, and outlook. Tier 1, company-confirmed.
+
+- **Oracle.** [FY2026 Q2 results](https://www.oracle.com/news/announcement/q2fy26-earnings-release-2025-12-10/), published 2025-12-10; [FY2026 Q1 results](https://investor.oracle.com/investor-news/news-details/2025/Oracle-Announces-Fiscal-Year-2026-First-Quarter-Financial-Results/default.aspx), published 2025-09-09; and [FY2025 Q3 results](https://www.oracle.com/news/announcement/q3fy25-earnings-release-2025-03-10/), published 2025-03-10. Used for RPO lineage, named-customer relationships, and the timing of contract announcements. Tier 1, company-confirmed.
+
+- **Oracle.** [“Oracle AI Infrastructure in 2026 and Our Commitment to Local Communities”](https://www.oracle.com/news/announcement/blog/oracle-ai-infrastructure-in-2026-and-our-commitment-to-local-communities-2026-01-26/), published 2026-01-26. Locator: company-confirmed OpenAI infrastructure relationship and named US project locations; no contract value. Tier 1, company-confirmed.
+
+### Ratings and press reports
+
+- **S&P Global Ratings.** [“AI Infrastructure Buildout Weighs Credit Risks And Rewards”](https://www.spglobal.com/ratings/en/regulatory/article/-/view/sourceId/101666157), published 2026-01-21. Locators: Oracle capex, free operating cash flow, leverage and customer-concentration forecasts; contract-term assumptions; analytical treatment of customer/BYOH financing. Tier 2, estimated/agency opinion. Later filing facts supersede stale company inputs.
+
+- **S&P Global Ratings.** [“Credit FAQ: Will Weakened Cash Flow Hurt Ratings On The Hyperscalers?”](https://www.spglobal.com/ratings/en/regulatory/article/-/view/sourceId/101681215), published 2026-04-21. Locators: Oracle-adjusted debt, capex, FCF, lease commitments, and forecast tables using information through 2026-02-28. Tier 2, a mixture of company inputs and S&P estimates; not GAAP debt.
+
+- **Reuters via Investing.com.** [“OpenAI, Oracle sign $300 billion computing deal, WSJ reports”](https://www.investing.com/news/stock-market-news/openai-oracle-sign-300-billion-computing-deal-wsj-reports-4234251), published 2025-09-10. Tier 2, reported. Oracle confirms the OpenAI relationship but not the reported value or terms.
+
+- **Reuters via Investing.com.** [“Oracle in talks with Meta on $20 billion AI cloud computing deal, Bloomberg reports”](https://www.investing.com/news/stock-market-news/oracle-in-talks-with-meta-on-20-billion-ai-cloud-computing-deal-bloomberg-reports-4247448), published 2025-09-19. Tier 2, reported. Oracle later confirms Meta as a large OCI customer but not that value or the closing terms.
+
+## Citation and reuse notes
+
+Short source-language fragments are used only when necessary to identify a filing fact. The site paraphrases rather than reproduces long passages. Company filings and standards remain the authority; this source page is a locator, not a substitute for reading the underlying material.
+
+See [Limitations](limitations.qmd) for unresolved overlaps and [Review checklist](review-checklist.qmd) for the required pre-publication source audit.
