@@ -6,6 +6,7 @@ lang: en
 
 website:
   title: "AI Infrastructure Commitments"
+  site-url: "https://buildstacks-dev.github.io/AI-infra-research/"
   description: "Independent research into the accounting and economic meaning of large AI infrastructure commitments."
   search:
     location: navbar

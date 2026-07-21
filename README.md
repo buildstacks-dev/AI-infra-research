@@ -101,6 +101,9 @@ amounts are null, never zero.
 
 ## GitHub Pages
 
+Repository: <https://github.com/buildstacks-dev/AI-infra-research>  
+Canonical site: <https://buildstacks-dev.github.io/AI-infra-research/>
+
 The repository includes two workflows:
 
 - `verify.yml` validates, tests, generates charts, and renders without
@@ -108,13 +111,14 @@ The repository includes two workflows:
 - `pages.yml` is **manual-only** (`workflow_dispatch`) and publishes the rendered
   site to `gh-pages` after repeating all checks.
 
-No remote repository has been created, no branch has been pushed, and no Pages
-deployment has been triggered. Before publication, complete
-`site/review-checklist.qmd`, configure GitHub Actions write permission and Pages,
-and obtain explicit approval to run the manual publish workflow.
+The public repository, `main` branch, and GitHub Pages deployment were approved
+and created on July 20, 2026. Future Pages releases remain manual so a reviewer
+can inspect the evidence and complete `site/review-checklist.qmd` before each
+publication.
 
 ## Editorial status
 
-The article and proposed X thread are research drafts. They are neutral and do
-not contain stock-price forecasts. Files requiring human review before any
-publication are listed in `site/review-checklist.qmd`.
+The published article and proposed X thread remain research drafts. They are
+neutral and do not contain stock-price forecasts. X publication has not been
+approved. Outstanding human-review items are listed in
+`site/review-checklist.qmd`.

@@ -1,6 +1,6 @@
 ---
-title: "Pre-publication review checklist"
-subtitle: "Human sign-off required before GitHub, Pages, or X publication"
+title: "Publication review checklist"
+subtitle: "GitHub and Pages are live; X remains gated pending human sign-off"
 description: "The source, accounting, data, editorial, accessibility, and operational checks required before publication."
 toc: true
 toc-depth: 3
@@ -8,8 +8,11 @@ toc-depth: 3
 
 <p class="research-kicker">Publication gate</p>
 
-::: {.callout-important title="Not approved for publication"}
-This checklist is a review artifact, not approval. **Do not create a remote repository, push a branch, enable or trigger GitHub Pages, publish the X draft, or share a canonical URL until the user gives explicit approval.** Approval for one channel does not imply approval for another.
+::: {.callout-note title="GitHub and Pages publication approved"}
+The user explicitly approved creation of the public GitHub repository, the push
+to `main`, and the GitHub Pages deployment on July 20, 2026. **The X draft has
+not been approved for publication.** Approval for one channel does not imply
+approval for another.
 :::
 
 Research snapshot under review: **2026-07-20, 23:59 America/Los_Angeles**.
@@ -160,12 +163,12 @@ Approved research commit: ____________________
 
 Each item requires a distinct, explicit instruction from the user.
 
-- [ ] **GitHub remote creation approved.** Organization, repository name, visibility, and ownership confirmed.
-- [ ] **Git push approved.** Branch, commit scope, and remote target confirmed.
-- [ ] **GitHub Pages deployment approved.** Workflow permissions, Pages source, and canonical URL confirmed.
+- [x] **GitHub remote creation approved.** Public repository: `buildstacks-dev/AI-infra-research`.
+- [x] **Git push approved.** `main` contains the research repository and reproducibility fix.
+- [x] **GitHub Pages deployment approved.** `gh-pages` root serves the canonical site over HTTPS.
 - [ ] **X publication approved.** Final wording, numbering, links, images, account, and timing confirmed.
 
-Until the relevant box is approved, stop at a local, reviewable artifact.
+Only checked channels are authorized. X remains a reviewable draft.
 
 ## Final sign-off
 
