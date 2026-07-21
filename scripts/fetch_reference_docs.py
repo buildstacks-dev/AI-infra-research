@@ -13,7 +13,9 @@ from scripts.validate_data import ROOT, SOURCES_DIR, load_yaml_lists
 DOWNLOAD_URLS = {
     "fasb-asu-2016-02": "https://storage.fasb.org/ASU%202016-02_Section%20A.pdf",
     "fasb-asu-2014-09": "https://storage.fasb.org/ASU%202014-09_Section%20A.pdf",
-    "bis-qtr-2026-03-ai-financing": "https://www.bis.org/publ/qtrpdf/r_qt2603u.pdf",
+    # The article is Box A in the Quarterly Review overview chapter. BIS
+    # publishes the box as HTML but the containing chapter as this PDF.
+    "bis-qtr-2026-03-ai-financing": "https://www.bis.org/publ/qtrpdf/r_qt2603a.pdf",
 }
 
 

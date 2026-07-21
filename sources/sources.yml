@@ -66,8 +66,8 @@ sources:
     accession_number: null
     retrieved_at: 2026-07-20
     local_cache: "data/raw/bis/bis-quarterly-review-2026-03.pdf"
-    checksum_sha256: "09cfd47d0468456a3b995720f631808b40abbcb905c427b3bc059f64e0058ea8"
-    notes: "BIS analytical context for project finance and shadow borrowing; not a source for company-specific amounts."
+    checksum_sha256: "78bbaf0c2f57be734403396ba2c190cabd06e7b04adc405f8251f6b0605ebd0d"
+    notes: "BIS analytical context for project finance and shadow borrowing; not a source for company-specific amounts. The cited box is published as HTML; the reproducibility cache uses the containing Quarterly Review overview chapter PDF (r_qt2603a.pdf)."
 
   - source_id: nikkei-hidden-ai-debt-2026-07-21
     title: "Five US tech giants' hidden debts soar to $1.65tn on opaque AI funding"
